@@ -1,0 +1,84 @@
+[Scene 1 — হাবিবের চা-দোকান, সকাল]
+[sfx: rooster-morning | Distant village rooster crowing in calm Bangladesh morning | 3.0s]
+[sfx: village-birds | Gentle morning village birds chirping with soft breeze in trees | 12s | loop]
+[sfx: kettle-boil | Steaming aluminium tea kettle simmering on a village clay stove | 8s | loop]
+[deep] হাবিব, এক কাপ চা দাও। চিনি এক চামচ।
+[villain] মন্টু! মাস্টার সাবরে চা দে, জলদি!
+[young] এই যে স্যার, গরম গরম চা!
+[deep] আরে বাপ! এইডা চা, না লবণ-পানি? [sfx: tea-slurp | Hot tea slurped noisily from a small glass cup | 1.5s] [sfx: comic-boing | Playful cartoon startled boing and spit take sound effect | 1.5s] [pause: 2.5s]
+[young] চাচা তাড়া দিলেন, বয়াম গুলাইয়া গেছে…
+[villain] তোর মাথায় কী আছে? গোবর? [sfx: comic-twang | Light comedic cartoon jaw harp twang | 1.5s]
+[deep] থাক থাক, হাবিব। ছোট মানুষ। [pause: 1.5s]
+
+[Scene 2 — পরের দিন, চা-দোকান ও সন্ধ্যায় বাড়ির উঠান]
+[villain] কাপ ধোয়া এখনো শেষ হয় নাই? [sfx: cup-splash | Splashing water washing ceramic and glass teacups in a bucket | 3.5s]
+[young] জি, ধুইতাছি চাচা…
+[villain] সারাদিন খালি ঢিলামি!
+[villain] আবার ভাঙছস! বেতন থেইকা কাটুম! [sfx: glass-shatter | Single small glass teacup dropping and shattering on dirt floor | 2.0s]
+[young] আমি তো চেষ্টা করি… [pause: 2.0s]
+[villain] আব্বা, এই পোলা দিয়া কিচ্ছু হইবো না। [sfx: crow-caw | Two lonely village crows cawing in the afternoon | 2.5s]
+[elder] হুম…
+[young] পানি আনতে যাই…
+[villain] তাড়াতাড়ি আইবি! [sfx: barefoot-steps | Quick light barefoot footsteps running on packed dirt path | 2.5s] [pause: 2.5s]
+[sfx: evening-crickets | Soft rural evening crickets chirping outside a tin-roof house | 12s | loop]
+[sfx: distant-azan | Soft distant echo of village evening prayer call fading over fields | 4.0s]
+[ghost] আম্মা, মন্টু ভাই আইজ কানতাছিল।
+[female] ক্যান রে?
+[ghost] আব্বা খালি বকে। মন্টু ভাই আর আইবো না কইছে।
+[female] পোলাডারে এত বকেন ক্যান?
+[villain] না বকলে কাম শিখবো?
+[female] বকা খাইয়া কেউ কোনদিন শিখছে? [sfx: ektara-sad | Melancholic slow Bengali ektara single-string folk melody with soft bamboo flute | 12s | loop] [pause: 4.5s]
+
+[Scene 3 — পুকুর ঘাট, মন্টু ও রহিম দাদু]
+[sfx: pond-frogs | Calm rural pond water lapping softly with distant frogs at dusk | 12s | loop]
+[sfx: cane-tap | Old wooden walking cane tapping slowly on brick steps | 2.5s]
+[elder] কী রে মন্টু, একলা বইসা আছস?
+[young] দাদু, আমি কাইল থেইকা আর যামু না।
+[elder] আইচ্ছা, তোরে একটা কথা জিগাই?
+[young] জি, কন।
+[elder] মাস্টার সাব চিনি কয় চামচ খায়?
+[young] এক চামচ। রহিম চাচা আদা বেশি খায়।
+[young] সবারটা আমার মনে থাকে।
+[elder] হাবিব নিজেও এইডা পারে না।
+[elder] তোর মাথা খুব ভালো রে, মন্টু।
+[young] সত্যি কইতাছেন, দাদু?
+[elder] মিছা কমু ক্যান? কাইল দোকানে আইস। [pause: 3.0s]
+
+[Scene 4 — রাইতে, হাবিবের ঘর]
+[sfx: lantern-hiss | Soft warm kerosene hurricane lantern flame hiss in a quiet room at night | 10s | loop]
+[elder] হাবিব, পোলাডা কি খালি ভুলই করে?
+[villain] ভুলই তো করে, আব্বা!
+[elder] ছোটকালে তুইও হাঁড়ি ভাঙতি।
+[elder] তোর আব্বা যদি তোরে খালি বকতো… [sfx: emotional-pad | Soft melancholic sad piano notes and warm emotional ambient pad, minimal slow | 18s | loop]
+[elder] তুই কি আইজ দোকান চালাইতে পারতি?
+[elder] পোলাডার ভালো কিছু খুঁইজা দেখ।
+[elder] মিছা তারিফ না। সত্যি কথা।
+[villain] [sighs] ভালো… কী আছে ওর? [pause: 3.0s]
+
+[Scene 5 — পরের দিন সকাল ও এক সপ্তাহ পর, চা-দোকান]
+[sfx: flute-theme-warm | Warm hopeful Bengali bansuri bamboo flute morning melody | 14s | loop]
+[villain] আইছস? আয়।
+[deep] হাবিব, এক কাপ চা দাও।
+[young] স্যার, এক চামচ চিনি, তাই না?
+[deep] বাহ! তোর মনে আছে?
+[villain] আসলেই তো…
+[villain] সবারটা ঠিক মনে রাখে।
+[villain] মন্টু, তুই কারো চা কোনদিন ভুল করস না।
+[villain] এইডা আমিও পারি না, জানস?
+[young] আপনে… আমারে কইলেন? [sfx: sparkle-shine | Bright gentle cartoon sparkle chime for clean shining cups | 2.0s]
+[villain] হ। আমার দোকানে তুই-ই সবচেয়ে কামের।
+[young] স্যার, এইবার লবণ না, চিনি!
+[deep] হা হা! জব্বর হইছে! [sfx: hearty-laugh | Warm cheerful chuckle and friendly tea stall atmosphere | 2.5s] [pause: 4.5s]
+[sfx: radio-folk-bg | Faint vintage pocket transistor radio playing warm muffled Bengali folk tune | 10s | loop]
+[villain] কাপগুলা এত ঝকঝকা কে করলো?
+[young] আমি, চাচা!
+[villain] শাবাশ, বাপ! [pause: 3.0s]
+
+[Scene 6 — রাইতে, দোকান বন্ধের আগে]
+[young] চাচা, আপনের চা।
+[villain] আদা বেশি, চিনি কম… তুই জানলি ক্যামনে?
+[young] আপনেরটাও তো মনে রাখি, চাচা।
+[villain] [sighs] এত বছর খালি বকলাম…
+[villain] একবার ভালো কইতেই এত কিছু!
+[elder] মন থেইকা ভালোটা কইলে…
+[elder] মানুষ নিজেই আরো ভালো হইতে চায়।

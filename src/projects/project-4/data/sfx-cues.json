@@ -1,0 +1,461 @@
+[
+  {
+    "file": "audio/sfx-rooster-morning.mp3",
+    "name": "rooster-morning",
+    "prompt": "Distant village rooster crowing in calm Bangladesh morning",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping with soft breeze in trees",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-kettle-boil.mp3",
+    "name": "kettle-boil",
+    "prompt": "Steaming aluminium tea kettle simmering on a village clay stove",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-tea-slurp.mp3",
+    "name": "tea-slurp",
+    "prompt": "Hot tea slurped noisily from a small glass cup",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "আরে বাপ! এইডা চা, না লবণ-পানি?"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "আরে বাপ! এইডা চা, না লবণ-পানি?"
+  },
+  {
+    "file": "audio/sfx-gamcha-snap.mp3",
+    "name": "gamcha-snap",
+    "prompt": "Crisp cloth towel snapping loudly in air",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "আরে বাপ! এইডা চা, না লবণ-পানি?"
+  },
+  {
+    "file": "audio/sfx-comic-twang.mp3",
+    "name": "comic-twang",
+    "prompt": "Light comedic cartoon jaw harp twang",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 6,
+    "afterText": "তোর মাথায় কী আছে? গোবর?"
+  },
+  {
+    "file": "audio/sfx-goat-chew.mp3",
+    "name": "goat-chew",
+    "prompt": "Goat munching paper and fabric noisily",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 9,
+    "afterText": "আরে! এই ছাগল কার? আমার পত্রিকা!"
+  },
+  {
+    "file": "audio/sfx-comic-thud.mp3",
+    "name": "comic-thud",
+    "prompt": "Light playful cartoon dull thud sound effect",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "যা! ভাগ এইখান থেইকা!"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Quick playful goat bleat call",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "যা! ভাগ এইখান থেইকা!"
+  },
+  {
+    "file": "audio/sfx-bell-jingle.mp3",
+    "name": "bell-jingle",
+    "prompt": "Small brass goat neck bell jingling gently",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "যা! ভাগ এইখান থেইকা!"
+  },
+  {
+    "file": "audio/sfx-goat-chew.mp3",
+    "name": "goat-chew",
+    "prompt": "Goat munching paper and fabric noisily",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 11,
+    "afterText": "এই! আমার লাল ফিতা খাইয়া ফালাইলি!"
+  },
+  {
+    "file": "audio/sfx-goat-annoyed.mp3",
+    "name": "goat-annoyed",
+    "prompt": "Short grumpy low goat bleat sound effect outdoors",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "কথা শুনস না ক্যান? মাইর খাবি!"
+  },
+  {
+    "file": "audio/sfx-cup-splash.mp3",
+    "name": "cup-splash",
+    "prompt": "Splashing water washing ceramic and glass teacups in a bucket",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 16,
+    "afterText": "কাপ ধোয়া এখনো শেষ হয় নাই?"
+  },
+  {
+    "file": "audio/sfx-glass-shatter.mp3",
+    "name": "glass-shatter",
+    "prompt": "Single small glass teacup dropping and shattering on dirt floor",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 23,
+    "afterText": "আবার ভাঙছস! বেতন থেইকা কাটুম!"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Old wooden walking cane tapping slowly on brick steps",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 26,
+    "afterText": "হুম… মগটা এখনো রাখছস দেখি।"
+  },
+  {
+    "file": "audio/sfx-comic-thud.mp3",
+    "name": "comic-thud",
+    "prompt": "Light playful cartoon dull thud sound effect",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 28,
+    "afterText": "আল্লাহ রে, এখন বইসা পড়ছে!"
+  },
+  {
+    "file": "audio/sfx-goat-happy.mp3",
+    "name": "goat-happy",
+    "prompt": "Long cheerful rising goat bleat sound effect outdoors",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 30,
+    "afterText": "কালাচান, তোর শিং দুইটা কী সুন্দর বাঁকা!"
+  },
+  {
+    "file": "audio/sfx-bell-jingle.mp3",
+    "name": "bell-jingle",
+    "prompt": "Small brass goat neck bell jingling gently",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 30,
+    "afterText": "কালাচান, তোর শিং দুইটা কী সুন্দর বাঁকা!"
+  },
+  {
+    "file": "audio/sfx-goat-annoyed.mp3",
+    "name": "goat-annoyed",
+    "prompt": "Short grumpy low goat bleat sound effect outdoors",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "কালাচান, তুই দুনিয়ার সেরা ছাগল! রাজা ছাগল!"
+  },
+  {
+    "file": "audio/sfx-hoof-tap.mp3",
+    "name": "hoof-tap",
+    "prompt": "Goat hooves tapping lightly on wooden dirt floor",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 37,
+    "afterText": "সত্যি ভালো? ও তো খালি খায়!"
+  },
+  {
+    "file": "audio/sfx-tin-rattle.mp3",
+    "name": "tin-rattle",
+    "prompt": "Small tin cashbox lid rattling",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 37,
+    "afterText": "সত্যি ভালো? ও তো খালি খায়!"
+  },
+  {
+    "file": "audio/sfx-coin-clink.mp3",
+    "name": "coin-clink",
+    "prompt": "Single metallic coin dropping onto tin and rolling on dirt",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 37,
+    "afterText": "সত্যি ভালো? ও তো খালি খায়!"
+  },
+  {
+    "file": "audio/sfx-tin-rattle.mp3",
+    "name": "tin-rattle",
+    "prompt": "Small tin cashbox lid rattling",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 38,
+    "afterText": "সকালে আছিল তিন টাকা…"
+  },
+  {
+    "file": "audio/sfx-clock-tick-comic.mp3",
+    "name": "clock-tick-comic",
+    "prompt": "Light playful cartoon pizzicato suspense tick-tock loop",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 40,
+    "afterText": "মন্টু, ক্যাশে হাত দিছিলি?"
+  },
+  {
+    "file": "audio/sfx-tension-drum.mp3",
+    "name": "tension-drum",
+    "prompt": "Short dramatic percussive tension hit for heated village argument",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 42,
+    "afterText": "আট আনা কি পাখা মেইলা উইড়া গেলো?"
+  },
+  {
+    "file": "audio/sfx-ektara-sad.mp3",
+    "name": "ektara-sad",
+    "prompt": "Melancholic slow Bengali ektara single-string folk melody with soft bamboo flute",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 46,
+    "afterText": "আমি চোর না…"
+  },
+  {
+    "file": "audio/sfx-radio-folk-bg.mp3",
+    "name": "radio-folk-bg",
+    "prompt": "Faint vintage pocket transistor radio playing warm muffled Bengali folk tune",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 49,
+    "afterText": "আমি আর আসুম না, চাচা।"
+  },
+  {
+    "file": "audio/sfx-radio-click.mp3",
+    "name": "radio-click",
+    "prompt": "Mechanical click turning off vintage pocket transistor radio",
+    "durationSeconds": 1,
+    "loop": false,
+    "lineIndex": 49,
+    "afterText": "আমি আর আসুম না, চাচা।"
+  },
+  {
+    "file": "audio/sfx-tea-slurp.mp3",
+    "name": "tea-slurp",
+    "prompt": "Hot tea slurped noisily from a small glass cup",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 53,
+    "afterText": "এইডা চা, না সরবত? পাঁচ চামচ চিনি!"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 53,
+    "afterText": "এইডা চা, না সরবত? পাঁচ চামচ চিনি!"
+  },
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Soft rural evening crickets chirping outside a tin-roof house",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 60,
+    "afterText": "ওর মা একলা সংসার টানে, জানেন তো?"
+  },
+  {
+    "file": "audio/sfx-stove-crackle.mp3",
+    "name": "stove-crackle",
+    "prompt": "Soft wood stove fire crackling quietly indoors at evening",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 60,
+    "afterText": "ওর মা একলা সংসার টানে, জানেন তো?"
+  },
+  {
+    "file": "audio/sfx-pond-frogs.mp3",
+    "name": "pond-frogs",
+    "prompt": "Calm rural pond water lapping softly with distant frogs at dusk",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 67,
+    "afterText": "কী হইছে রে তোর?"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Old wooden walking cane tapping slowly on brick steps",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 67,
+    "afterText": "কী হইছে রে তোর?"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Quick playful goat bleat call",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 84,
+    "afterText": "দোকানের দিকেই তো আইতে দেখছি।"
+  },
+  {
+    "file": "audio/sfx-bell-jingle.mp3",
+    "name": "bell-jingle",
+    "prompt": "Small brass goat neck bell jingling gently",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 84,
+    "afterText": "দোকানের দিকেই তো আইতে দেখছি।"
+  },
+  {
+    "file": "audio/sfx-goat-happy.mp3",
+    "name": "goat-happy",
+    "prompt": "Long cheerful rising goat bleat sound effect outdoors",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 86,
+    "afterText": "হারাইলেও নিজে নিজে বাড়ি ফিরস।"
+  },
+  {
+    "file": "audio/sfx-coin-clink.mp3",
+    "name": "coin-clink",
+    "prompt": "Single metallic coin dropping onto tin and rolling on dirt",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 89,
+    "afterText": "আরে! আট আনা!"
+  },
+  {
+    "file": "audio/sfx-sparkle-shine.mp3",
+    "name": "sparkle-shine",
+    "prompt": "Bright gentle cartoon sparkle chime for clean shining cups",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 89,
+    "afterText": "আরে! আট আনা!"
+  },
+  {
+    "file": "audio/sfx-lantern-hiss.mp3",
+    "name": "lantern-hiss",
+    "prompt": "Soft warm kerosene hurricane lantern flame hiss in a quiet room at night",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 92,
+    "afterText": "তাইলে মন্টু ভাই চোর না! চল, আব্বারে কই!"
+  },
+  {
+    "file": "audio/sfx-emotional-pad.mp3",
+    "name": "emotional-pad",
+    "prompt": "Soft melancholic sad piano notes and warm emotional ambient pad, minimal slow",
+    "durationSeconds": 18,
+    "loop": true,
+    "lineIndex": 96,
+    "afterText": "এইডা দিয়া তোর দাদারে প্রথম চা খাওয়াইছিলাম।"
+  },
+  {
+    "file": "audio/sfx-tea-slurp.mp3",
+    "name": "tea-slurp",
+    "prompt": "Hot tea slurped noisily from a small glass cup",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 101,
+    "afterText": "দে দেখি, কেমন হইলো।"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Warm hopeful Bengali bansuri bamboo flute morning melody",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 113,
+    "afterText": "রাখছি, আব্বা। কাইল মন্টুর কাছে যামু।"
+  },
+  {
+    "file": "audio/sfx-sparkle-shine.mp3",
+    "name": "sparkle-shine",
+    "prompt": "Bright gentle cartoon sparkle chime for clean shining cups",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 124,
+    "afterText": "আপনে… আমারে কইলেন?"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm cheerful chuckle and friendly tea stall atmosphere",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 128,
+    "afterText": "হা হা! জব্বর হইছে!"
+  },
+  {
+    "file": "audio/sfx-milk-boil.mp3",
+    "name": "milk-boil",
+    "prompt": "Milk boiling over and sizzling onto hot clay stove",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 129,
+    "afterText": "চাচা! দুধ উথলাইয়া গেছে!"
+  },
+  {
+    "file": "audio/sfx-goat-happy.mp3",
+    "name": "goat-happy",
+    "prompt": "Long cheerful rising goat bleat sound effect outdoors",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 137,
+    "afterText": "আর এই নে, গোয়েন্দা সাবের বিস্কুট।"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm cheerful chuckle and friendly tea stall atmosphere",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 141,
+    "afterText": "ঠিক, ঠিক! অক্ষর খুব সুন্দর হইছে।"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Quick playful goat bleat call",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 150,
+    "afterText": "মানুষ নিজেই আরো ভালো হইতে চায়।"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm cheerful chuckle and friendly tea stall atmosphere",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 151,
+    "afterText": "তোরেও ভালো কইলাম তো, কালাচান!"
+  }
+]

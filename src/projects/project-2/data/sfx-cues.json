@@ -1,0 +1,167 @@
+[
+  {
+    "name": "tense-cinematic",
+    "filename": "sfx-tense-cinematic.mp3",
+    "prompt": "Dark suspenseful cinematic strings and deep pulsing tension underscore, slow dramatic",
+    "durationSeconds": 20,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 0,
+    "afterText": "",
+    "startSec": 0
+  },
+  {
+    "name": "emotional-piano",
+    "filename": "sfx-emotional-piano.mp3",
+    "prompt": "Soft melancholic emotional solo piano melody, warm intimate storytelling",
+    "durationSeconds": 20,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 10,
+    "afterText": "তার মা প্রায়ই তাকে বলতেন,",
+    "startSec": 78.67
+  },
+  {
+    "name": "leather-wallet",
+    "filename": "sfx-leather-wallet.mp3",
+    "prompt": "Picking up and opening a leather wallet softly",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 15,
+    "afterText": "রাকিব মানিব্যাগটি হাতে নিয়ে খুলে দেখল, ভেতরে অনেক টাকা এবং কিছু গুরুত্বপূর্ণ কাগজপত্র রয়েছে।",
+    "startSec": 115.19
+  },
+  {
+    "name": "gate-creak",
+    "filename": "sfx-gate-creak.mp3",
+    "prompt": "Heavy metal mansion gate creaking open slowly",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 19,
+    "afterText": "কিছুক্ষণ পর বাড়ির দারোয়ান বেরিয়ে এল।",
+    "startSec": 136.01
+  },
+  {
+    "name": "coins-clink",
+    "filename": "sfx-coins-clink.mp3",
+    "prompt": "Handful of small metal coins clinking softly in hand",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 46,
+    "afterText": "সে নিজের পকেট থেকে কিছু খুচরা টাকা বের করল। সারাদিন কাজ করে এটুকুই পেয়েছিল।",
+    "startSec": 252.13
+  },
+  {
+    "name": "warehouse-suspense",
+    "filename": "sfx-warehouse-suspense.mp3",
+    "prompt": "Low brooding suspense drone with distant metallic warehouse hum",
+    "durationSeconds": 20,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 54,
+    "afterText": "তবুও সে হাল ছাড়ল না।",
+    "startSec": 302.96
+  },
+  {
+    "name": "car-door",
+    "filename": "sfx-car-door.mp3",
+    "prompt": "Luxury car door closing softly outdoors",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 66,
+    "afterText": "এক বিকেলে সজল তার বাবার গুদামে যাওয়ার জন্য গাড়ি থেকে নামল।",
+    "startSec": 368.31
+  },
+  {
+    "name": "bottle-drop",
+    "filename": "sfx-bottle-drop.mp3",
+    "prompt": "Plastic water bottle dropping and bouncing on pavement",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 69,
+    "afterText": "পানি দেওয়ার সময় রাকিবের হাত থেকে বোতলটি পড়ে গেল। সজল নিচু হয়ে বোতলটি তুলে দিল।",
+    "startSec": 382.88
+  },
+  {
+    "name": "electric-spark",
+    "filename": "sfx-electric-spark.mp3",
+    "prompt": "Loud electrical short circuit spark buzz and crackle pop",
+    "durationSeconds": 2,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 88,
+    "afterText": "হঠাৎ গুদামের পেছনের বৈদ্যুতিক তারে শর্ট সার্কিট হলো।",
+    "startSec": 452.83
+  },
+  {
+    "name": "fire-roar",
+    "filename": "sfx-fire-roar.mp3",
+    "prompt": "Intense roaring building fire flames crackling and burning wood",
+    "durationSeconds": 20,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 89,
+    "afterText": "মুহূর্তের মধ্যে আগুন ছড়িয়ে পড়তে শুরু করল।",
+    "startSec": 457.71
+  },
+  {
+    "name": "fire-alarm",
+    "filename": "sfx-fire-alarm.mp3",
+    "prompt": "Urgent industrial warehouse fire alarm ringing continuously",
+    "durationSeconds": 15,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 90,
+    "afterText": "প্রথমে কেউ বুঝতে পারেনি কী হচ্ছে। কিন্তু কয়েক সেকেন্ডের মধ্যেই চারদিকে ধোঁয়া ছড়িয়ে গেল।",
+    "startSec": 461.26
+  },
+  {
+    "name": "crate-crash",
+    "filename": "sfx-crate-crash.mp3",
+    "prompt": "Heavy wooden cargo crates crashing down in a warehouse",
+    "durationSeconds": 2,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 93,
+    "afterText": "কিন্তু আগুনের কারণে সামনের দরজাটি বন্ধ হয়ে গেছে। গুদামের ভেতরে মালামালের স্তূপ পড়ে পথ আটকে দিয়েছে।",
+    "startSec": 474.85
+  },
+  {
+    "name": "rescue-intense",
+    "filename": "sfx-rescue-intense.mp3",
+    "prompt": "Intense urgent orchestral percussion and dramatic rescue tension music",
+    "durationSeconds": 20,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 102,
+    "afterText": "রাকিব এক মুহূর্ত দেরি করল না।",
+    "startSec": 513.69
+  },
+  {
+    "name": "fire-siren",
+    "filename": "sfx-fire-siren.mp3",
+    "prompt": "Emergency fire truck siren approaching at night",
+    "durationSeconds": 6,
+    "loop": false,
+    "promptInfluence": 0.7,
+    "lineIndex": 117,
+    "afterText": "কিছুক্ষণের মধ্যেই ফায়ার সার্ভিসের গাড়ি এসে পৌঁছাল।",
+    "startSec": 582.32
+  },
+  {
+    "name": "inspirational-orchestral",
+    "filename": "sfx-inspirational-orchestral.mp3",
+    "prompt": "Warm uplifting inspirational orchestral strings and hopeful piano swell",
+    "durationSeconds": 22,
+    "loop": true,
+    "promptInfluence": 0.55,
+    "lineIndex": 153,
+    "afterText": "আপনি সত্যিই একজন ভালো মানুষ তৈরি করেছেন।",
+    "startSec": 752.22
+  }
+]

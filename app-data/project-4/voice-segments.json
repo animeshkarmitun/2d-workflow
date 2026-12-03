@@ -1,0 +1,917 @@
+{
+  "totalDurationSec": 506.7,
+  "segments": [
+    {
+      "speaker": "villain",
+      "text": "মন্টু, জলদি! মাস্টার সাব বইসা আছে!",
+      "startSec": 0,
+      "endSec": 2.88
+    },
+    {
+      "speaker": "young",
+      "text": "চিনি… না লবণ? দুইটাই তো সাদা!",
+      "startSec": 3.38,
+      "endSec": 7.3
+    },
+    {
+      "speaker": "young",
+      "text": "এই যে স্যার, গরম গরম চা!",
+      "startSec": 7.65,
+      "endSec": 9.89
+    },
+    {
+      "speaker": "deep",
+      "text": "চিনি এক চামচ দিছস তো?",
+      "startSec": 10.39,
+      "endSec": 12.39
+    },
+    {
+      "speaker": "young",
+      "text": "জি স্যার, গুইনা এক চামচ!",
+      "startSec": 12.89,
+      "endSec": 15.13
+    },
+    {
+      "speaker": "deep",
+      "text": "আরে বাপ! এইডা চা, না লবণ-পানি?",
+      "startSec": 15.63,
+      "endSec": 19.39
+    },
+    {
+      "speaker": "villain",
+      "text": "তোর মাথায় কী আছে? গোবর?",
+      "startSec": 21.89,
+      "endSec": 24.29
+    },
+    {
+      "speaker": "young",
+      "text": "বয়াম দুইটা একই রকম, চাচা…",
+      "startSec": 24.79,
+      "endSec": 27.35
+    },
+    {
+      "speaker": "deep",
+      "text": "থাক থাক, হাবিব। ছোট মানুষ।",
+      "startSec": 27.85,
+      "endSec": 30.41
+    },
+    {
+      "speaker": "deep",
+      "text": "আরে! এই ছাগল কার? আমার পত্রিকা!",
+      "startSec": 30.76,
+      "endSec": 33.96
+    },
+    {
+      "speaker": "villain",
+      "text": "যা! ভাগ এইখান থেইকা!",
+      "startSec": 34.46,
+      "endSec": 36.3
+    },
+    {
+      "speaker": "ghost",
+      "text": "এই! আমার লাল ফিতা খাইয়া ফালাইলি!",
+      "startSec": 39.8,
+      "endSec": 42.52
+    },
+    {
+      "speaker": "male",
+      "text": "কালাচান! ছাড়, বেকুব ছাগল!",
+      "startSec": 43.02,
+      "endSec": 45.66
+    },
+    {
+      "speaker": "male",
+      "text": "কথা শুনস না ক্যান? মাইর খাবি!",
+      "startSec": 46.01,
+      "endSec": 48.49
+    },
+    {
+      "speaker": "ghost",
+      "text": "দেখছস? তোরে পাত্তাই দেয় না।",
+      "startSec": 49.99,
+      "endSec": 52.55
+    },
+    {
+      "speaker": "male",
+      "text": "পাত্তা দিবো না মানে? আমি ওর মালিক!",
+      "startSec": 53.05,
+      "endSec": 55.61
+    },
+    {
+      "speaker": "villain",
+      "text": "কাপ ধোয়া এখনো শেষ হয় নাই?",
+      "startSec": 58.11,
+      "endSec": 60.03
+    },
+    {
+      "speaker": "young",
+      "text": "জি, ধুইতাছি চাচা…",
+      "startSec": 60.53,
+      "endSec": 62.37
+    },
+    {
+      "speaker": "villain",
+      "text": "সারাদিন খালি ঢিলামি!",
+      "startSec": 62.87,
+      "endSec": 65.03
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা, এই মগটাও ধুইয়া দেই?",
+      "startSec": 65.53,
+      "endSec": 67.69
+    },
+    {
+      "speaker": "villain",
+      "text": "ঐ মগে হাত দিবি না!",
+      "startSec": 68.19,
+      "endSec": 69.79
+    },
+    {
+      "speaker": "young",
+      "text": "ভাঙা মগ, তাই ভাবলাম…",
+      "startSec": 70.29,
+      "endSec": 72.77
+    },
+    {
+      "speaker": "villain",
+      "text": "ভাঙা হোক, আমার মগ!",
+      "startSec": 73.27,
+      "endSec": 75.27
+    },
+    {
+      "speaker": "villain",
+      "text": "আবার ভাঙছস! বেতন থেইকা কাটুম!",
+      "startSec": 75.62,
+      "endSec": 78.42
+    },
+    {
+      "speaker": "young",
+      "text": "আমি তো চেষ্টা করি…",
+      "startSec": 78.92,
+      "endSec": 80.84
+    },
+    {
+      "speaker": "villain",
+      "text": "আব্বা, এই পোলা দিয়া কিচ্ছু হইবো না।",
+      "startSec": 82.34,
+      "endSec": 85.06
+    },
+    {
+      "speaker": "elder",
+      "text": "হুম… মগটা এখনো রাখছস দেখি।",
+      "startSec": 85.56,
+      "endSec": 88.68
+    },
+    {
+      "speaker": "male",
+      "text": "চল! চল কইতাছি!",
+      "startSec": 90.68,
+      "endSec": 92.36
+    },
+    {
+      "speaker": "male",
+      "text": "আল্লাহ রে, এখন বইসা পড়ছে!",
+      "startSec": 92.71,
+      "endSec": 94.95
+    },
+    {
+      "speaker": "ghost",
+      "text": "স্কুলে দেরি হইলে মাস্টার সাব কান ধরাইবো।",
+      "startSec": 95.45,
+      "endSec": 98.57
+    },
+    {
+      "speaker": "ghost",
+      "text": "কালাচান, তোর শিং দুইটা কী সুন্দর বাঁকা!",
+      "startSec": 98.92,
+      "endSec": 102.76
+    },
+    {
+      "speaker": "male",
+      "text": "অ্যাঁ? এইডা কী হইলো?",
+      "startSec": 104.56,
+      "endSec": 106.48
+    },
+    {
+      "speaker": "male",
+      "text": "কালাচান, তুই দুনিয়ার সেরা ছাগল! রাজা ছাগল!",
+      "startSec": 106.83,
+      "endSec": 110.91
+    },
+    {
+      "speaker": "male",
+      "text": "আবার পিঠ দেখায়!",
+      "startSec": 112.31,
+      "endSec": 113.83
+    },
+    {
+      "speaker": "ghost",
+      "text": "মিছা কথা ছাগলেও বোঝে।",
+      "startSec": 114.33,
+      "endSec": 116.57
+    },
+    {
+      "speaker": "male",
+      "text": "তাইলে কী কমু?",
+      "startSec": 117.07,
+      "endSec": 118.35
+    },
+    {
+      "speaker": "ghost",
+      "text": "সত্যি যা ভালো, তাই ক।",
+      "startSec": 118.85,
+      "endSec": 121.41
+    },
+    {
+      "speaker": "male",
+      "text": "সত্যি ভালো? ও তো খালি খায়!",
+      "startSec": 121.91,
+      "endSec": 124.47
+    },
+    {
+      "speaker": "villain",
+      "text": "সকালে আছিল তিন টাকা…",
+      "startSec": 128.97,
+      "endSec": 131.29
+    },
+    {
+      "speaker": "villain",
+      "text": "এখন আড়াই টাকা? আট আনা কই গেলো?",
+      "startSec": 131.64,
+      "endSec": 135
+    },
+    {
+      "speaker": "villain",
+      "text": "মন্টু, ক্যাশে হাত দিছিলি?",
+      "startSec": 135.35,
+      "endSec": 137.59
+    },
+    {
+      "speaker": "young",
+      "text": "খালি খুচরা ফেরত দিছি, চাচা।",
+      "startSec": 138.09,
+      "endSec": 140.33
+    },
+    {
+      "speaker": "villain",
+      "text": "আট আনা কি পাখা মেইলা উইড়া গেলো?",
+      "startSec": 142.33,
+      "endSec": 144.81
+    },
+    {
+      "speaker": "young",
+      "text": "আমি নেই নাই, চাচা! আল্লাহর কসম!",
+      "startSec": 145.31,
+      "endSec": 148.03
+    },
+    {
+      "speaker": "young",
+      "text": "রহিম চাচা দুই টাকা দিছে, দেড় টাকা ফেরত দিছি!",
+      "startSec": 148.38,
+      "endSec": 151.66
+    },
+    {
+      "speaker": "villain",
+      "text": "চুপ! তোর মতো পোলাগো আমি ভালো কইরা চিনি!",
+      "startSec": 152.16,
+      "endSec": 155.36
+    },
+    {
+      "speaker": "young",
+      "text": "আমি চোর না…",
+      "startSec": 155.86,
+      "endSec": 157.38
+    },
+    {
+      "speaker": "deep",
+      "text": "হাবিব, প্রমাণ ছাড়া এমন কথা কইও না।",
+      "startSec": 157.88,
+      "endSec": 160.92
+    },
+    {
+      "speaker": "villain",
+      "text": "আপনে জানেন না, মাস্টার সাব।",
+      "startSec": 161.42,
+      "endSec": 163.5
+    },
+    {
+      "speaker": "young",
+      "text": "আমি আর আসুম না, চাচা।",
+      "startSec": 164,
+      "endSec": 166.08
+    },
+    {
+      "speaker": "deep",
+      "text": "হাবিব, আমার চা কই?",
+      "startSec": 169.58,
+      "endSec": 171.34
+    },
+    {
+      "speaker": "villain",
+      "text": "দিতাছি, দিতাছি!",
+      "startSec": 171.84,
+      "endSec": 173.2
+    },
+    {
+      "speaker": "villain",
+      "text": "কার কয় চামচ… কার আদা…?",
+      "startSec": 173.55,
+      "endSec": 176.11
+    },
+    {
+      "speaker": "deep",
+      "text": "এইডা চা, না সরবত? পাঁচ চামচ চিনি!",
+      "startSec": 176.61,
+      "endSec": 180.05
+    },
+    {
+      "speaker": "female",
+      "text": "ভাত আনলাম। মন্টু কই?",
+      "startSec": 183.05,
+      "endSec": 185.13
+    },
+    {
+      "speaker": "villain",
+      "text": "চোর পোলা, বিদায় করছি।",
+      "startSec": 185.63,
+      "endSec": 187.63
+    },
+    {
+      "speaker": "female",
+      "text": "চোর? প্রমাণ পাইছেন?",
+      "startSec": 188.13,
+      "endSec": 190.05
+    },
+    {
+      "speaker": "female",
+      "text": "বকা খাইয়া কেউ কোনদিন শিখছে?",
+      "startSec": 190.4,
+      "endSec": 192.72
+    },
+    {
+      "speaker": "female",
+      "text": "পোলাডা কাইন্দা কাইন্দা গেছে, রাস্তায় দেখলাম।",
+      "startSec": 193.07,
+      "endSec": 196.59
+    },
+    {
+      "speaker": "female",
+      "text": "ওর মা একলা সংসার টানে, জানেন তো?",
+      "startSec": 196.94,
+      "endSec": 200.14
+    },
+    {
+      "speaker": "female",
+      "text": "আইজ এত সকাল সকাল আইলি?",
+      "startSec": 202.64,
+      "endSec": 205.04
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা… আইজ ছুটি দিছে, মা।",
+      "startSec": 205.54,
+      "endSec": 208.34
+    },
+    {
+      "speaker": "female",
+      "text": "ভালো। কাইল বেতন দিলে চাল আনিস।",
+      "startSec": 208.84,
+      "endSec": 212.12
+    },
+    {
+      "speaker": "female",
+      "text": "হাঁড়ি তো খালি, বাপ।",
+      "startSec": 212.47,
+      "endSec": 214.47
+    },
+    {
+      "speaker": "female",
+      "text": "তোর চাচা মানুষ ভালো, রাগ খালি মুখে।",
+      "startSec": 214.82,
+      "endSec": 218.58
+    },
+    {
+      "speaker": "young",
+      "text": "আমি একটু পুকুরপাড়ে যাই, মা।",
+      "startSec": 221.58,
+      "endSec": 223.66
+    },
+    {
+      "speaker": "female",
+      "text": "কী হইছে রে তোর?",
+      "startSec": 224.16,
+      "endSec": 225.36
+    },
+    {
+      "speaker": "elder",
+      "text": "চোর কইছে বইলা মন খারাপ?",
+      "startSec": 228.36,
+      "endSec": 230.44
+    },
+    {
+      "speaker": "young",
+      "text": "দাদু, আমি সত্যি নেই নাই।",
+      "startSec": 230.94,
+      "endSec": 233.42
+    },
+    {
+      "speaker": "elder",
+      "text": "আমি জানি। তোরে একটা কথা জিগাই?",
+      "startSec": 233.92,
+      "endSec": 236.8
+    },
+    {
+      "speaker": "young",
+      "text": "জি, কন।",
+      "startSec": 237.3,
+      "endSec": 238.58
+    },
+    {
+      "speaker": "elder",
+      "text": "মাস্টার সাব চিনি কয় চামচ খায়?",
+      "startSec": 239.08,
+      "endSec": 241.48
+    },
+    {
+      "speaker": "young",
+      "text": "এক চামচ। রহিম চাচা আদা বেশি খায়।",
+      "startSec": 241.98,
+      "endSec": 245.42
+    },
+    {
+      "speaker": "young",
+      "text": "সবারটা আমার মনে থাকে।",
+      "startSec": 245.77,
+      "endSec": 247.93
+    },
+    {
+      "speaker": "elder",
+      "text": "হাবিব আইজ মাস্টাররে পাঁচ চামচ দিছে!",
+      "startSec": 248.43,
+      "endSec": 251.39
+    },
+    {
+      "speaker": "young",
+      "text": "পাঁচ চামচ! হি হি…",
+      "startSec": 251.89,
+      "endSec": 253.73
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা তো কয় আমার মাথায় গোবর।",
+      "startSec": 254.08,
+      "endSec": 257.04
+    },
+    {
+      "speaker": "elder",
+      "text": "গোবর দিয়াই তো ধান ফলে, বোকা!",
+      "startSec": 257.54,
+      "endSec": 260.34
+    },
+    {
+      "speaker": "elder",
+      "text": "তোর মাথা খুব ভালো রে, মন্টু।",
+      "startSec": 260.69,
+      "endSec": 263.09
+    },
+    {
+      "speaker": "young",
+      "text": "সত্যি কইতাছেন, দাদু?",
+      "startSec": 263.59,
+      "endSec": 265.43
+    },
+    {
+      "speaker": "elder",
+      "text": "মিছা কমু ক্যান? কাইল একবার আয়।",
+      "startSec": 265.93,
+      "endSec": 268.57
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা যদি আবার চোর কয়?",
+      "startSec": 269.07,
+      "endSec": 270.99
+    },
+    {
+      "speaker": "elder",
+      "text": "কইবো না। দেখিস।",
+      "startSec": 271.49,
+      "endSec": 273.33
+    },
+    {
+      "speaker": "male",
+      "text": "কালাচান আবার হারাইছে!",
+      "startSec": 275.83,
+      "endSec": 277.51
+    },
+    {
+      "speaker": "ghost",
+      "text": "দোকানের দিকেই তো আইতে দেখছি।",
+      "startSec": 278.01,
+      "endSec": 280.01
+    },
+    {
+      "speaker": "male",
+      "text": "কালাচান, তুই তো সব রাস্তা চিনস।",
+      "startSec": 281.41,
+      "endSec": 284.05
+    },
+    {
+      "speaker": "male",
+      "text": "হারাইলেও নিজে নিজে বাড়ি ফিরস।",
+      "startSec": 284.4,
+      "endSec": 286.88
+    },
+    {
+      "speaker": "male",
+      "text": "কাম করছে, নুপুর! তুই ঠিক কইছিলি!",
+      "startSec": 288.68,
+      "endSec": 291.8
+    },
+    {
+      "speaker": "ghost",
+      "text": "ঐখানে কী রে?",
+      "startSec": 292.3,
+      "endSec": 293.42
+    },
+    {
+      "speaker": "ghost",
+      "text": "আরে! আট আনা!",
+      "startSec": 293.77,
+      "endSec": 295.37
+    },
+    {
+      "speaker": "male",
+      "text": "কালাচান তো সারাদিন দোকানের চারপাশে ঘুরছে!",
+      "startSec": 297.87,
+      "endSec": 300.99
+    },
+    {
+      "speaker": "ghost",
+      "text": "তাইলে মন্টু ভাই চোর না! চল, আব্বারে কই!",
+      "startSec": 301.49,
+      "endSec": 304.77
+    },
+    {
+      "speaker": "ghost",
+      "text": "আব্বা, এইডা দোকানের বেঞ্চের নিচে পাইছি।",
+      "startSec": 307.27,
+      "endSec": 310.07
+    },
+    {
+      "speaker": "ghost",
+      "text": "কালাচান খুঁইজা দিছে!",
+      "startSec": 310.42,
+      "endSec": 312.26
+    },
+    {
+      "speaker": "ghost",
+      "text": "মন্টু ভাই নেয় নাই, আব্বা।",
+      "startSec": 312.61,
+      "endSec": 314.61
+    },
+    {
+      "speaker": "ghost",
+      "text": "আব্বা, এই ভাঙা মগটা ফালাও না ক্যান?",
+      "startSec": 318.11,
+      "endSec": 320.99
+    },
+    {
+      "speaker": "villain",
+      "text": "এইডা দিয়া তোর দাদারে প্রথম চা খাওয়াইছিলাম।",
+      "startSec": 321.49,
+      "endSec": 324.69
+    },
+    {
+      "speaker": "ghost",
+      "text": "তুমি তখন আমার মতো ছোট আছিলা?",
+      "startSec": 325.19,
+      "endSec": 327.51
+    },
+    {
+      "speaker": "villain",
+      "text": "তোর চাইতে একটু বড়। শোন…",
+      "startSec": 328.01,
+      "endSec": 330.65
+    },
+    {
+      "speaker": "young",
+      "text": "আব্বা, আমি নিজে বানাইছি!",
+      "startSec": 332.15,
+      "endSec": 334.15
+    },
+    {
+      "speaker": "young",
+      "text": "তুমি আদা দিয়া খাও, তাই আদাও দিছি!",
+      "startSec": 334.5,
+      "endSec": 337.14
+    },
+    {
+      "speaker": "narrator",
+      "text": "দে দেখি, কেমন হইলো।",
+      "startSec": 337.64,
+      "endSec": 339.64
+    },
+    {
+      "speaker": "narrator",
+      "text": "চিনি একটু বেশি হইছে…",
+      "startSec": 342.84,
+      "endSec": 344.84
+    },
+    {
+      "speaker": "narrator",
+      "text": "কিন্তু আমি আদা খাই, তুই মনে রাখছস!",
+      "startSec": 345.19,
+      "endSec": 347.91
+    },
+    {
+      "speaker": "young",
+      "text": "সত্যি, আব্বা?",
+      "startSec": 348.41,
+      "endSec": 349.93
+    },
+    {
+      "speaker": "villain",
+      "text": "সেই এক কথার লাইগা আইজ আমার চা-দোকান।",
+      "startSec": 351.43,
+      "endSec": 354.55
+    },
+    {
+      "speaker": "ghost",
+      "text": "তাইলে মন্টু ভাইরে তুমি কী কও, আব্বা?",
+      "startSec": 355.05,
+      "endSec": 358.09
+    },
+    {
+      "speaker": "villain",
+      "text": "খালি বকা দেই…",
+      "startSec": 359.09,
+      "endSec": 360.77
+    },
+    {
+      "speaker": "ghost",
+      "text": "কালাচানরে বকলে আসে না। ভালো কইলে আসে।",
+      "startSec": 361.27,
+      "endSec": 364.71
+    },
+    {
+      "speaker": "villain",
+      "text": "এখন ছাগলের কাছে শিখতে হইবো?",
+      "startSec": 365.21,
+      "endSec": 367.61
+    },
+    {
+      "speaker": "ghost",
+      "text": "হ!",
+      "startSec": 368.11,
+      "endSec": 368.91
+    },
+    {
+      "speaker": "elder",
+      "text": "মগটা এখনো রাখছস, হাবিব?",
+      "startSec": 369.41,
+      "endSec": 371.49
+    },
+    {
+      "speaker": "villain",
+      "text": "রাখছি, আব্বা। কাইল মন্টুর কাছে যামু।",
+      "startSec": 371.99,
+      "endSec": 374.63
+    },
+    {
+      "speaker": "villain",
+      "text": "আইবো তো পোলাডা?",
+      "startSec": 377.13,
+      "endSec": 378.57
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা… দাদু আইতে কইছিল।",
+      "startSec": 379.07,
+      "endSec": 381.63
+    },
+    {
+      "speaker": "villain",
+      "text": "মন্টু, আট আনা পাওয়া গেছে। ছাগলে ফালাইছিল।",
+      "startSec": 382.13,
+      "endSec": 386.05
+    },
+    {
+      "speaker": "villain",
+      "text": "তোরে চোর কইছি… মাফ কইরা দিস, বাপ।",
+      "startSec": 386.4,
+      "endSec": 390.16
+    },
+    {
+      "speaker": "young",
+      "text": "দাদু কইছিল, আপনে আর কইবেন না।",
+      "startSec": 390.66,
+      "endSec": 393.3
+    },
+    {
+      "speaker": "deep",
+      "text": "হাবিব, এক কাপ চা দাও।",
+      "startSec": 395.8,
+      "endSec": 397.72
+    },
+    {
+      "speaker": "young",
+      "text": "স্যার, চিনি এক চামচ, তাই না?",
+      "startSec": 398.22,
+      "endSec": 401.1
+    },
+    {
+      "speaker": "deep",
+      "text": "বাহ! তোর মনে আছে?",
+      "startSec": 401.6,
+      "endSec": 403.44
+    },
+    {
+      "speaker": "villain",
+      "text": "মন্টু, তুই কারো চা কোনদিন ভুল করস না।",
+      "startSec": 403.94,
+      "endSec": 407.3
+    },
+    {
+      "speaker": "villain",
+      "text": "এইডা আমিও পারি না। কাইল পাঁচ চামচ দিছি!",
+      "startSec": 407.65,
+      "endSec": 411.33
+    },
+    {
+      "speaker": "deep",
+      "text": "হ, সাক্ষী আমি!",
+      "startSec": 411.83,
+      "endSec": 413.59
+    },
+    {
+      "speaker": "young",
+      "text": "আপনে… আমারে কইলেন?",
+      "startSec": 414.09,
+      "endSec": 416.25
+    },
+    {
+      "speaker": "villain",
+      "text": "হ। আমার দোকানে তুই-ই সবচেয়ে কামের।",
+      "startSec": 416.75,
+      "endSec": 420.03
+    },
+    {
+      "speaker": "villain",
+      "text": "আর বেতন? এক পয়সাও কাটুম না!",
+      "startSec": 420.38,
+      "endSec": 423.42
+    },
+    {
+      "speaker": "young",
+      "text": "স্যার, এইবার লবণ না, চিনি!",
+      "startSec": 423.92,
+      "endSec": 426.8
+    },
+    {
+      "speaker": "deep",
+      "text": "হা হা! জব্বর হইছে!",
+      "startSec": 427.3,
+      "endSec": 429.62
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা! দুধ উথলাইয়া গেছে!",
+      "startSec": 431.62,
+      "endSec": 434.02
+    },
+    {
+      "speaker": "villain",
+      "text": "আরে বেকু—",
+      "startSec": 434.52,
+      "endSec": 435.64
+    },
+    {
+      "speaker": "villain",
+      "text": "সমস্যা নাই। মুইছা আবার বসা।",
+      "startSec": 438.14,
+      "endSec": 440.7
+    },
+    {
+      "speaker": "young",
+      "text": "আপনে… বকলেন না?",
+      "startSec": 441.2,
+      "endSec": 443.2
+    },
+    {
+      "speaker": "villain",
+      "text": "শিখতাছি, বাপ। শিখতাছি।",
+      "startSec": 443.7,
+      "endSec": 446.34
+    },
+    {
+      "speaker": "male",
+      "text": "বয়ামে নাম লেইখা দিলাম, আর গুলাইবো না!",
+      "startSec": 448.84,
+      "endSec": 451.4
+    },
+    {
+      "speaker": "villain",
+      "text": "শাবাশ! লেখা তো মুক্তার মতো!",
+      "startSec": 451.9,
+      "endSec": 454.86
+    },
+    {
+      "speaker": "ghost",
+      "text": "লবণ আমি লেখছি!",
+      "startSec": 455.36,
+      "endSec": 457.12
+    },
+    {
+      "speaker": "villain",
+      "text": "আর এই নে, গোয়েন্দা সাবের বিস্কুট।",
+      "startSec": 457.62,
+      "endSec": 460.42
+    },
+    {
+      "speaker": "deep",
+      "text": "এই ছাগলরেও তারিফ, হাবিব?",
+      "startSec": 462.22,
+      "endSec": 464.54
+    },
+    {
+      "speaker": "deep",
+      "text": "কিন্তু লবণ বানান তো ভুল, মূর্ধন্য ণ!",
+      "startSec": 464.89,
+      "endSec": 468.09
+    },
+    {
+      "speaker": "ghost",
+      "text": "স্যার, খালি দোষ ধরেন ক্যান?",
+      "startSec": 468.59,
+      "endSec": 470.99
+    },
+    {
+      "speaker": "deep",
+      "text": "ঠিক, ঠিক! অক্ষর খুব সুন্দর হইছে।",
+      "startSec": 471.49,
+      "endSec": 474.61
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা, আপনের চা।",
+      "startSec": 477.11,
+      "endSec": 478.95
+    },
+    {
+      "speaker": "villain",
+      "text": "আদা বেশি, চিনি কম… তুই জানলি ক্যামনে?",
+      "startSec": 479.45,
+      "endSec": 483.13
+    },
+    {
+      "speaker": "young",
+      "text": "আপনেরটাও তো মনে রাখি, চাচা।",
+      "startSec": 483.63,
+      "endSec": 485.95
+    },
+    {
+      "speaker": "villain",
+      "text": "এই মগে আমার আব্বা আমার প্রথম চা খাইছিল।",
+      "startSec": 486.45,
+      "endSec": 489.57
+    },
+    {
+      "speaker": "villain",
+      "text": "আইজ থেইকা এইডা তোর।",
+      "startSec": 489.92,
+      "endSec": 491.76
+    },
+    {
+      "speaker": "young",
+      "text": "আমার?",
+      "startSec": 492.26,
+      "endSec": 493.14
+    },
+    {
+      "speaker": "young",
+      "text": "মায়েরে গিয়া কমু, চাচা আমারে মগ দিছে!",
+      "startSec": 493.49,
+      "endSec": 496.45
+    },
+    {
+      "speaker": "elder",
+      "text": "মন থেইকা ভালোটা কইলে…",
+      "startSec": 496.95,
+      "endSec": 498.87
+    },
+    {
+      "speaker": "elder",
+      "text": "মানুষ নিজেই আরো ভালো হইতে চায়।",
+      "startSec": 499.22,
+      "endSec": 501.94
+    },
+    {
+      "speaker": "villain",
+      "text": "তোরেও ভালো কইলাম তো, কালাচান!",
+      "startSec": 504.14,
+      "endSec": 506.7
+    }
+  ]
+}

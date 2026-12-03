@@ -1,0 +1,184 @@
+[Scene 1 — হাবিবের চা-দোকান, সকাল (Cold Open)]
+[sfx: rooster-morning | Distant village rooster crowing in calm Bangladesh morning | 3.0s]
+[sfx: village-birds | Gentle morning village birds chirping with soft breeze in trees | 12s | loop]
+[sfx: kettle-boil | Steaming aluminium tea kettle simmering on a village clay stove | 8s | loop]
+[villain] মন্টু, জলদি! মাস্টার সাব বইসা আছে!
+[young] চিনি… না লবণ? দুইটাই তো সাদা!
+[young] এই যে স্যার, গরম গরম চা!
+[deep] চিনি এক চামচ দিছস তো?
+[young] জি স্যার, গুইনা এক চামচ!
+[deep] আরে বাপ! এইডা চা, না লবণ-পানি? [sfx: tea-slurp | Hot tea slurped noisily from a small glass cup | 1.5s] [sfx: comic-boing | Playful cartoon startled boing and spit take sound effect | 1.5s] [sfx: gamcha-snap | Crisp cloth towel snapping loudly in air | 1.2s] [pause: 2.5s]
+[villain] তোর মাথায় কী আছে? গোবর? [sfx: comic-twang | Light comedic cartoon jaw harp twang | 1.5s]
+[young] বয়াম দুইটা একই রকম, চাচা…
+[deep] থাক থাক, হাবিব। ছোট মানুষ।
+[deep] আরে! এই ছাগল কার? আমার পত্রিকা! [sfx: goat-chew | Goat munching paper and fabric noisily | 2.0s]
+[villain] যা! ভাগ এইখান থেইকা! [sfx: comic-thud | Light playful cartoon dull thud sound effect | 1.2s] [sfx: goat-short | Quick playful goat bleat call | 1.2s] [sfx: bell-jingle | Small brass goat neck bell jingling gently | 1.5s] [pause: 3.5s]
+
+[Scene 2 — স্কুলের পথ, বাবলু, নুপুর ও কালাচান]
+[ghost] এই! আমার লাল ফিতা খাইয়া ফালাইলি! [sfx: goat-chew | Goat munching paper and fabric noisily | 2.0s]
+[male] কালাচান! ছাড়, বেকুব ছাগল!
+[male] কথা শুনস না ক্যান? মাইর খাবি! [sfx: goat-annoyed | Short grumpy low goat bleat sound effect outdoors | 1.5s] [pause: 1.5s]
+[ghost] দেখছস? তোরে পাত্তাই দেয় না।
+[male] পাত্তা দিবো না মানে? আমি ওর মালিক! [pause: 2.5s]
+
+[Scene 3 — পরের দিন, চা-দোকান]
+[villain] কাপ ধোয়া এখনো শেষ হয় নাই? [sfx: cup-splash | Splashing water washing ceramic and glass teacups in a bucket | 3.5s]
+[young] জি, ধুইতাছি চাচা…
+[villain] সারাদিন খালি ঢিলামি!
+[young] চাচা, এই মগটাও ধুইয়া দেই?
+[villain] ঐ মগে হাত দিবি না!
+[young] ভাঙা মগ, তাই ভাবলাম…
+[villain] ভাঙা হোক, আমার মগ!
+[villain] আবার ভাঙছস! বেতন থেইকা কাটুম! [sfx: glass-shatter | Single small glass teacup dropping and shattering on dirt floor | 2.0s]
+[young] আমি তো চেষ্টা করি… [pause: 1.5s]
+[villain] আব্বা, এই পোলা দিয়া কিচ্ছু হইবো না।
+[elder] হুম… মগটা এখনো রাখছস দেখি। [sfx: cane-tap | Old wooden walking cane tapping slowly on brick steps | 2.5s] [pause: 2.0s]
+
+[Scene 4 — স্কুলের পথে বটতলা, বাবলু ও নুপুর]
+[male] চল! চল কইতাছি!
+[male] আল্লাহ রে, এখন বইসা পড়ছে! [sfx: comic-thud | Light playful cartoon dull thud sound effect | 1.2s]
+[ghost] স্কুলে দেরি হইলে মাস্টার সাব কান ধরাইবো।
+[ghost] কালাচান, তোর শিং দুইটা কী সুন্দর বাঁকা! [sfx: goat-happy | Long cheerful rising goat bleat sound effect outdoors | 2.0s] [sfx: bell-jingle | Small brass goat neck bell jingling gently | 1.5s] [pause: 1.8s]
+[male] অ্যাঁ? এইডা কী হইলো?
+[male] কালাচান, তুই দুনিয়ার সেরা ছাগল! রাজা ছাগল! [sfx: goat-annoyed | Short grumpy low goat bleat sound effect outdoors | 1.5s] [pause: 1.4s]
+[male] আবার পিঠ দেখায়!
+[ghost] মিছা কথা ছাগলেও বোঝে।
+[male] তাইলে কী কমু?
+[ghost] সত্যি যা ভালো, তাই ক।
+[male] সত্যি ভালো? ও তো খালি খায়! [sfx: hoof-tap | Goat hooves tapping lightly on wooden dirt floor | 1.8s] [sfx: tin-rattle | Small tin cashbox lid rattling | 1.5s] [sfx: coin-clink | Single metallic coin dropping onto tin and rolling on dirt | 1.5s] [pause: 4.5s]
+
+[Scene 5 — দুপুর, চা-দোকান (আট আনা চুরি)]
+[villain] সকালে আছিল তিন টাকা… [sfx: tin-rattle | Small tin cashbox lid rattling | 1.5s]
+[villain] এখন আড়াই টাকা? আট আনা কই গেলো?
+[villain] মন্টু, ক্যাশে হাত দিছিলি? [sfx: clock-tick-comic | Light playful cartoon pizzicato suspense tick-tock loop | 8s | loop]
+[young] খালি খুচরা ফেরত দিছি, চাচা। [pause: 2.0s]
+[villain] আট আনা কি পাখা মেইলা উইড়া গেলো? [sfx: tension-drum | Short dramatic percussive tension hit for heated village argument | 2.0s]
+[young] আমি নেই নাই, চাচা! আল্লাহর কসম!
+[young] রহিম চাচা দুই টাকা দিছে, দেড় টাকা ফেরত দিছি!
+[villain] চুপ! তোর মতো পোলাগো আমি ভালো কইরা চিনি!
+[young] আমি চোর না… [sfx: ektara-sad | Melancholic slow Bengali ektara single-string folk melody with soft bamboo flute | 12s | loop]
+[deep] হাবিব, প্রমাণ ছাড়া এমন কথা কইও না।
+[villain] আপনে জানেন না, মাস্টার সাব।
+[young] আমি আর আসুম না, চাচা। [sfx: radio-folk-bg | Faint vintage pocket transistor radio playing warm muffled Bengali folk tune | 10s | loop] [sfx: radio-click | Mechanical click turning off vintage pocket transistor radio | 1.0s] [pause: 3.5s]
+
+[Scene 6 — বিকেল, চা-দোকান (পাঁচ চামচ চিনি ও রোকেয়া)]
+[deep] হাবিব, আমার চা কই?
+[villain] দিতাছি, দিতাছি!
+[villain] কার কয় চামচ… কার আদা…?
+[deep] এইডা চা, না সরবত? পাঁচ চামচ চিনি! [sfx: tea-slurp | Hot tea slurped noisily from a small glass cup | 1.5s] [sfx: comic-boing | Playful cartoon startled boing and spit take sound effect | 1.5s] [pause: 3.0s]
+[female] ভাত আনলাম। মন্টু কই?
+[villain] চোর পোলা, বিদায় করছি।
+[female] চোর? প্রমাণ পাইছেন?
+[female] বকা খাইয়া কেউ কোনদিন শিখছে?
+[female] পোলাডা কাইন্দা কাইন্দা গেছে, রাস্তায় দেখলাম।
+[female] ওর মা একলা সংসার টানে, জানেন তো? [pause: 2.5s]
+
+[Scene 7 — সন্ধ্যা, মন্টুর বাড়ি]
+[sfx: evening-crickets | Soft rural evening crickets chirping outside a tin-roof house | 12s | loop]
+[sfx: stove-crackle | Soft wood stove fire crackling quietly indoors at evening | 10s | loop]
+[female] আইজ এত সকাল সকাল আইলি?
+[young] চাচা… আইজ ছুটি দিছে, মা।
+[female] ভালো। কাইল বেতন দিলে চাল আনিস।
+[female] হাঁড়ি তো খালি, বাপ।
+[female] তোর চাচা মানুষ ভালো, রাগ খালি মুখে। [pause: 3.0s]
+[young] আমি একটু পুকুরপাড়ে যাই, মা।
+[female] কী হইছে রে তোর? [pause: 3.0s]
+
+[Scene 8 — সন্ধ্যা-রাত, পুকুর ঘাট]
+[sfx: pond-frogs | Calm rural pond water lapping softly with distant frogs at dusk | 12s | loop]
+[sfx: cane-tap | Old wooden walking cane tapping slowly on brick steps | 2.5s]
+[elder] চোর কইছে বইলা মন খারাপ?
+[young] দাদু, আমি সত্যি নেই নাই।
+[elder] আমি জানি। তোরে একটা কথা জিগাই?
+[young] জি, কন।
+[elder] মাস্টার সাব চিনি কয় চামচ খায়?
+[young] এক চামচ। রহিম চাচা আদা বেশি খায়।
+[young] সবারটা আমার মনে থাকে।
+[elder] হাবিব আইজ মাস্টাররে পাঁচ চামচ দিছে!
+[young] পাঁচ চামচ! হি হি…
+[young] চাচা তো কয় আমার মাথায় গোবর।
+[elder] গোবর দিয়াই তো ধান ফলে, বোকা!
+[elder] তোর মাথা খুব ভালো রে, মন্টু।
+[young] সত্যি কইতাছেন, দাদু?
+[elder] মিছা কমু ক্যান? কাইল একবার আয়।
+[young] চাচা যদি আবার চোর কয়?
+[elder] কইবো না। দেখিস। [pause: 2.5s]
+
+[Scene 9 — সন্ধ্যা, দোকানের আশেপাশে (আট আনা উদ্ধার)]
+[male] কালাচান আবার হারাইছে!
+[ghost] দোকানের দিকেই তো আইতে দেখছি। [sfx: goat-short | Quick playful goat bleat call | 1.2s] [sfx: bell-jingle | Small brass goat neck bell jingling gently | 1.5s] [pause: 1.4s]
+[male] কালাচান, তুই তো সব রাস্তা চিনস।
+[male] হারাইলেও নিজে নিজে বাড়ি ফিরস। [sfx: goat-happy | Long cheerful rising goat bleat sound effect outdoors | 2.0s] [pause: 1.8s]
+[male] কাম করছে, নুপুর! তুই ঠিক কইছিলি!
+[ghost] ঐখানে কী রে?
+[ghost] আরে! আট আনা! [sfx: coin-clink | Single metallic coin dropping onto tin and rolling on dirt | 1.5s] [sfx: sparkle-shine | Bright gentle cartoon sparkle chime for clean shining cups | 2.0s] [pause: 2.5s]
+[male] কালাচান তো সারাদিন দোকানের চারপাশে ঘুরছে!
+[ghost] তাইলে মন্টু ভাই চোর না! চল, আব্বারে কই! [pause: 2.5s]
+
+[Scene 10 — রাইতে, হাবিবের ঘর ও ফ্ল্যাশব্যাক]
+[sfx: lantern-hiss | Soft warm kerosene hurricane lantern flame hiss in a quiet room at night | 10s | loop]
+[ghost] আব্বা, এইডা দোকানের বেঞ্চের নিচে পাইছি।
+[ghost] কালাচান খুঁইজা দিছে!
+[ghost] মন্টু ভাই নেয় নাই, আব্বা। [pause: 3.5s]
+[ghost] আব্বা, এই ভাঙা মগটা ফালাও না ক্যান?
+[villain] এইডা দিয়া তোর দাদারে প্রথম চা খাওয়াইছিলাম। [sfx: emotional-pad | Soft melancholic sad piano notes and warm emotional ambient pad, minimal slow | 18s | loop]
+[ghost] তুমি তখন আমার মতো ছোট আছিলা?
+[villain] তোর চাইতে একটু বড়। শোন… [pause: 1.5s]
+[young] আব্বা, আমি নিজে বানাইছি!
+[young] তুমি আদা দিয়া খাও, তাই আদাও দিছি!
+[narrator] দে দেখি, কেমন হইলো। [sfx: tea-slurp | Hot tea slurped noisily from a small glass cup | 1.5s] [pause: 3.2s]
+[narrator] চিনি একটু বেশি হইছে…
+[narrator] কিন্তু আমি আদা খাই, তুই মনে রাখছস!
+[young] সত্যি, আব্বা? [pause: 1.5s]
+[villain] সেই এক কথার লাইগা আইজ আমার চা-দোকান।
+[ghost] তাইলে মন্টু ভাইরে তুমি কী কও, আব্বা? [pause: 1.0s]
+[villain] খালি বকা দেই…
+[ghost] কালাচানরে বকলে আসে না। ভালো কইলে আসে।
+[villain] এখন ছাগলের কাছে শিখতে হইবো?
+[ghost] হ!
+[elder] মগটা এখনো রাখছস, হাবিব?
+[villain] রাখছি, আব্বা। কাইল মন্টুর কাছে যামু। [pause: 2.5s]
+
+[Scene 11 — পরের দিন সকাল, চা-দোকান]
+[sfx: flute-theme-warm | Warm hopeful Bengali bansuri bamboo flute morning melody | 14s | loop]
+[villain] আইবো তো পোলাডা?
+[young] চাচা… দাদু আইতে কইছিল।
+[villain] মন্টু, আট আনা পাওয়া গেছে। ছাগলে ফালাইছিল।
+[villain] তোরে চোর কইছি… মাফ কইরা দিস, বাপ।
+[young] দাদু কইছিল, আপনে আর কইবেন না। [pause: 2.5s]
+[deep] হাবিব, এক কাপ চা দাও।
+[young] স্যার, চিনি এক চামচ, তাই না?
+[deep] বাহ! তোর মনে আছে?
+[villain] মন্টু, তুই কারো চা কোনদিন ভুল করস না।
+[villain] এইডা আমিও পারি না। কাইল পাঁচ চামচ দিছি!
+[deep] হ, সাক্ষী আমি!
+[young] আপনে… আমারে কইলেন? [sfx: sparkle-shine | Bright gentle cartoon sparkle chime for clean shining cups | 2.0s]
+[villain] হ। আমার দোকানে তুই-ই সবচেয়ে কামের।
+[villain] আর বেতন? এক পয়সাও কাটুম না!
+[young] স্যার, এইবার লবণ না, চিনি!
+[deep] হা হা! জব্বর হইছে! [sfx: hearty-laugh | Warm cheerful chuckle and friendly tea stall atmosphere | 2.5s] [pause: 2.0s]
+[young] চাচা! দুধ উথলাইয়া গেছে! [sfx: milk-boil | Milk boiling over and sizzling onto hot clay stove | 2.5s]
+[villain] আরে বেকু— [pause: 2.5s]
+[villain] সমস্যা নাই। মুইছা আবার বসা।
+[young] আপনে… বকলেন না?
+[villain] শিখতাছি, বাপ। শিখতাছি। [pause: 2.5s]
+[male] বয়ামে নাম লেইখা দিলাম, আর গুলাইবো না!
+[villain] শাবাশ! লেখা তো মুক্তার মতো!
+[ghost] লবণ আমি লেখছি!
+[villain] আর এই নে, গোয়েন্দা সাবের বিস্কুট। [sfx: goat-happy | Long cheerful rising goat bleat sound effect outdoors | 2.0s] [pause: 1.8s]
+[deep] এই ছাগলরেও তারিফ, হাবিব?
+[deep] কিন্তু লবণ বানান তো ভুল, মূর্ধন্য ণ!
+[ghost] স্যার, খালি দোষ ধরেন ক্যান?
+[deep] ঠিক, ঠিক! অক্ষর খুব সুন্দর হইছে। [sfx: hearty-laugh | Warm cheerful chuckle and friendly tea stall atmosphere | 2.5s] [pause: 2.5s]
+
+[Scene 12 — রাইতে, দোকান বন্ধের আগে ও সমাপ্তি]
+[young] চাচা, আপনের চা।
+[villain] আদা বেশি, চিনি কম… তুই জানলি ক্যামনে?
+[young] আপনেরটাও তো মনে রাখি, চাচা।
+[villain] এই মগে আমার আব্বা আমার প্রথম চা খাইছিল।
+[villain] আইজ থেইকা এইডা তোর।
+[young] আমার?
+[young] মায়েরে গিয়া কমু, চাচা আমারে মগ দিছে!
+[elder] মন থেইকা ভালোটা কইলে…
+[elder] মানুষ নিজেই আরো ভালো হইতে চায়। [sfx: goat-short | Quick playful goat bleat call | 1.2s] [pause: 2.2s]
+[villain] তোরেও ভালো কইলাম তো, কালাচান! [sfx: hearty-laugh | Warm cheerful chuckle and friendly tea stall atmosphere | 2.5s]

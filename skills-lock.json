@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "music": {
+      "source": "elevenlabs/skills",
+      "sourceType": "github",
+      "skillPath": "music/SKILL.md",
+      "computedHash": "7bf6bcb4ddbccaa2da189109c18ce43e4943aa68a87864b4ece988c997af754b"
+    },
+    "remotion-best-practices": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "computedHash": "70635cf6d1fc87a628792414a800805f9a24d860108abcd9da0381a35d1925ac"
+    },
+    "remotion-captions": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "computedHash": "6bb128ea7c3c167f1873e11ef8e909b66c205603f3ec7f47d897335b9f090725"
+    },
+    "remotion-markup": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "computedHash": "46f6abbf86fc8165a920fa0deb7ed41c84e1e67b5fc80105c99682dd66c03b21"
+    },
+    "remotion-render": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "computedHash": "02d2e3245278f34d13465fc562cd730bd2d6efb443417e068800788ee44e2b87"
+    },
+    "sound-effects": {
+      "source": "elevenlabs/skills",
+      "sourceType": "github",
+      "skillPath": "sound-effects/SKILL.md",
+      "computedHash": "d6e7cf7021bd9fc8049dbcf1404b28044ab703d35469899635b3a5dd6c5462fd"
+    },
+    "speech-to-text": {
+      "source": "elevenlabs/skills",
+      "sourceType": "github",
+      "skillPath": "speech-to-text/SKILL.md",
+      "computedHash": "442848a71d35474c7c1d36536ec55713f621f2df2ba74fa75826333fd334316c"
+    },
+    "text-to-speech": {
+      "source": "elevenlabs/skills",
+      "sourceType": "github",
+      "skillPath": "text-to-speech/SKILL.md",
+      "computedHash": "8c3d7e7a98cb7d0f5da1df85d62b0c2f6523559a2cd987ff9ef3ec1dd8df81d1"
+    }
+  }
+}

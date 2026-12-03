@@ -1,0 +1,191 @@
+[
+  {
+    "file": "audio/sfx-rooster-morning.mp3",
+    "name": "rooster-morning",
+    "prompt": "Distant village rooster crowing in calm Bangladesh morning",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping with soft breeze in trees",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-kettle-boil.mp3",
+    "name": "kettle-boil",
+    "prompt": "Steaming aluminium tea kettle simmering on a village clay stove",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-tea-slurp.mp3",
+    "name": "tea-slurp",
+    "prompt": "Hot tea slurped noisily from a small glass cup",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "আরে বাপ! এইডা চা, না লবণ-পানি?"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "আরে বাপ! এইডা চা, না লবণ-পানি?"
+  },
+  {
+    "file": "audio/sfx-comic-twang.mp3",
+    "name": "comic-twang",
+    "prompt": "Light comedic cartoon jaw harp twang",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "তোর মাথায় কী আছে? গোবর?"
+  },
+  {
+    "file": "audio/sfx-cup-splash.mp3",
+    "name": "cup-splash",
+    "prompt": "Splashing water washing ceramic and glass teacups in a bucket",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "কাপ ধোয়া এখনো শেষ হয় নাই?"
+  },
+  {
+    "file": "audio/sfx-glass-shatter.mp3",
+    "name": "glass-shatter",
+    "prompt": "Single small glass teacup dropping and shattering on dirt floor",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "আবার ভাঙছস! বেতন থেইকা কাটুম!"
+  },
+  {
+    "file": "audio/sfx-crow-caw.mp3",
+    "name": "crow-caw",
+    "prompt": "Two lonely village crows cawing in the afternoon",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 12,
+    "afterText": "আব্বা, এই পোলা দিয়া কিচ্ছু হইবো না।"
+  },
+  {
+    "file": "audio/sfx-barefoot-steps.mp3",
+    "name": "barefoot-steps",
+    "prompt": "Quick light barefoot footsteps running on packed dirt path",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 15,
+    "afterText": "তাড়াতাড়ি আইবি!"
+  },
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Soft rural evening crickets chirping outside a tin-roof house",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 16,
+    "afterText": "তাড়াতাড়ি আইবি!"
+  },
+  {
+    "file": "audio/sfx-distant-azan.mp3",
+    "name": "distant-azan",
+    "prompt": "Soft distant echo of village evening prayer call fading over fields",
+    "durationSeconds": 4,
+    "loop": false,
+    "lineIndex": 16,
+    "afterText": "তাড়াতাড়ি আইবি!"
+  },
+  {
+    "file": "audio/sfx-ektara-sad.mp3",
+    "name": "ektara-sad",
+    "prompt": "Melancholic slow Bengali ektara single-string folk melody with soft bamboo flute",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 21,
+    "afterText": "বকা খাইয়া কেউ কোনদিন শিখছে?"
+  },
+  {
+    "file": "audio/sfx-pond-frogs.mp3",
+    "name": "pond-frogs",
+    "prompt": "Calm rural pond water lapping softly with distant frogs at dusk",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 22,
+    "afterText": "বকা খাইয়া কেউ কোনদিন শিখছে?"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Old wooden walking cane tapping slowly on brick steps",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 22,
+    "afterText": "বকা খাইয়া কেউ কোনদিন শিখছে?"
+  },
+  {
+    "file": "audio/sfx-lantern-hiss.mp3",
+    "name": "lantern-hiss",
+    "prompt": "Soft warm kerosene hurricane lantern flame hiss in a quiet room at night",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 33,
+    "afterText": "মিছা কমু ক্যান? কাইল দোকানে আইস।"
+  },
+  {
+    "file": "audio/sfx-emotional-pad.mp3",
+    "name": "emotional-pad",
+    "prompt": "Soft melancholic sad piano notes and warm emotional ambient pad, minimal slow",
+    "durationSeconds": 18,
+    "loop": true,
+    "lineIndex": 36,
+    "afterText": "তোর আব্বা যদি তোরে খালি বকতো…"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Warm hopeful Bengali bansuri bamboo flute morning melody",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 41,
+    "afterText": "[sighs] ভালো… কী আছে ওর?"
+  },
+  {
+    "file": "audio/sfx-sparkle-shine.mp3",
+    "name": "sparkle-shine",
+    "prompt": "Bright gentle cartoon sparkle chime for clean shining cups",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 49,
+    "afterText": "আপনে… আমারে কইলেন?"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm cheerful chuckle and friendly tea stall atmosphere",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "হা হা! জব্বর হইছে!"
+  },
+  {
+    "file": "audio/sfx-radio-folk-bg.mp3",
+    "name": "radio-folk-bg",
+    "prompt": "Faint vintage pocket transistor radio playing warm muffled Bengali folk tune",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 53,
+    "afterText": "হা হা! জব্বর হইছে!"
+  }
+]

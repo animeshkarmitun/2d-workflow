@@ -1,0 +1,29 @@
+{
+  "name": "bangla-2d-story-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "generate-voice": "tsx scripts/generate-voice.ts",
+    "generate-sfx": "tsx scripts/generate-sfx.ts",
+    "prepare-audio": "tsx scripts/prepare-audio.ts",
+    "render": "tsx scripts/render-video.ts",
+    "render:draft": "tsx scripts/render-video.ts --draft"
+  },
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.25.0",
+    "@remotion/cli": "^4.0.250",
+    "dotenv": "^16.4.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "totalDurationSec": 201.12,
+  "segments": [
+    {
+      "speaker": "deep",
+      "text": "হাবিব, এক কাপ চা দাও। চিনি এক চামচ।",
+      "startSec": 0,
+      "endSec": 3.6
+    },
+    {
+      "speaker": "villain",
+      "text": "মন্টু! মাস্টার সাবরে চা দে, জলদি!",
+      "startSec": 4.1,
+      "endSec": 6.9
+    },
+    {
+      "speaker": "young",
+      "text": "এই যে স্যার, গরম গরম চা!",
+      "startSec": 7.4,
+      "endSec": 9.4
+    },
+    {
+      "speaker": "deep",
+      "text": "আরে বাপ! এইডা চা, না লবণ-পানি?",
+      "startSec": 9.9,
+      "endSec": 13.42
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা তাড়া দিলেন, বয়াম গুলাইয়া গেছে…",
+      "startSec": 15.92,
+      "endSec": 18.8
+    },
+    {
+      "speaker": "villain",
+      "text": "তোর মাথায় কী আছে? গোবর?",
+      "startSec": 19.3,
+      "endSec": 21.7
+    },
+    {
+      "speaker": "deep",
+      "text": "থাক থাক, হাবিব। ছোট মানুষ।",
+      "startSec": 22.2,
+      "endSec": 25
+    },
+    {
+      "speaker": "villain",
+      "text": "কাপ ধোয়া এখনো শেষ হয় নাই?",
+      "startSec": 26.5,
+      "endSec": 28.18
+    },
+    {
+      "speaker": "young",
+      "text": "জি, ধুইতাছি চাচা…",
+      "startSec": 28.68,
+      "endSec": 30.68
+    },
+    {
+      "speaker": "villain",
+      "text": "সারাদিন খালি ঢিলামি!",
+      "startSec": 31.18,
+      "endSec": 33.1
+    },
+    {
+      "speaker": "villain",
+      "text": "আবার ভাঙছস! বেতন থেইকা কাটুম!",
+      "startSec": 33.45,
+      "endSec": 36.49
+    },
+    {
+      "speaker": "young",
+      "text": "আমি তো চেষ্টা করি…",
+      "startSec": 36.99,
+      "endSec": 38.83
+    },
+    {
+      "speaker": "villain",
+      "text": "আব্বা, এই পোলা দিয়া কিচ্ছু হইবো না।",
+      "startSec": 40.83,
+      "endSec": 43.63
+    },
+    {
+      "speaker": "elder",
+      "text": "হুম…",
+      "startSec": 44.13,
+      "endSec": 45.25
+    },
+    {
+      "speaker": "young",
+      "text": "পানি আনতে যাই…",
+      "startSec": 45.75,
+      "endSec": 47.11
+    },
+    {
+      "speaker": "villain",
+      "text": "তাড়াতাড়ি আইবি!",
+      "startSec": 47.61,
+      "endSec": 48.81
+    },
+    {
+      "speaker": "ghost",
+      "text": "আম্মা, মন্টু ভাই আইজ কানতাছিল।",
+      "startSec": 51.31,
+      "endSec": 54.03
+    },
+    {
+      "speaker": "female",
+      "text": "ক্যান রে?",
+      "startSec": 54.53,
+      "endSec": 55.57
+    },
+    {
+      "speaker": "ghost",
+      "text": "আব্বা খালি বকে। মন্টু ভাই আর আইবো না কইছে।",
+      "startSec": 56.07,
+      "endSec": 59.83
+    },
+    {
+      "speaker": "female",
+      "text": "পোলাডারে এত বকেন ক্যান?",
+      "startSec": 60.33,
+      "endSec": 62.33
+    },
+    {
+      "speaker": "villain",
+      "text": "না বকলে কাম শিখবো?",
+      "startSec": 62.83,
+      "endSec": 64.75
+    },
+    {
+      "speaker": "female",
+      "text": "বকা খাইয়া কেউ কোনদিন শিখছে?",
+      "startSec": 65.25,
+      "endSec": 67.73
+    },
+    {
+      "speaker": "elder",
+      "text": "কী রে মন্টু, একলা বইসা আছস?",
+      "startSec": 72.23,
+      "endSec": 74.63
+    },
+    {
+      "speaker": "young",
+      "text": "দাদু, আমি কাইল থেইকা আর যামু না।",
+      "startSec": 75.13,
+      "endSec": 78.09
+    },
+    {
+      "speaker": "elder",
+      "text": "আইচ্ছা, তোরে একটা কথা জিগাই?",
+      "startSec": 78.59,
+      "endSec": 80.99
+    },
+    {
+      "speaker": "young",
+      "text": "জি, কন।",
+      "startSec": 81.49,
+      "endSec": 82.85
+    },
+    {
+      "speaker": "elder",
+      "text": "মাস্টার সাব চিনি কয় চামচ খায়?",
+      "startSec": 83.35,
+      "endSec": 85.91
+    },
+    {
+      "speaker": "young",
+      "text": "এক চামচ। রহিম চাচা আদা বেশি খায়।",
+      "startSec": 86.41,
+      "endSec": 90.01
+    },
+    {
+      "speaker": "young",
+      "text": "সবারটা আমার মনে থাকে।",
+      "startSec": 90.36,
+      "endSec": 92.28
+    },
+    {
+      "speaker": "elder",
+      "text": "হাবিব নিজেও এইডা পারে না।",
+      "startSec": 92.78,
+      "endSec": 94.7
+    },
+    {
+      "speaker": "elder",
+      "text": "তোর মাথা খুব ভালো রে, মন্টু।",
+      "startSec": 95.05,
+      "endSec": 97.53
+    },
+    {
+      "speaker": "young",
+      "text": "সত্যি কইতাছেন, দাদু?",
+      "startSec": 98.03,
+      "endSec": 99.87
+    },
+    {
+      "speaker": "elder",
+      "text": "মিছা কমু ক্যান? কাইল দোকানে আইস।",
+      "startSec": 100.37,
+      "endSec": 103.01
+    },
+    {
+      "speaker": "elder",
+      "text": "হাবিব, পোলাডা কি খালি ভুলই করে?",
+      "startSec": 106.01,
+      "endSec": 108.81
+    },
+    {
+      "speaker": "villain",
+      "text": "ভুলই তো করে, আব্বা!",
+      "startSec": 109.31,
+      "endSec": 111.55
+    },
+    {
+      "speaker": "elder",
+      "text": "ছোটকালে তুইও হাঁড়ি ভাঙতি।",
+      "startSec": 112.05,
+      "endSec": 114.05
+    },
+    {
+      "speaker": "elder",
+      "text": "তোর আব্বা যদি তোরে খালি বকতো…",
+      "startSec": 114.4,
+      "endSec": 116.96
+    },
+    {
+      "speaker": "elder",
+      "text": "তুই কি আইজ দোকান চালাইতে পারতি?",
+      "startSec": 117.31,
+      "endSec": 119.47
+    },
+    {
+      "speaker": "elder",
+      "text": "পোলাডার ভালো কিছু খুঁইজা দেখ।",
+      "startSec": 119.82,
+      "endSec": 122.22
+    },
+    {
+      "speaker": "elder",
+      "text": "মিছা তারিফ না। সত্যি কথা।",
+      "startSec": 122.57,
+      "endSec": 125.13
+    },
+    {
+      "speaker": "villain",
+      "text": "[sighs] ভালো… কী আছে ওর?",
+      "startSec": 125.63,
+      "endSec": 128.43
+    },
+    {
+      "speaker": "villain",
+      "text": "আইছস? আয়।",
+      "startSec": 131.43,
+      "endSec": 133.11
+    },
+    {
+      "speaker": "deep",
+      "text": "হাবিব, এক কাপ চা দাও।",
+      "startSec": 133.61,
+      "endSec": 135.61
+    },
+    {
+      "speaker": "young",
+      "text": "স্যার, এক চামচ চিনি, তাই না?",
+      "startSec": 136.11,
+      "endSec": 138.75
+    },
+    {
+      "speaker": "deep",
+      "text": "বাহ! তোর মনে আছে?",
+      "startSec": 139.25,
+      "endSec": 140.93
+    },
+    {
+      "speaker": "villain",
+      "text": "আসলেই তো…",
+      "startSec": 141.43,
+      "endSec": 142.63
+    },
+    {
+      "speaker": "villain",
+      "text": "সবারটা ঠিক মনে রাখে।",
+      "startSec": 142.98,
+      "endSec": 145.06
+    },
+    {
+      "speaker": "villain",
+      "text": "মন্টু, তুই কারো চা কোনদিন ভুল করস না।",
+      "startSec": 145.41,
+      "endSec": 149.01
+    },
+    {
+      "speaker": "villain",
+      "text": "এইডা আমিও পারি না, জানস?",
+      "startSec": 149.36,
+      "endSec": 151.76
+    },
+    {
+      "speaker": "young",
+      "text": "আপনে… আমারে কইলেন?",
+      "startSec": 152.26,
+      "endSec": 154.34
+    },
+    {
+      "speaker": "villain",
+      "text": "হ। আমার দোকানে তুই-ই সবচেয়ে কামের।",
+      "startSec": 154.84,
+      "endSec": 158.2
+    },
+    {
+      "speaker": "young",
+      "text": "স্যার, এইবার লবণ না, চিনি!",
+      "startSec": 158.7,
+      "endSec": 161.58
+    },
+    {
+      "speaker": "deep",
+      "text": "হা হা! জব্বর হইছে!",
+      "startSec": 162.08,
+      "endSec": 164.48
+    },
+    {
+      "speaker": "villain",
+      "text": "কাপগুলা এত ঝকঝকা কে করলো?",
+      "startSec": 168.98,
+      "endSec": 171.7
+    },
+    {
+      "speaker": "young",
+      "text": "আমি, চাচা!",
+      "startSec": 172.2,
+      "endSec": 173.8
+    },
+    {
+      "speaker": "villain",
+      "text": "শাবাশ, বাপ!",
+      "startSec": 174.3,
+      "endSec": 176.22
+    },
+    {
+      "speaker": "young",
+      "text": "চাচা, আপনের চা।",
+      "startSec": 179.22,
+      "endSec": 180.98
+    },
+    {
+      "speaker": "villain",
+      "text": "আদা বেশি, চিনি কম… তুই জানলি ক্যামনে?",
+      "startSec": 181.48,
+      "endSec": 185.08
+    },
+    {
+      "speaker": "young",
+      "text": "আপনেরটাও তো মনে রাখি, চাচা।",
+      "startSec": 185.58,
+      "endSec": 187.98
+    },
+    {
+      "speaker": "villain",
+      "text": "[sighs] এত বছর খালি বকলাম…",
+      "startSec": 188.48,
+      "endSec": 192.16
+    },
+    {
+      "speaker": "villain",
+      "text": "একবার ভালো কইতেই এত কিছু!",
+      "startSec": 192.51,
+      "endSec": 195.31
+    },
+    {
+      "speaker": "elder",
+      "text": "মন থেইকা ভালোটা কইলে…",
+      "startSec": 195.81,
+      "endSec": 197.73
+    },
+    {
+      "speaker": "elder",
+      "text": "মানুষ নিজেই আরো ভালো হইতে চায়।",
+      "startSec": 198.08,
+      "endSec": 201.12
+    }
+  ]
+}

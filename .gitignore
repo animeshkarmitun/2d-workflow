@@ -1,0 +1,20 @@
+# Local secrets written by `elevenlabs onboard`
+/.env
+.env.*
+!.env.example
+
+# Dependencies & build/render artifacts
+node_modules/
+output/
+.remotion/
+
+# Duplicate generated TTS & temp chunks (canonical audio lives in public/audio/)
+app-data/*/voiceover.mp3
+app-data/*/.tts-tmp/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+
+
