@@ -11,6 +11,7 @@ The **Main Agent** acts as **Coordinator**:
 - Owns user communication, checkpoints, `src/projects/<project-id>/<ProjectVideo>.tsx`, and `src/Root.tsx`.
 - Never delegates two write-enabled subagents to the same file at the same time.
 - Verifies every handoff file exists and type-checks before starting the next phase.
+- If any shared workflow or studio files (`.agents/`, `scripts/`, `src/components/`, `src/lib/`) are modified during production, runs the **Workflow Change Auto-Push** rule in `.agents/AGENTS.md` (type-check, stage only those paths, commit, and push to the active branch).
 
 ---
 

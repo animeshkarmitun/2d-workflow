@@ -76,3 +76,14 @@ This workspace builds **16:9 (`1920×1080`, 30 fps)** (or `9:16` Shorts if reque
    - **Stage 3 — Final 1080p Render + Contact Sheet:** `npx tsx scripts/render-video.ts --comp <ProjectId> --out output/<project-id>.mp4` (defaults to `--concurrency=12 --x264-preset=faster --gl=angle`; pass `--draft` for a 720p `ultrafast` preview).
    - Live interactive studio preview: `npm run studio`
    - **Mandatory Verification:** Before finishing, inspect both the generated `output/<project-id>-contact-sheet.png` and `output/<project-id>.mp4` (confirming audio + video streams, Bangla font rendering, caption timing, and zero visual overlap).
+
+---
+
+## Workflow Change Auto-Push
+
+Whenever any workflow or shared studio files are created or updated—specifically under `.agents/`, `scripts/`, `src/components/`, or `src/lib/`:
+
+1. **Type-Check First:** If any `.ts` or `.tsx` files were modified, run `npx tsc --noEmit` (or `.\node_modules\.bin\tsc.cmd --noEmit`) and ensure it passes before committing.
+2. **Secret Safety Check:** Check `git status` and never stage or commit `.env`, `.env.*`, or temporary `output/` artifacts.
+3. **Commit & Auto-Push:** Stage only the modified workflow/shared studio paths (`git add .agents scripts src/components src/lib`), commit with a concise descriptive message, and push immediately to the currently checked-out branch's remote tracking branch (`git push -u origin $(git branch --show-current)`).
+4. **Branch & Auth Guard:** Never force-push and never push directly to `main` unless the user explicitly asks. If `git push` fails due to missing or non-interactive credentials, report the exact error and ask the user to sign in from their terminal.
