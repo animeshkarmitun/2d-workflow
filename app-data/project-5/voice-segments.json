@@ -1,0 +1,677 @@
+{
+  "totalDurationSec": 521.64,
+  "segments": [
+    {
+      "speaker": "master",
+      "text": "এই সপ্তাহের নামতা—সাত আটে চুয়ান্ন। সবাই খাতায় তোলো। শনিবার পরীক্ষা!",
+      "startSec": 0,
+      "endSec": 5.76
+    },
+    {
+      "speaker": "nupur",
+      "text": "স্যার! সাত আটে…",
+      "startSec": 6.56,
+      "endSec": 8.64
+    },
+    {
+      "speaker": "master",
+      "text": "কী, নুপুর?",
+      "startSec": 9.04,
+      "endSec": 10.24
+    },
+    {
+      "speaker": "bablu",
+      "text": "স্যার! ছাগল! চক খাইতাছে!",
+      "startSec": 10.54,
+      "endSec": 13.42
+    },
+    {
+      "speaker": "montu",
+      "text": "এইটা প্লাস, এইটা মাইনাস… জ্বললো! টর্চ জ্বললো!",
+      "startSec": 20.22,
+      "endSec": 25.18
+    },
+    {
+      "speaker": "montu",
+      "text": "দাদু, শহরের নিতাই মিস্ত্রিরে দেখছেন? আমি একদিন ওইরকম রেডিও সারামু।",
+      "startSec": 25.98,
+      "endSec": 31.18
+    },
+    {
+      "speaker": "dadu",
+      "text": "সারাবি। আগে চা-টা দে।",
+      "startSec": 31.68,
+      "endSec": 34
+    },
+    {
+      "speaker": "rokeya",
+      "text": "হাটের ফর্দ। চিনি দুই সের, আদা আধা সের।",
+      "startSec": 34.8,
+      "endSec": 39.12
+    },
+    {
+      "speaker": "habib",
+      "text": "মুখস্থ! পকেটে থাকুক।",
+      "startSec": 39.62,
+      "endSec": 41.86
+    },
+    {
+      "speaker": "master",
+      "text": "আব্বার রেডিওটা আর বাজে না, হাবিব। জুম্মাবারে পল্লীগীতির আসর শুনতেন এইটায়।",
+      "startSec": 42.66,
+      "endSec": 47.78
+    },
+    {
+      "speaker": "master",
+      "text": "হুঁ হুঁ… নাও ভাসাইয়া… হুঁ…",
+      "startSec": 48.38,
+      "endSec": 52.62
+    },
+    {
+      "speaker": "kashem",
+      "text": "স্যার, সুরটা রেডিওতেই থাক।",
+      "startSec": 53.12,
+      "endSec": 56.72
+    },
+    {
+      "speaker": "montu",
+      "text": "স্যার… আমি একবার খুইলা দেখি?",
+      "startSec": 57.52,
+      "endSec": 61.04
+    },
+    {
+      "speaker": "master",
+      "text": "তুই পারবি, বাবা?",
+      "startSec": 61.54,
+      "endSec": 63.06
+    },
+    {
+      "speaker": "montu",
+      "text": "টর্চ পারছি, রেডিও তো বড় টর্চ!",
+      "startSec": 63.56,
+      "endSec": 66.6
+    },
+    {
+      "speaker": "master",
+      "text": "তোর হাতে দিলাম, মিস্তিরি।",
+      "startSec": 67.2,
+      "endSec": 69.36
+    },
+    {
+      "speaker": "montu",
+      "text": "কাইল বিকালেই বাজামু, স্যার!",
+      "startSec": 69.86,
+      "endSec": 71.94
+    },
+    {
+      "speaker": "dadu",
+      "text": "আস্তে, মিস্তিরি। আস্তে।",
+      "startSec": 74.14,
+      "endSec": 77.26
+    },
+    {
+      "speaker": "montu",
+      "text": "এই স্ক্রুটা খুললেই…",
+      "startSec": 77.76,
+      "endSec": 79.36
+    },
+    {
+      "speaker": "kashem",
+      "text": "সাবধান! রেডিও খুললে ভূত বাইর হয়!",
+      "startSec": 79.96,
+      "endSec": 84.04
+    },
+    {
+      "speaker": "habib",
+      "text": "মন্টু, পারলে একটা মাইকও বানাইস! আমি মাইকে ভালো কথা কই।",
+      "startSec": 84.54,
+      "endSec": 89.02
+    },
+    {
+      "speaker": "kashem",
+      "text": "ওরে বাবা! এইডা রেডিও, না পটকা?",
+      "startSec": 97.52,
+      "endSec": 100.72
+    },
+    {
+      "speaker": "habib",
+      "text": "হা হা! আমাগো মিস্তিরি সাব!",
+      "startSec": 101.22,
+      "endSec": 104.02
+    },
+    {
+      "speaker": "habib",
+      "text": "মিস্তিরি না—স্প্রিং মিয়া! টিং!",
+      "startSec": 104.52,
+      "endSec": 109.16
+    },
+    {
+      "speaker": "montu",
+      "text": "হে হে… স্প্রিং মিয়া…",
+      "startSec": 110.36,
+      "endSec": 112.76
+    },
+    {
+      "speaker": "shapla",
+      "text": "সাত আটে ছাপ্পান্ন না? তুইও দেখছস?",
+      "startSec": 117.26,
+      "endSec": 120.54
+    },
+    {
+      "speaker": "bablu",
+      "text": "কী? কী ভুল? কও না!",
+      "startSec": 121.04,
+      "endSec": 123.12
+    },
+    {
+      "speaker": "bablu",
+      "text": "স্যার! নুপুর কিছু কইবো!",
+      "startSec": 123.72,
+      "endSec": 125.96
+    },
+    {
+      "speaker": "master",
+      "text": "কও, মা। কী কইবা?",
+      "startSec": 126.46,
+      "endSec": 128.46
+    },
+    {
+      "speaker": "nupur",
+      "text": "…না, স্যার। কিছু না।",
+      "startSec": 129.06,
+      "endSec": 131.62
+    },
+    {
+      "speaker": "bablu",
+      "text": "ধুর! নাটকই হইলো না।",
+      "startSec": 132.42,
+      "endSec": 135.46
+    },
+    {
+      "speaker": "shapla",
+      "text": "কইলি না ক্যান? তুই তো ঠিক!",
+      "startSec": 136.06,
+      "endSec": 138.38
+    },
+    {
+      "speaker": "nupur",
+      "text": "কাইল মন্টু ভাইরে সবাই হাসছে। ওর মুখটা দেখছিলি?",
+      "startSec": 138.88,
+      "endSec": 143.04
+    },
+    {
+      "speaker": "habib",
+      "text": "স্ক্রু খুলছে, অমনি টিং! তারপর ফুস! তারপর ঘ্যাঁ—! তারপর… একদম চুপ! হা হা!",
+      "startSec": 145.04,
+      "endSec": 154.64
+    },
+    {
+      "speaker": "morjina",
+      "text": "আমার মন্টুর কথা কন?",
+      "startSec": 155.24,
+      "endSec": 157.08
+    },
+    {
+      "speaker": "habib",
+      "text": "আরে, মজা করলাম, ভাবি!",
+      "startSec": 157.58,
+      "endSec": 159.74
+    },
+    {
+      "speaker": "bablu",
+      "text": "স্প্রিং মিয়া, টিং টিং—রেডিও খুললে ফুস ফুস ফিং! ও মন্টু ভাই! তুমিই তো!",
+      "startSec": 160.74,
+      "endSec": 167.7
+    },
+    {
+      "speaker": "kashem",
+      "text": "হা-কা চা ঘরের প্রথম মেডেল!",
+      "startSec": 174.2,
+      "endSec": 177.48
+    },
+    {
+      "speaker": "habib",
+      "text": "স্প্রিং মিয়ার মেডেল! হা হা!",
+      "startSec": 177.98,
+      "endSec": 181.18
+    },
+    {
+      "speaker": "kashem",
+      "text": "সাবধান! মিস্তিরি আসতাছে, মাথা নামাও!",
+      "startSec": 185.18,
+      "endSec": 188.14
+    },
+    {
+      "speaker": "habib",
+      "text": "স্প্রিং আইলো, স্প্রিং আইলো!",
+      "startSec": 188.64,
+      "endSec": 192.08
+    },
+    {
+      "speaker": "dadu",
+      "text": "মন্টু, হারিকেনের স্ক্রুটা একটু…",
+      "startSec": 193.58,
+      "endSec": 196.7
+    },
+    {
+      "speaker": "montu",
+      "text": "আমি পারি না, দাদু। আমি কিছু পারি না।",
+      "startSec": 197.2,
+      "endSec": 200.48
+    },
+    {
+      "speaker": "montu",
+      "text": "স্যার, আপনের রেডিও…",
+      "startSec": 201.98,
+      "endSec": 203.98
+    },
+    {
+      "speaker": "master",
+      "text": "থাক, বাবা। পুরান জিনিস তো।",
+      "startSec": 204.48,
+      "endSec": 207.04
+    },
+    {
+      "speaker": "master",
+      "text": "সবাই একসাথে! সাত আটে…",
+      "startSec": 211.54,
+      "endSec": 213.94
+    },
+    {
+      "speaker": "bablu",
+      "text": "চুয়ান্ন!",
+      "startSec": 214.44,
+      "endSec": 215.24
+    },
+    {
+      "speaker": "bablu",
+      "text": "সাত আট… ছাপ্পান্ন! স্যার ভু—",
+      "startSec": 216.04,
+      "endSec": 219.88
+    },
+    {
+      "speaker": "bablu",
+      "text": "ম্ম্…",
+      "startSec": 220.18,
+      "endSec": 221.3
+    },
+    {
+      "speaker": "nupur",
+      "text": "এইখানে না। পরে।",
+      "startSec": 221.8,
+      "endSec": 223.88
+    },
+    {
+      "speaker": "bablu",
+      "text": "পরে মানে কখন?",
+      "startSec": 224.38,
+      "endSec": 226.3
+    },
+    {
+      "speaker": "morjina",
+      "text": "মন্টু কয় পেট ব্যথা। তিন দিন ধইরা।",
+      "startSec": 228.3,
+      "endSec": 231.9
+    },
+    {
+      "speaker": "habib",
+      "text": "তিন দিন পেট ব্যথা?",
+      "startSec": 232.4,
+      "endSec": 233.84
+    },
+    {
+      "speaker": "morjina",
+      "text": "দোকানের নাম শুনলে আরো বাড়ে।",
+      "startSec": 234.34,
+      "endSec": 237.06
+    },
+    {
+      "speaker": "habib",
+      "text": "মজা করলাম, এতে দোষ কী?",
+      "startSec": 238.06,
+      "endSec": 240.62
+    },
+    {
+      "speaker": "kashem",
+      "text": "আমিও তো মজাই করলাম। মেডেল দিলাম!",
+      "startSec": 241.12,
+      "endSec": 244
+    },
+    {
+      "speaker": "master",
+      "text": "কাইল বিজয় দিবস। পুরস্কারের নাম এইখানে। মাইকে তুমিই ঘোষণা দিবা, হাবিব।",
+      "startSec": 244.8,
+      "endSec": 250.56
+    },
+    {
+      "speaker": "habib",
+      "text": "আমি? মাইকে? দেখবেন কেমন জমাই!",
+      "startSec": 251.06,
+      "endSec": 254.9
+    },
+    {
+      "speaker": "habib",
+      "text": "হ্যালো! হ্যালো! মাইক টেস্টিং! এইবার বিজয় দিবসের পুরস্কার! সবাই চুপ, মন দিয়া শোনেন!",
+      "startSec": 259.4,
+      "endSec": 266.92
+    },
+    {
+      "speaker": "habib",
+      "text": "প্রথম পুরস্কার পাইছে… চিনি দুই সের!",
+      "startSec": 267.72,
+      "endSec": 271.08
+    },
+    {
+      "speaker": "habib",
+      "text": "দ্বিতীয় পুরস্কার… আদা আধা সের! তৃতীয়… মুসুরির ডাইল…",
+      "startSec": 275.58,
+      "endSec": 281.42
+    },
+    {
+      "speaker": "rokeya",
+      "text": "ওইটা আমার হাটের ফর্দ!",
+      "startSec": 282.22,
+      "endSec": 284.06
+    },
+    {
+      "speaker": "dadu",
+      "text": "আমার পোলা পুরা পাড়ারে বাজার করাইলো!",
+      "startSec": 284.56,
+      "endSec": 288.4
+    },
+    {
+      "speaker": "kashem",
+      "text": "চিনি দুই সের সাবরে একটা তালি!",
+      "startSec": 289.2,
+      "endSec": 292.48
+    },
+    {
+      "speaker": "habib",
+      "text": "হে হে… মজা… মজাই তো…",
+      "startSec": 293.48,
+      "endSec": 296.68
+    },
+    {
+      "speaker": "kashem",
+      "text": "মাইক ধরছে, অমনি কুঁই—! তারপর… চিনি দুই সের! হা হা!",
+      "startSec": 298.88,
+      "endSec": 304.64
+    },
+    {
+      "speaker": "master",
+      "text": "থাক, কাশেম, একবার শুনছি।",
+      "startSec": 305.14,
+      "endSec": 307.7
+    },
+    {
+      "speaker": "kashem",
+      "text": "হাবিব, তুমিই কও! তুমি তো ভালো কও!",
+      "startSec": 308.2,
+      "endSec": 311.16
+    },
+    {
+      "speaker": "bablu",
+      "text": "চিনি দুই সের, আদা আধা—মাইক ধরলে চাচা গাধা!",
+      "startSec": 311.96,
+      "endSec": 316.68
+    },
+    {
+      "speaker": "habib",
+      "text": "হে… ছোট মানুষ…",
+      "startSec": 317.48,
+      "endSec": 320.92
+    },
+    {
+      "speaker": "rokeya",
+      "text": "আইজ দোকানে গল্প নাই?",
+      "startSec": 334.42,
+      "endSec": 336.5
+    },
+    {
+      "speaker": "nupur",
+      "text": "স্যার, একটা অঙ্কে আটকাইছি।",
+      "startSec": 340,
+      "endSec": 342.48
+    },
+    {
+      "speaker": "master",
+      "text": "কোনটা, মা?",
+      "startSec": 342.98,
+      "endSec": 343.78
+    },
+    {
+      "speaker": "nupur",
+      "text": "সাত আট। আমি গুনলে ছাপ্পান্ন হয়। কোনটা ঠিক, একটু দেখাইবেন?",
+      "startSec": 344.38,
+      "endSec": 350.14
+    },
+    {
+      "speaker": "master",
+      "text": "সাত… চোদ্দ… একুশ… ছাপ্পান্ন। হুম।",
+      "startSec": 350.94,
+      "endSec": 357.18
+    },
+    {
+      "speaker": "master",
+      "text": "ভুলটা তোমার না, মা। ক্লাসে কও নাই ক্যান?",
+      "startSec": 358.18,
+      "endSec": 361.14
+    },
+    {
+      "speaker": "nupur",
+      "text": "সবাই হাসলে খারাপ লাগে, স্যার।",
+      "startSec": 361.64,
+      "endSec": 364.12
+    },
+    {
+      "speaker": "habib",
+      "text": "মন্টু।",
+      "startSec": 366.32,
+      "endSec": 367.04
+    },
+    {
+      "speaker": "montu",
+      "text": "চাচা… পেট ব্যথা।",
+      "startSec": 367.54,
+      "endSec": 369.78
+    },
+    {
+      "speaker": "habib",
+      "text": "কাইল আমারে সবাই চিনি দুই সের কইছে। তোরে যা কইছি, তার শোধ। চল, শহরে যাই, রেডিওটা নিয়া।",
+      "startSec": 370.58,
+      "endSec": 378.74
+    },
+    {
+      "speaker": "nitai",
+      "text": "হুঁ… কে খুলছিল এইটা?",
+      "startSec": 382.74,
+      "endSec": 385.22
+    },
+    {
+      "speaker": "montu",
+      "text": "আমি… আমি নষ্ট করছি।",
+      "startSec": 385.72,
+      "endSec": 388.2
+    },
+    {
+      "speaker": "nitai",
+      "text": "হুঁ… সুইচের স্প্রিং আগেই ক্ষয়া গেছিল। তুমি ঠিক জায়গাতেই খুলছিলা। খালি তাড়াহুড়া করছ, এই যা।",
+      "startSec": 389,
+      "endSec": 396.76
+    },
+    {
+      "speaker": "habib",
+      "text": "ওর হাতের দোষ নাই?",
+      "startSec": 397.36,
+      "endSec": 398.8
+    },
+    {
+      "speaker": "nitai",
+      "text": "হুঁ… তাড়াহুড়ার দোষ। ঐটা বয়সে সারে।",
+      "startSec": 399.3,
+      "endSec": 403.3
+    },
+    {
+      "speaker": "montu",
+      "text": "ঠিক জায়গায়?",
+      "startSec": 403.9,
+      "endSec": 404.78
+    },
+    {
+      "speaker": "nitai",
+      "text": "হুঁ… এইবার ধীরে। চাপ দাও।",
+      "startSec": 405.58,
+      "endSec": 409.1
+    },
+    {
+      "speaker": "montu",
+      "text": "বইছে! স্প্রিং বইছে!",
+      "startSec": 409.6,
+      "endSec": 411.92
+    },
+    {
+      "speaker": "nitai",
+      "text": "হুঁ… মিস্তিরির হাত আছে।",
+      "startSec": 413.12,
+      "endSec": 416
+    },
+    {
+      "speaker": "nitai",
+      "text": "শুক্রবার আইসো। হাতে-কলমে শিখাইমু।",
+      "startSec": 417.5,
+      "endSec": 420.22
+    },
+    {
+      "speaker": "montu",
+      "text": "চাচা… যাইতে দিবেন?",
+      "startSec": 420.72,
+      "endSec": 422.72
+    },
+    {
+      "speaker": "habib",
+      "text": "শুক্রবার দোকান আমি একলা সামলামু।",
+      "startSec": 423.22,
+      "endSec": 426.18
+    },
+    {
+      "speaker": "master",
+      "text": "চক কই? … আবার ছাগলে!",
+      "startSec": 428.18,
+      "endSec": 430.42
+    },
+    {
+      "speaker": "master",
+      "text": "কাইল বোর্ডে আমি একটা ভুল করছিলাম। এক বুদ্ধিমান ছাত্রী নিরিবিলি ধরাইয়া দিছে। সাত আটে ছাপ্পান্ন—সবাই ঠিক করো।",
+      "startSec": 431.42,
+      "endSec": 439.58
+    },
+    {
+      "speaker": "bablu",
+      "text": "কে? কে ধরাইছে? শাপলা? তুই?",
+      "startSec": 443.58,
+      "endSec": 446.78
+    },
+    {
+      "speaker": "shapla",
+      "text": "আমি না। আমি তো ঘুমাইতেছিলাম।",
+      "startSec": 447.28,
+      "endSec": 449.84
+    },
+    {
+      "speaker": "nupur",
+      "text": "লেখ, পরীক্ষা শুরু।",
+      "startSec": 450.34,
+      "endSec": 452.42
+    },
+    {
+      "speaker": "habib",
+      "text": "আগে আমার গল্প শোনো! মাইক ধরলাম, অমনি… কুঁই—!",
+      "startSec": 454.42,
+      "endSec": 458.5
+    },
+    {
+      "speaker": "habib",
+      "text": "প্রথম পুরস্কার… চিনি দুই সের! পুরা পাড়া আমার হাটের বাজার জাইনা গেল!",
+      "startSec": 459.1,
+      "endSec": 465.82
+    },
+    {
+      "speaker": "habib",
+      "text": "এই দুই মেডেল আইজ থেইকা অবসরে।",
+      "startSec": 466.62,
+      "endSec": 469.1
+    },
+    {
+      "speaker": "kashem",
+      "text": "আমার আইডিয়া আছিল… ভুল আইডিয়া।",
+      "startSec": 469.6,
+      "endSec": 473.36
+    },
+    {
+      "speaker": "bablu",
+      "text": "স্প্রিং মি—",
+      "startSec": 474.16,
+      "endSec": 475.12
+    },
+    {
+      "speaker": "master",
+      "text": "চুপ। মিস্তিরি কাজ করতাছে।",
+      "startSec": 475.62,
+      "endSec": 477.94
+    },
+    {
+      "speaker": "montu",
+      "text": "স্যার, সুইচের স্প্রিং ক্ষয়া গেছিল। নতুন বসাইছি, নিজের হাতে।",
+      "startSec": 478.74,
+      "endSec": 483.62
+    },
+    {
+      "speaker": "master",
+      "text": "আব্বার গান… হুঁ হুঁ… নাও ভাসাইয়া…",
+      "startSec": 484.82,
+      "endSec": 488.1
+    },
+    {
+      "speaker": "master",
+      "text": "তোর হাতে দিছিলাম, মিস্তিরি। তোর হাতেই বাজলো।",
+      "startSec": 494.6,
+      "endSec": 498.44
+    },
+    {
+      "speaker": "dadu",
+      "text": "আমারটাও ঘড়ঘড় করে, মিস্তিরি।",
+      "startSec": 499.64,
+      "endSec": 502.44
+    },
+    {
+      "speaker": "montu",
+      "text": "দেন, দাদু। এইবার ধীরে খুলুম।",
+      "startSec": 502.94,
+      "endSec": 506.7
+    },
+    {
+      "speaker": "bablu",
+      "text": "স্প্রিং মি… না। মিস্তিরি সাব!",
+      "startSec": 507.5,
+      "endSec": 510.86
+    },
+    {
+      "speaker": "kashem",
+      "text": "আর চিনি দুই সের সাব?",
+      "startSec": 511.46,
+      "endSec": 514.02
+    },
+    {
+      "speaker": "habib",
+      "text": "সে এখন খালি ফর্দ পড়ে, মাইক না!",
+      "startSec": 514.52,
+      "endSec": 518.2
+    },
+    {
+      "speaker": "montu",
+      "text": "কালাচান! ওইটা দাদুর রেডিওর!",
+      "startSec": 519,
+      "endSec": 521.64
+    }
+  ]
+}

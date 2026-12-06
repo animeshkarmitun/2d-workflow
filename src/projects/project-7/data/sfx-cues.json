@@ -1,0 +1,290 @@
+[
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping with soft breeze in bamboo grove",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-dove-coo.mp3",
+    "name": "dove-coo",
+    "prompt": "Gentle rural spotted dove cooing peacefully in a warm morning village breeze",
+    "durationSeconds": 4,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-potters-wheel.mp3",
+    "name": "potters-wheel",
+    "prompt": "Traditional wooden pottery wheel spinning smoothly with wet clay squishing softly under potter hands",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Gentle soulful rural Bengali bamboo flute melody in golden morning",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Wooden walking stick tapping softly on dry earthen village courtyard",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 6,
+    "afterText": "[calm] সাবধানে থাকিস ছুটু। আমি নদীর ঘাটে যাই খাঁটি মাটি ছানতে। খবরদার, লাল সালু সরাইয়া কেউ যেন হাত না দেয়—কাঁচা পোড়ানো জিনিস, সামান্য ধাক্কা লাগলেই চুরমার হইয়া যাইব!"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Mischievous rural goat bleating sharply outdoors",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "[calm] সাবধানে থাকিস ছুটু। আমি নদীর ঘাটে যাই খাঁটি মাটি ছানতে। খবরদার, লাল সালু সরাইয়া কেউ যেন হাত না দেয়—কাঁচা পোড়ানো জিনিস, সামান্য ধাক্কা লাগলেই চুরমার হইয়া যাইব!"
+  },
+  {
+    "file": "audio/sfx-goat-chew.mp3",
+    "name": "goat-chew",
+    "prompt": "Goat munching loudly on dry straw bundles",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "[calm] সাবধানে থাকিস ছুটু। আমি নদীর ঘাটে যাই খাঁটি মাটি ছানতে। খবরদার, লাল সালু সরাইয়া কেউ যেন হাত না দেয়—কাঁচা পোড়ানো জিনিস, সামান্য ধাক্কা লাগলেই চুরমার হইয়া যাইব!"
+  },
+  {
+    "file": "audio/sfx-hoof-tap.mp3",
+    "name": "hoof-tap",
+    "prompt": "Quick goat hooves clattering playfully on packed mud floor",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 9,
+    "afterText": "[shouts] অ্যাঁ?! অ্যাই ছাগইইল্লা! হারামজাদা খাসির বাচ্চা, চুলার শুকনা খড় খাস ক্যান?! এই যা—ভাগ কইলাম!"
+  },
+  {
+    "file": "audio/sfx-mud-squelch.mp3",
+    "name": "mud-squelch",
+    "prompt": "Sticky wet mud squelching as sandals slip on clay puddle",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "[panicking] ওরে বাপ রেএএ—! থাম কইলাম! হাঁড়ি ভাঙিস না—আরে ধুর!"
+  },
+  {
+    "file": "audio/sfx-mud-splash.mp3",
+    "name": "mud-splash",
+    "prompt": "Big comical wet mud splash sploosh as someone tumbles into a wet clay puddle",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "[panicking] ওরে বাপ রেএএ—! থাম কইলাম! হাঁড়ি ভাঙিস না—আরে ধুর!"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "[panicking] ওরে বাপ রেএএ—! থাম কইলাম! হাঁড়ি ভাঙিস না—আরে ধুর!"
+  },
+  {
+    "file": "audio/sfx-heartbeat-slowmo.mp3",
+    "name": "heartbeat-slowmo",
+    "prompt": "Slow dramatic cinematic deep heartbeat thumping in slow motion tension",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "কাদামাখা শরীরেই লাফ দিয়া ছাগল ধরতে ঝাঁপ দিল ছুটু! কিন্তু দুষ্টু ছাগলটা নিচু হইয়া সইরা যাওয়ায় ছুটুর কনুই সজোরে লাগল গিয়ে মাচার গায়ে!"
+  },
+  {
+    "file": "audio/sfx-clay-pot-shatter.mp3",
+    "name": "clay-pot-shatter",
+    "prompt": "Large handmade terracotta clay pot flying and shattering violently into many pieces on hard mud floor",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "কাদামাখা শরীরেই লাফ দিয়া ছাগল ধরতে ঝাঁপ দিল ছুটু! কিন্তু দুষ্টু ছাগলটা নিচু হইয়া সইরা যাওয়ায় ছুটুর কনুই সজোরে লাগল গিয়ে মাচার গায়ে!"
+  },
+  {
+    "file": "audio/sfx-shock-sting.mp3",
+    "name": "shock-sting",
+    "prompt": "Deep dramatic low cinematic shock tension sting",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "কাদামাখা শরীরেই লাফ দিয়া ছাগল ধরতে ঝাঁপ দিল ছুটু! কিন্তু দুষ্টু ছাগলটা নিচু হইয়া সইরা যাওয়ায় ছুটুর কনুই সজোরে লাগল গিয়ে মাচার গায়ে!"
+  },
+  {
+    "file": "audio/sfx-ektara-sad.mp3",
+    "name": "ektara-sad",
+    "prompt": "Slow melancholic lonely Bengali ektara string plucking in sorrow",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 14,
+    "afterText": "লাল সালু কাপড় হাওয়ায় উড়াল দিল... আর চোখের পলকে মতি মিয়ার স্বপ্নের 'শান্তি কলস' শূন্যে ঘুইরা মাটিতে আছড়ে বিশ টুকরা হইয়া চুরমার!"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Wooden walking stick tapping slowly on earthen village courtyard",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 15,
+    "afterText": "[sad] ও আল্লাআআ—! গেলাম রেএএ—! খালাম্মার স্মৃতি... মামার তিন মাসের রক্ত-ঘাম... সব শ্যাষ হইয়া গেল রে! মামা জানলে তো কুড়াল দিয়া কাইট্যা ফালাইব!"
+  },
+  {
+    "file": "audio/sfx-betel-crunch.mp3",
+    "name": "betel-crunch",
+    "prompt": "Loud crispy betel nut and paan leaf chewing crunching sound",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 15,
+    "afterText": "[sad] ও আল্লাআআ—! গেলাম রেএএ—! খালাম্মার স্মৃতি... মামার তিন মাসের রক্ত-ঘাম... সব শ্যাষ হইয়া গেল রে! মামা জানলে তো কুড়াল দিয়া কাইট্যা ফালাইব!"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Wooden walking stick tapping slowly on earthen village courtyard",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 22,
+    "afterText": "[scoffs] ধুর বোকা! প্রাণ বাঁচাইতে একটু-আধটু চালাকি সবাই করে! আমি গেলাম বাবা, তুই মুখটা কান্দুনে বানাইয়া বইসা থাক!"
+  },
+  {
+    "file": "audio/sfx-melancholic-flute.mp3",
+    "name": "melancholic-flute",
+    "prompt": "Slow soulful melancholic Bengali bamboo flute solo reflecting deep moral dilemma",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 23,
+    "afterText": "[scoffs] ধুর বোকা! প্রাণ বাঁচাইতে একটু-আধটু চালাকি সবাই করে! আমি গেলাম বাবা, তুই মুখটা কান্দুনে বানাইয়া বইসা থাক!"
+  },
+  {
+    "file": "audio/sfx-tension-drum.mp3",
+    "name": "tension-drum",
+    "prompt": "Short dramatic percussive tension hit for courtyard confrontation",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 26,
+    "afterText": "[calm] না! খালাম্মা তো আমারে মিথ্যা কইতে শিখায় নাই! মামা যতই মারুক—আইজ নিজের দোষ এক চুলও লুকামু না!"
+  },
+  {
+    "file": "audio/sfx-shock-sting.mp3",
+    "name": "shock-sting",
+    "prompt": "Deep dramatic low cinematic shock tension sting",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 28,
+    "afterText": "[excited] আসেন মহাজন সাব, আইজ আপনেরে আমার জীবনের সেরা রত্ন দেখামু! ওই যে মাচার ওপরে দেখেন আমার শান্তি কলস—"
+  },
+  {
+    "file": "audio/sfx-barefoot-steps.mp3",
+    "name": "barefoot-steps",
+    "prompt": "Heavy slow footsteps walking across dry earthen courtyard",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 30,
+    "afterText": "[shouts] অ্যাঁ?! আমার কলস কই?! এই ছুটুউউ—! আমার কলস কে নিল রেএএ?!"
+  },
+  {
+    "file": "audio/sfx-tension-drum.mp3",
+    "name": "tension-drum",
+    "prompt": "Short dramatic percussive tension hit for emotional climax",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 35,
+    "afterText": "কাঁদতে কাঁদতে ছুটু নিজেই ঘরের কোণ থেইকা বাঁশের লাঠি তুইলা মামার হাতে গুঁইজা দিল, আর চোখ বুঁইজা পিঠ পাইতা দিল!"
+  },
+  {
+    "file": "audio/sfx-stick-drop.mp3",
+    "name": "stick-drop",
+    "prompt": "Heavy bamboo stick dropping and clattering onto hard earthen courtyard floor",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 38,
+    "afterText": "মতি মিয়া সজোরে লাঠি নামাইতে গিয়া হঠাৎ শূন্যেই থমকে গেলেন! নিচে ছুটু কোনো অজুহাত বা মিথ্যা ছাড়া চোখ বন্ধ কইরা মারের জন্য কাঁপতাছে।"
+  },
+  {
+    "file": "audio/sfx-emotional-pad.mp3",
+    "name": "emotional-pad",
+    "prompt": "Soft melancholic sad piano notes and warm emotional ambient pad, minimal slow",
+    "durationSeconds": 18,
+    "loop": true,
+    "lineIndex": 38,
+    "afterText": "মতি মিয়া সজোরে লাঠি নামাইতে গিয়া হঠাৎ শূন্যেই থমকে গেলেন! নিচে ছুটু কোনো অজুহাত বা মিথ্যা ছাড়া চোখ বন্ধ কইরা মারের জন্য কাঁপতাছে।"
+  },
+  {
+    "file": "audio/sfx-potters-wheel.mp3",
+    "name": "potters-wheel",
+    "prompt": "Traditional wooden pottery wheel spinning smoothly with wet clay squishing softly under potter hands",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 45,
+    "afterText": "[sighs] [softly] ওরে বাপ রে... চোখ ভইরা পানি আইসা গেল! এমন খাঁটি সোনা ভরা কারিগর জীবনে দেখি নাই মতি ভাই! আমার দিলটা এক্কেরে ভইরা গেছে!"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Gentle soulful rural Bengali bamboo flute melody in golden afternoon",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 45,
+    "afterText": "[sighs] [softly] ওরে বাপ রে... চোখ ভইরা পানি আইসা গেল! এমন খাঁটি সোনা ভরা কারিগর জীবনে দেখি নাই মতি ভাই! আমার দিলটা এক্কেরে ভইরা গেছে!"
+  },
+  {
+    "file": "audio/sfx-crowd-applause.mp3",
+    "name": "crowd-applause",
+    "prompt": "Warm appreciative small village crowd clapping hands and cheering gently",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 50,
+    "afterText": "আর মেলায় বড় অক্ষরে লেইখা রাখুম—এইটা শুধু মাটির কলস না, এইটা সত্য আর ভুলের মিলনে গড়া এক কারিগরের প্রাণ!"
+  },
+  {
+    "file": "audio/sfx-fair-ambience.mp3",
+    "name": "fair-ambience",
+    "prompt": "Lively joyful Bengali Boishakhi village fair crowd chatter murmurs and festive bustle outdoors",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 53,
+    "afterText": "মতি মিয়া ছুটুর মাথায় স্নেহের চাপড় মারলেন; আর আনন্দে দুইজনে মিইলা জোরে ঘুরাইয়া দিলেন কুমোরের চাকা!"
+  },
+  {
+    "file": "audio/sfx-festive-dhol.mp3",
+    "name": "festive-dhol",
+    "prompt": "Energetic joyful Bengali village dhol drum rhythm celebration",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 53,
+    "afterText": "মতি মিয়া ছুটুর মাথায় স্নেহের চাপড় মারলেন; আর আনন্দে দুইজনে মিইলা জোরে ঘুরাইয়া দিলেন কুমোরের চাকা!"
+  },
+  {
+    "file": "audio/sfx-crowd-applause.mp3",
+    "name": "crowd-applause",
+    "prompt": "Warm appreciative small village crowd clapping hands and cheering gently",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 54,
+    "afterText": "পাশে সুন্দর কাঠের ফলকে লেখা—ভুল স্বীকারের খাঁটি মাটি দিয়ে তৈরি!"
+  },
+  {
+    "file": "audio/sfx-baul-ektara-outro.mp3",
+    "name": "baul-ektara-outro",
+    "prompt": "Lively joyful Bengali Baul ektara dotara and folk flute comedy outro",
+    "durationSeconds": 6,
+    "loop": false,
+    "lineIndex": 60,
+    "afterText": "ছুটু মামার পায়ে হাত দিয়া সালাম করল, আর মতি মিয়া পরম স্নেহে ভাগ্নেরে বুকে টাইন্যা নিলেন। বিকেলের রক্তিম রোদে ঝলমল কইরা উঠল 'ক্ষমা কলস'!"
+  }
+]

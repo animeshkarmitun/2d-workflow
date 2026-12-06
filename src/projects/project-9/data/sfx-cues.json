@@ -1,0 +1,227 @@
+[
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping over sunlit rural canal and paddy fields",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-water-gush.mp3",
+    "name": "water-gush",
+    "prompt": "Muddy irrigation canal water bursting and gushing rapidly into paddy field",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-bicycle-skid.mp3",
+    "name": "bicycle-skid",
+    "prompt": "Fast rusty village bicycle tires skidding sharply on dry earthen path with squeaky brake",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "[sad] সামান্য না ভাই, হাঁটু-সমান ঢল নামছে ক্ষেতে!"
+  },
+  {
+    "file": "audio/sfx-comic-drum-hit.mp3",
+    "name": "comic-drum-hit",
+    "prompt": "Playful comic Bengali dhol rimshot and thud accent for sudden awkward silence",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 9,
+    "afterText": "[scoffs] বয়স হইছে বইলা কি কাম ভুইলা যাইবেন?! আপনের মতো অপদার্থ চাষীর হাতে সেচের দায়িত্ব দেওয়াই ভুল হইছে!"
+  },
+  {
+    "file": "audio/sfx-bird-flap-scatter.mp3",
+    "name": "bird-flap-scatter",
+    "prompt": "Startled flock of village birds flapping wings rapidly and scattering into sky",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 9,
+    "afterText": "[scoffs] বয়স হইছে বইলা কি কাম ভুইলা যাইবেন?! আপনের মতো অপদার্থ চাষীর হাতে সেচের দায়িত্ব দেওয়াই ভুল হইছে!"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle peaceful rural morning birds chirping outside earthen dispensary",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 15,
+    "afterText": "রাগে কাঁপতে কাঁপতে সজোরে কোদালটা কাদামাটিতে ঠুইকা দিয়া হনহন কইরা বাড়ির দিকে হাঁটা দিলেন ফজলু মিয়া!"
+  },
+  {
+    "file": "audio/sfx-bottle-clink.mp3",
+    "name": "bottle-clink",
+    "prompt": "Glass medicine bottles clinking angrily on wooden rural clinic table",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 15,
+    "afterText": "রাগে কাঁপতে কাঁপতে সজোরে কোদালটা কাদামাটিতে ঠুইকা দিয়া হনহন কইরা বাড়ির দিকে হাঁটা দিলেন ফজলু মিয়া!"
+  },
+  {
+    "file": "audio/sfx-curtain-rustle.mp3",
+    "name": "curtain-rustle",
+    "prompt": "Heavy cotton doorway curtain rustling softly as woman enters earthen room",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 21,
+    "afterText": "[softly] হুন বাজান, ঘা হইছে মানুষের পায়ে, আর তুই যদি তার মাথায় লাঠি মারস—তাইলে ঘা কি সারব? নাকি মানুষটা আরও খেইপা যাইব?"
+  },
+  {
+    "file": "audio/sfx-soft-ektara-tension.mp3",
+    "name": "soft-ektara-tension",
+    "prompt": "Soft plaintive Bengali ektara and gentle flute emotional tension pad in minor key",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 21,
+    "afterText": "[softly] হুন বাজান, ঘা হইছে মানুষের পায়ে, আর তুই যদি তার মাথায় লাঠি মারস—তাইলে ঘা কি সারব? নাকি মানুষটা আরও খেইপা যাইব?"
+  },
+  {
+    "file": "audio/sfx-noon-cicadas.mp3",
+    "name": "noon-cicadas",
+    "prompt": "Hot dry Bangladeshi village noon cicadas buzzing steadily in guava trees",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 33,
+    "afterText": "[softly] তুই এইখানেই থাক। বেইজ্জতির বিষ বেইজ্জতি দিয়া নামে না রে—ইজ্জতের দাওয়াই দিয়াই নামাইতে হয়! আমিই যাইতাছি তাঁর বাড়ি।"
+  },
+  {
+    "file": "audio/sfx-dove-coo.mp3",
+    "name": "dove-coo",
+    "prompt": "Gentle lonely village dove cooing softly in midday guava tree",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 33,
+    "afterText": "[softly] তুই এইখানেই থাক। বেইজ্জতির বিষ বেইজ্জতি দিয়া নামে না রে—ইজ্জতের দাওয়াই দিয়াই নামাইতে হয়! আমিই যাইতাছি তাঁর বাড়ি।"
+  },
+  {
+    "file": "audio/sfx-hookah-bubble.mp3",
+    "name": "hookah-bubble",
+    "prompt": "Traditional Bengali village clay hookah water bubbling slowly in quiet noon",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 34,
+    "afterText": "তপ্ত দুপুর। ফজলু মিয়ার ফাটা মাটির উঠান, খুঁটিতে ঝুলতাছে মরিচা-ধরা মাপার শিকল ও ফিতা। পেয়ারা গাছে ডাকে ঘুঘু।"
+  },
+  {
+    "file": "audio/sfx-water-pour-clay.mp3",
+    "name": "water-pour-clay",
+    "prompt": "Cool drinking water pouring briskly from clay pitcher ghoti into brass glass",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 39,
+    "afterText": "[calm] আরে বসেন, পাটিতে বসেন! নূরবানু, মাটির ঘটি থিকা ঠাণ্ডা পানি আন তো!"
+  },
+  {
+    "file": "audio/sfx-deep-sigh.mp3",
+    "name": "deep-sigh",
+    "prompt": "Relieved weary middle-aged man exhaling a deep satisfied sigh after drinking water",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 39,
+    "afterText": "[calm] আরে বসেন, পাটিতে বসেন! নূরবানু, মাটির ঘটি থিকা ঠাণ্ডা পানি আন তো!"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Warm late afternoon rural marsh birds calling gently across open paddy field",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 49,
+    "afterText": "নিস্তব্ধ হইয়া গেলেন ফজলু মিয়া। হুঁকার নলটা হাত থিকা নামাইয়া ফেললেন—অহংকার যেন মোমের মতো গইল্যা যাইতে লাগল!"
+  },
+  {
+    "file": "audio/sfx-cartoon-gear-spin.mp3",
+    "name": "cartoon-gear-spin",
+    "prompt": "Playful rapid cartoon brain gears spinning and ticking during sudden realization",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 57,
+    "afterText": "[hesitates] মানে... পাইপটা যদি ডান দিকে দশ হাত উঁচু ওই ঢিবিটায় সরাইয়া নেওয়া হইত, তাইলে কি আর ভয় থাকত? নাকি আমারই বোঝার ভুল?"
+  },
+  {
+    "file": "audio/sfx-warning-bell-ding.mp3",
+    "name": "warning-bell-ding",
+    "prompt": "Sharp bright brass alarm realization bell ding resonating cleanly",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 57,
+    "afterText": "[hesitates] মানে... পাইপটা যদি ডান দিকে দশ হাত উঁচু ওই ঢিবিটায় সরাইয়া নেওয়া হইত, তাইলে কি আর ভয় থাকত? নাকি আমারই বোঝার ভুল?"
+  },
+  {
+    "file": "audio/sfx-spade-digging.mp3",
+    "name": "spade-digging",
+    "prompt": "Iron spade digging vigorously into damp alluvial farmland soil and tossing mud",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 62,
+    "afterText": "[calm] না ভাই, ভুল আমারই। ভাগ্যিস আপনে বোকামির ভান ধইরা আমার চোখটা খুইলা দিলেন!"
+  },
+  {
+    "file": "audio/sfx-pipe-clank.mp3",
+    "name": "pipe-clank",
+    "prompt": "Heavy galvanized iron irrigation pipes clanking together while carried by workers",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 66,
+    "afterText": "ঠিক তখনি কাঁধে ভারী পাইপ লইয়া ইউনিয়ন পরিষদের দুই কামলা নিয়া হাজির হইলো সুজন!"
+  },
+  {
+    "file": "audio/sfx-comic-whistle-flute.mp3",
+    "name": "comic-whistle-flute",
+    "prompt": "Lighthearted cheerful comic bamboo flute wink trill accent",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 71,
+    "afterText": "[excited] দেখেন সুজন ভাই, কী চমৎকার উঁচা পাড় কাটছে চাচা! আর কোনো ভয় নাই!"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Warm golden late afternoon village birds chirping peacefully near canal",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 73,
+    "afterText": "[chuckles] দেখলি তো? ইজ্জত ফিরাইয়া দিলে, হাতের কোদাল নিজেই সোজা চলে রে বাপ!"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Gentle soulful rural Bengali bamboo flute melody rising warmly",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 73,
+    "afterText": "[chuckles] দেখলি তো? ইজ্জত ফিরাইয়া দিলে, হাতের কোদাল নিজেই সোজা চলে রে বাপ!"
+  },
+  {
+    "file": "audio/sfx-night-crickets.mp3",
+    "name": "night-crickets",
+    "prompt": "Warm peaceful Bangladeshi village evening crickets and distant frogs under starry sky",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 82,
+    "afterText": "[softly] ভুল বুঝতে পারাটাই আসল শিক্ষা রে বাজান। চল, সন্ধ্যা হইলো।"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm hearty joyful Bengali elder man chuckling kindly",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 89,
+    "afterText": "ফজলু মিয়া হো-হো কইরা হাইসা পরম স্নেহে চাপড় দিলেন সুজনের পিঠে!"
+  },
+  {
+    "file": "audio/sfx-baul-ektara-flute-outro.mp3",
+    "name": "baul-ektara-flute-outro",
+    "prompt": "Warm uplifting Bengali Baul ektara and bamboo flute moral story outro melody",
+    "durationSeconds": 8.5,
+    "loop": false,
+    "lineIndex": 97,
+    "afterText": "হারিকেনের আলোয় হাসি আর আলিঙ্গনে জড়াইয়া ধরলেন তিনজন! তারাভরা আকাশের নিচে মিলল অমূল্য দাওয়াই—বেইজ্জতির বদলে ইজ্জতের দাওয়াই!"
+  }
+]

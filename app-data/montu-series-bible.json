@@ -1,0 +1,199 @@
+{
+  "series": "মন্টু মিয়া (Montu Mia)",
+  "episodes": {
+    "1": { "project": "project-3", "title": "মন্টু ও দাদু (Episode 1)" },
+    "2": { "project": "project-4", "title": "মন্টুর চা (Episode 2)" },
+    "3": { "project": null, "title": "কার চা সেরা? (Episode 3)" },
+    "4": { "project": "project-5", "title": "স্প্রিং মিয়া (Episode 4)" }
+  },
+  "worldStateAfterEp3": {
+    "BG07": {
+      "name": "দুই দোকানের রাস্তা",
+      "leftStall": "হাবিবের টিনের চা-দোকান (BG01 art: kettle, labeled jars, pocket radio, bamboo bench)",
+      "rightStall": "কাশেমের দোকান (colorful tin, colorful paper bunting intact, golden-tinted glasses on shelf, 2-in-1 radio-cassette player; old 'কাশেমের মালাই চা' signboard REMOVED)",
+      "centerRoad": "Earthen village road with an old wooden middle bench",
+      "sharedSignboard": {
+        "placement": "Over the old middle bench in the road between the two stalls, nailed to two bamboo poles",
+        "board": "Small plain dark-green tin board, ~half size of old signboards",
+        "lettering": "Uneven hand-painted by Montu: 'হা' in Habib red (#C0392B), 'কা' in Kashem yellow (#F7C600), 'চা ঘর' in white (#FFFFFF)",
+        "kite": "One joined red kite tied to top of one pole, vertical glue seam down middle, 'হা' on left half, 'কা' on right half, short paper tail swaying in breeze"
+      }
+    }
+  },
+  "characters": {
+    "habib": {
+      "nameBn": "হাবিব",
+      "age": 42,
+      "scale": 1.0,
+      "build": "Short and sturdy",
+      "look": "Thick black mustache, short hair, white sando vest/shirt, blue-and-white check lungi, sandals, red gamcha (shoulder/hand), empty pocket or folded papers in S43-S51",
+      "palette": ["#f8fafc", "#1e40af", "#dc2626", "#dca278"],
+      "voice": {
+        "tag": "habib",
+        "legacyTag": "villain",
+        "voiceId": "N2lVS1w4EtoT3dr4eOWO",
+        "voiceName": "Callum",
+        "stability": 0.35,
+        "notes": "Heavy, gruff; lively animated storyteller in Ep4 first half, broken laugh in S51, plain direct in S62-S63, self-deprecating showman in S76-S77"
+      }
+    },
+    "kashem": {
+      "nameBn": "কাশেম",
+      "age": 42,
+      "scale": 1.06,
+      "build": "Thin and slightly taller/lankier than Habib",
+      "look": "Oiled swept-back puffed hair, thin pencil mustache, bright yellow floral half-tucked shirt, maroon check lungi, black sunglasses pushed up on head, gold watch, EMPTY breast pocket from Ep4 onward",
+      "palette": ["#F7C600", "#E8743B", "#7B1E2B", "#111111", "#D4AF37", "#A97A50"],
+      "voice": {
+        "tag": "kashem",
+        "voiceId": "IKne3meq5aSn9XLyUdCD",
+        "voiceName": "Charlie",
+        "stability": 0.36,
+        "notes": "Bright, energetic fast-talking market-hawker contrast to Habib; mimics Habib's exact rhythm in S52; shy laugh on 'ভুল আইডিয়া' in S78"
+      }
+    },
+    "montu": {
+      "nameBn": "মন্টু",
+      "age": 12,
+      "scale": 0.83,
+      "look": "Messy spiky black hair, terracotta/reddish button shirt, khaki shorts, barefoot",
+      "palette": ["#c25951", "#9e3b39", "#a17a43", "#dca278"],
+      "voice": {
+        "tag": "montu",
+        "legacyTag": "young",
+        "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+        "voiceName": "Liam",
+        "stability": 0.38,
+        "notes": "Quick eager kid early, forced broken smile in S20, flat tired in S34, amazed hope in S68, calm confidence in S80-S84"
+      }
+    },
+    "master": {
+      "nameBn": "জালাল মাস্টার",
+      "age": 55,
+      "scale": 1.02,
+      "look": "Receding dark hair with grey temples, thick black rectangular glasses, white half-shirt, dark belt, slate pants",
+      "palette": ["#f8fafc", "#64748b", "#1e293b", "#d8a47c"],
+      "voice": {
+        "tag": "master",
+        "legacyTag": "deep",
+        "voiceId": "nPczCjzI2devNBz1zQrb",
+        "voiceName": "Brian",
+        "stability": 0.42,
+        "notes": "Authoritative teacher tone; genuinely off-key hum in S10, soft hurt in S35, dignified apology in S73, tearful on-key hum in S81"
+      }
+    },
+    "dadu": {
+      "nameBn": "রহিম দাদু",
+      "age": 70,
+      "scale": 0.98,
+      "look": "White tupi, round glasses, long white beard & mustache, embroidered white kurta, light lungi, bamboo cane",
+      "palette": ["#f8fafc", "#e2e8f0", "#f1f5f9", "#d69e76"],
+      "voice": {
+        "tag": "dadu",
+        "legacyTag": "elder",
+        "voiceId": "pqHfZKP75CvOlQylNhV4",
+        "voiceName": "Bill",
+        "stability": 0.52,
+        "notes": "Warm, encouraging elder"
+      }
+    },
+    "nitai": {
+      "nameBn": "নিতাই মিস্ত্রি",
+      "age": 62,
+      "scale": 0.97,
+      "look": "Bald crown with white side hair, white mustache, ghee-colored fatua, white dhoti, single-eye magnifying loupe on forehead/eye, screwdriver tucked behind ear, ink-stained fingers",
+      "palette": ["#fef3c7", "#f8fafc", "#e2e8f0", "#334155", "#ca9a72"],
+      "voice": {
+        "tag": "nitai",
+        "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+        "voiceName": "Roger",
+        "stability": 0.62,
+        "notes": "Calm, dry, gravelly 62yo; starts lines with a slow 'হুঁ…', unsentimental factual praise"
+      }
+    },
+    "rokeya": {
+      "nameBn": "রোকেয়া",
+      "age": 36,
+      "scale": 0.95,
+      "look": "Green saree with red border & pallu over head, bindi, earrings, red/gold/green bangles",
+      "palette": ["#15803d", "#dc2626", "#fde68a", "#deb08b"],
+      "voice": {
+        "tag": "rokeya",
+        "legacyTag": "female",
+        "voiceId": "EXAVITQu4vr4xnSDxMaL",
+        "voiceName": "Sarah",
+        "stability": 0.45,
+        "notes": "Busy household voice early, embarrassment mixed with laugh in S49, quiet warmth in S57"
+      }
+    },
+    "morjina": {
+      "nameBn": "মর্জিনা",
+      "age": 34,
+      "scale": 0.94,
+      "look": "Faded lavender saree with purple border & visible stitched mend patches, tired under-eye lines, single brass bangle",
+      "palette": ["#c4b5fd", "#8b5cf6", "#d97706", "#d8a47c"],
+      "voice": {
+        "tag": "morjina",
+        "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+        "voiceName": "Alice",
+        "stability": 0.48,
+        "notes": "Quiet, sharp restraint in S28 & S41 — never loud anger"
+      }
+    },
+    "nupur": {
+      "nameBn": "নুপুর",
+      "age": 8,
+      "scale": 0.72,
+      "look": "Twin black braids with red ribbon bows, yellow frock with red waist sash, anklets & red shoes",
+      "palette": ["#facc15", "#ef4444", "#fef9c3", "#e8b892"],
+      "voice": {
+        "tag": "nupur",
+        "legacyTag": "ghost",
+        "voiceId": "pFZP5JQG7iQjIQuC4Bku",
+        "voiceName": "Lily",
+        "stability": 0.36,
+        "notes": "Quick, bright know-it-all in S02; hesitant quiet in S24; sincere childlike empathy in S61"
+      }
+    },
+    "shapla": {
+      "nameBn": "শাপলা",
+      "age": 8,
+      "scale": 0.77,
+      "look": "Half a head taller than Nupur (~level with Bablu), straight bob with blunt fringe, pink-and-white water-lily hair clip, sky-blue cotton frock with white Peter Pan collar, crossbody jute school bag, rubber sandals, round face with half-lidded deadpan eyes",
+      "palette": ["#7EC8E3", "#FFFFFF", "#F4A7B9", "#C9A66B", "#e2ad84"],
+      "voice": {
+        "tag": "shapla",
+        "voiceId": "SAz9YHcvj6GT2YYXdXww",
+        "voiceName": "River",
+        "stability": 0.56,
+        "notes": "Calm, slower, dry deadpan contrast to Nupur; fast conspiratorial whisper in S22"
+      }
+    },
+    "bablu": {
+      "nameBn": "বাবলু",
+      "age": 9,
+      "scale": 0.78,
+      "look": "Buzzed spiky hair with yellow pencil tucked behind right ear, green half-shirt with missing top button, blue shorts, barefoot",
+      "palette": ["#16a34a", "#1d4ed8", "#fbbf24", "#e0aa80"],
+      "voice": {
+        "tag": "bablu",
+        "legacyTag": "male",
+        "voiceId": "bIHbv24MWmeRgasZH58o",
+        "voiceName": "Will",
+        "stability": 0.34,
+        "notes": "Innocent playful rhyme-singer, drama-hungry; proud self-correction in S85"
+      }
+    },
+    "kalachan": {
+      "nameBn": "কালাচান (ছাগল)",
+      "age": null,
+      "scale": 1.0,
+      "look": "Dark charcoal-black village goat (#1e293b) with curved horns, small beard, red neck rope & brass bell",
+      "palette": ["#1e293b", "#334155", "#dc2626", "#fbbf24"],
+      "voice": {
+        "tag": "sfx",
+        "notes": "Goat bleat SFX synced to KALACHAN_BLEATS captions"
+      }
+    }
+  }
+}

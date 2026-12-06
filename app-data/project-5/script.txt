@@ -1,0 +1,149 @@
+[Scene 1 — প্রাইমারি স্কুলের ক্লাসঘর, কোল্ড ওপেন (S01–S05)]
+[sfx: chalk-write | Chalk writing briskly on a school blackboard and tapping wood | 2.5s]
+[master] এই সপ্তাহের নামতা—সাত আটে চুয়ান্ন। সবাই খাতায় তোলো। শনিবার পরীক্ষা! [pause: 0.8s]
+[nupur] [excited] স্যার! সাত আটে… [pause: 0.4s]
+[master] কী, নুপুর? [pause: 0.3s]
+[bablu] [excited] স্যার! ছাগল! চক খাইতাছে! [sfx: goat-chew | Goat munching paper and fabric noisily | 2.0s] [sfx: comic-thud | Light playful cartoon dull thud sound effect | 1.2s] [sfx: crowd-laugh | Cheerful rural classroom and crowd laughter outdoors | 3.0s] [pause: 6.8s]
+
+[Scene 2 — হা-কা চা ঘর, বিকাল (S06–S12)]
+[sfx: village-birds | Gentle morning village birds chirping with soft breeze in trees | 12s | loop]
+[sfx: kettle-boil | Steaming aluminium tea kettle simmering on a village clay stove | 8s | loop]
+[sfx: torch-click | Small plastic flashlight switch clicking on sharply | 1.0s]
+[montu] এইটা প্লাস, এইটা মাইনাস… [excited] জ্বললো! টর্চ জ্বললো! [pause: 0.8s]
+[montu] [whispers] দাদু, শহরের নিতাই মিস্ত্রিরে দেখছেন? আমি একদিন ওইরকম রেডিও সারামু।
+[dadu] সারাবি। আগে চা-টা দে। [pause: 0.8s]
+[rokeya] হাটের ফর্দ। চিনি দুই সের, আদা আধা সের। [sfx: paper-rustle | Unfolding an old folded paper letter slowly in a silent room | 2.2s]
+[habib] মুখস্থ! পকেটে থাকুক। [pause: 0.8s]
+[master] আব্বার রেডিওটা আর বাজে না, হাবিব। জুম্মাবারে পল্লীগীতির আসর শুনতেন এইটায়। [pause: 0.6s]
+[master] [sighs] হুঁ হুঁ… নাও ভাসাইয়া… হুঁ…
+[kashem] [chuckles] স্যার, সুরটা রেডিওতেই থাক। [pause: 0.8s]
+[montu] [hesitates] স্যার… আমি একবার খুইলা দেখি?
+[master] তুই পারবি, বাবা?
+[montu] টর্চ পারছি, রেডিও তো বড় টর্চ! [pause: 0.6s]
+[master] তোর হাতে দিলাম, মিস্তিরি।
+[montu] [excited] কাইল বিকালেই বাজামু, স্যার! [sfx: flute-theme-warm | Warm hopeful Bengali bansuri bamboo flute morning melody | 14s | loop] [pause: 2.2s]
+
+[Scene 3 — পরের বিকাল, স্প্রিং দুর্ঘটনা (S13–S21)]
+[dadu] আস্তে, মিস্তিরি। আস্তে।
+[montu] এই স্ক্রুটা খুললেই… [pause: 0.6s]
+[kashem] [chuckles] সাবধান! রেডিও খুললে ভূত বাইর হয়!
+[habib] মন্টু, পারলে একটা মাইকও বানাইস! আমি মাইকে ভালো কথা কই। [sfx: spring-twang | Cartoon metallic coil spring boinging loudly through the air | 1.5s] [sfx: comic-boing | Playful cartoon startled boing and spit take sound effect | 1.5s] [sfx: radio-screech | Vintage radio electrical hiss pop and sharp high squeal cutting into sudden silence | 2.8s] [pause: 8.5s]
+[kashem] ওরে বাবা! এইডা রেডিও, না পটকা?
+[habib] [laughs] হা হা! আমাগো মিস্তিরি সাব! [pause: 0.5s]
+[habib] [laughs] মিস্তিরি না—স্প্রিং মিয়া! টিং! [pause: 1.2s]
+[montu] [sad] হে হে… স্প্রিং মিয়া… [pause: 4.5s]
+
+[Scene 4 — পরের দিন ক্লাস, নুপুরের দ্বিধা (S22–S26)]
+[shapla] [whispers] সাত আটে ছাপ্পান্ন না? তুইও দেখছস?
+[bablu] কী? কী ভুল? কও না! [pause: 0.6s]
+[bablu] [excited] স্যার! নুপুর কিছু কইবো!
+[master] কও, মা। কী কইবা? [pause: 0.6s]
+[nupur] [hesitates] …না, স্যার। কিছু না। [sfx: ektara-sad | Melancholic slow Bengali ektara single-string folk melody with soft bamboo flute | 12s | loop] [pause: 0.8s]
+[bablu] [sighs] ধুর! নাটকই হইলো না। [pause: 0.6s]
+[shapla] কইলি না ক্যান? তুই তো ঠিক!
+[nupur] কাইল মন্টু ভাইরে সবাই হাসছে। ওর মুখটা দেখছিলি? [pause: 2.0s]
+
+[Scene 5 — তিন দিন ধইরা একই গল্প ও ছড়া (S27–S30)]
+[habib] [laughs] স্ক্রু খুলছে, অমনি টিং! তারপর ফুস! তারপর ঘ্যাঁ—! তারপর… একদম চুপ! হা হা! [pause: 0.6s]
+[morjina] [calm] আমার মন্টুর কথা কন?
+[habib] আরে, মজা করলাম, ভাবি! [pause: 1.0s]
+[bablu] স্প্রিং মিয়া, টিং টিং—রেডিও খুললে ফুস ফুস ফিং! ও মন্টু ভাই! তুমিই তো! [sfx: tin-scrape | Small empty tin can scraping along wooden bench and dirt ground | 1.8s] [pause: 6.5s]
+
+[Scene 6 — হাটবার, মেডেল ও ভাঙা মন (S31–S36)]
+[kashem] [chuckles] হা-কা চা ঘরের প্রথম মেডেল! [sfx: hammer-tap | Light wooden hammer tapping a small iron nail into wood post | 1.6s]
+[habib] [laughs] স্প্রিং মিয়ার মেডেল! হা হা! [sfx: goat-short | Quick playful goat bleat call | 1.2s] [pause: 4.0s]
+[kashem] সাবধান! মিস্তিরি আসতাছে, মাথা নামাও!
+[habib] [laughs] স্প্রিং আইলো, স্প্রিং আইলো! [pause: 1.5s]
+[dadu] মন্টু, হারিকেনের স্ক্রুটা একটু… [sfx: evening-crickets | Soft rural evening crickets chirping outside a tin-roof house | 12s | loop]
+[montu] [sad] আমি পারি না, দাদু। আমি কিছু পারি না। [pause: 1.5s]
+[montu] স্যার, আপনের রেডিও…
+[master] [softly] থাক, বাবা। পুরান জিনিস তো। [pause: 4.5s]
+
+[Scene 7 — শুক্রবার ক্লাসে কোরাস (S37–S40)]
+[master] সবাই একসাথে! সাত আটে…
+[bablu] চুয়ান্ন! [pause: 0.8s]
+[bablu] সাত আট… ছাপ্পান্ন! স্যার ভু— [pause: 0.3s]
+[bablu] ম্ম্… [pause: 0.5s]
+[nupur] [whispers] এইখানে না। পরে।
+[bablu] পরে মানে কখন? [pause: 2.0s]
+
+[Scene 8 — বিজয় দিবসের আগের দিন ও দুই ভাঁজ করা কাগজ (S41–S44)]
+[morjina] [softly] মন্টু কয় পেট ব্যথা। তিন দিন ধইরা।
+[habib] তিন দিন পেট ব্যথা?
+[morjina] দোকানের নাম শুনলে আরো বাড়ে। [pause: 1.0s]
+[habib] মজা করলাম, এতে দোষ কী?
+[kashem] আমিও তো মজাই করলাম। মেডেল দিলাম! [pause: 0.8s]
+[master] কাইল বিজয় দিবস। পুরস্কারের নাম এইখানে। মাইকে তুমিই ঘোষণা দিবা, হাবিব।
+[habib] [excited] আমি? মাইকে? দেখবেন কেমন জমাই! [pause: 4.5s]
+
+[Scene 9 — ১৬ ডিসেম্বর সন্ধ্যা, চিনি দুই সের (S45–S51)]
+[sfx: mic-feedback | Outdoor village megaphone microphone squeal feedback and tap | 1.8s]
+[habib] হ্যালো! হ্যালো! মাইক টেস্টিং! এইবার বিজয় দিবসের পুরস্কার! সবাই চুপ, মন দিয়া শোনেন! [pause: 0.8s]
+[habib] প্রথম পুরস্কার পাইছে… চিনি দুই সের! [pause: 4.5s]
+[habib] দ্বিতীয় পুরস্কার… আদা আধা সের! তৃতীয়… মুসুরির ডাইল… [pause: 0.8s]
+[rokeya] ওইটা আমার হাটের ফর্দ!
+[dadu] [laughs] আমার পোলা পুরা পাড়ারে বাজার করাইলো! [pause: 0.8s]
+[kashem] [laughs] চিনি দুই সের সাবরে একটা তালি! [pause: 1.0s]
+[habib] [hesitates] হে হে… মজা… মজাই তো… [pause: 2.2s]
+
+[Scene 10 — পরের সকাল ও ঠান্ডা চা (S52–S57)]
+[kashem] [laughs] মাইক ধরছে, অমনি কুঁই—! তারপর… চিনি দুই সের! হা হা!
+[master] থাক, কাশেম, একবার শুনছি।
+[kashem] হাবিব, তুমিই কও! তুমি তো ভালো কও! [pause: 0.8s]
+[bablu] চিনি দুই সের, আদা আধা—মাইক ধরলে চাচা গাধা! [pause: 0.8s]
+[habib] [sighs] হে… ছোট মানুষ… [pause: 13.5s]
+[rokeya] [softly] আইজ দোকানে গল্প নাই? [pause: 3.5s]
+
+[Scene 11 — ছুটির পর ফাঁকা ক্লাস (S58–S61)]
+[sfx: classroom-buzz | Distant school children footsteps and chatter fading down a village hall | 3.0s]
+[nupur] স্যার, একটা অঙ্কে আটকাইছি।
+[master] কোনটা, মা? [pause: 0.6s]
+[nupur] সাত আট। আমি গুনলে ছাপ্পান্ন হয়। কোনটা ঠিক, একটু দেখাইবেন? [pause: 0.8s]
+[master] সাত… চোদ্দ… একুশ… ছাপ্পান্ন। [chuckles] হুম। [pause: 1.0s]
+[master] ভুলটা তোমার না, মা। ক্লাসে কও নাই ক্যান?
+[nupur] সবাই হাসলে খারাপ লাগে, স্যার। [pause: 2.2s]
+
+[Scene 12 — মন্টুদের ঘর ও নিতাই মিস্ত্রির দোকান (S62–S71)]
+[sfx: stove-crackle | Soft wood stove fire crackling quietly indoors at evening | 10s | loop]
+[habib] [calm] মন্টু।
+[montu] চাচা… পেট ব্যথা। [pause: 0.8s]
+[habib] কাইল আমারে সবাই চিনি দুই সের কইছে। তোরে যা কইছি, তার শোধ। চল, শহরে যাই, রেডিওটা নিয়া। [pause: 4.0s]
+[sfx: rickshaw-bell | Busy Bangladesh town bicycle rickshaw bell ringing gently with wall clock ticks | 8s | loop]
+[nitai] হুঁ… কে খুলছিল এইটা?
+[montu] আমি… আমি নষ্ট করছি। [pause: 0.8s]
+[nitai] হুঁ… সুইচের স্প্রিং আগেই ক্ষয়া গেছিল। তুমি ঠিক জায়গাতেই খুলছিলা। খালি তাড়াহুড়া করছ, এই যা। [pause: 0.6s]
+[habib] ওর হাতের দোষ নাই?
+[nitai] হুঁ… তাড়াহুড়ার দোষ। ঐটা বয়সে সারে। [pause: 0.6s]
+[montu] [excited] ঠিক জায়গায়? [pause: 0.8s]
+[nitai] হুঁ… এইবার ধীরে। চাপ দাও। [sfx: solder-sizzle | Tiny soldering iron sizzling gently on metal circuit board | 1.6s]
+[montu] [excited] বইছে! স্প্রিং বইছে! [sfx: radio-tune | Vintage wooden radio dial tuning static clearing into warm Bengali Bhatiyali bamboo flute and dotara folk melody | 16s | loop] [pause: 1.2s]
+[nitai] হুঁ… মিস্তিরির হাত আছে। [pause: 1.5s]
+[nitai] শুক্রবার আইসো। হাতে-কলমে শিখাইমু।
+[montu] চাচা… যাইতে দিবেন?
+[habib] শুক্রবার দোকান আমি একলা সামলামু। [pause: 2.0s]
+
+[Scene 13 — শনিবার পরীক্ষার দিন (S72–S75)]
+[master] চক কই? … আবার ছাগলে! [pause: 1.0s]
+[master] কাইল বোর্ডে আমি একটা ভুল করছিলাম। এক বুদ্ধিমান ছাত্রী নিরিবিলি ধরাইয়া দিছে। সাত আটে ছাপ্পান্ন—সবাই ঠিক করো। [pause: 4.0s]
+[bablu] কে? কে ধরাইছে? শাপলা? তুই?
+[shapla] আমি না। আমি তো ঘুমাইতেছিলাম।
+[nupur] লেখ, পরীক্ষা শুরু। [sfx: comic-twang | Light comedic cartoon jaw harp twang | 1.5s] [pause: 2.0s]
+
+[Scene 14 — রবিবার বিকাল, আসল মিস্তিরি ও আব্বার গান (S76–S83)]
+[habib] [excited] আগে আমার গল্প শোনো! মাইক ধরলাম, অমনি… কুঁই—! [pause: 0.6s]
+[habib] [laughs] প্রথম পুরস্কার… চিনি দুই সের! পুরা পাড়া আমার হাটের বাজার জাইনা গেল! [pause: 0.8s]
+[habib] এই দুই মেডেল আইজ থেইকা অবসরে।
+[kashem] [chuckles] আমার আইডিয়া আছিল… ভুল আইডিয়া। [pause: 0.8s]
+[bablu] স্প্রিং মি—
+[master] [calm] চুপ। মিস্তিরি কাজ করতাছে। [pause: 0.8s]
+[montu] স্যার, সুইচের স্প্রিং ক্ষয়া গেছিল। নতুন বসাইছি, নিজের হাতে। [pause: 1.2s]
+[master] [softly] আব্বার গান… হুঁ হুঁ… নাও ভাসাইয়া… [pause: 6.5s]
+[master] তোর হাতে দিছিলাম, মিস্তিরি। তোর হাতেই বাজলো। [pause: 1.2s]
+
+[Scene 15 — শেষ দৃশ্য ও পরের পর্বের টিজার (S84–S88)]
+[dadu] আমারটাও ঘড়ঘড় করে, মিস্তিরি।
+[montu] দেন, দাদু। এইবার ধীরে খুলুম। [pause: 0.8s]
+[bablu] স্প্রিং মি… না। মিস্তিরি সাব! [pause: 0.6s]
+[kashem] [chuckles] আর চিনি দুই সের সাব?
+[habib] [laughs] সে এখন খালি ফর্দ পড়ে, মাইক না! [pause: 0.8s]
+[montu] [excited] কালাচান! ওইটা দাদুর রেডিওর! [sfx: goat-happy | Long cheerful rising goat bleat sound effect outdoors | 2.0s]

@@ -1,0 +1,135 @@
+[Scene 1 — খালের পাড় ও সেচ নালা, সকাল]
+[sfx: village-birds | Gentle morning village birds chirping over sunlit rural canal and paddy fields | 12s | loop]
+[sfx: water-gush | Muddy irrigation canal water bursting and gushing rapidly into paddy field | 3.0s]
+[sabbir_narrator] সোনাপুর গ্রামের ভোর। খালের পাড়ে বাঁশের খুঁটিতে হেলান দিয়া বিড়ি ফুঁকতাছেন পঞ্চান্ন বছরের ফজলু মিয়া—পাশে মাটিতে পোঁতা তাঁর পুরানো কোদাল। [pause: 0.4s]
+[sabbir_narrator] কিন্তু ফজলু চাচা টেরই পান নাই—ইঁদুরের গর্ত ফুঁইড়া খালের পানি ঢুইকা পড়ছে রহমত চাষীর কচি ধানের বীজতলায়! [pause: 0.3s]
+[mokhles] [panicking] ওরে আল্লা রেএএ—! ফজলু ভাইইই—! দৌড়াও গো, আমার সব বীজতলা ডুইবা গেল রে! বাঁধ ভাইঙা গেছে!
+[rohim] [scoffs] আরে চিল্লাস ক্যান রহমত?! সামান্য দুই আঙুল পানি—ওতে ধানের কিছু হইব না!
+[mokhles] [sad] সামান্য না ভাই, হাঁটু-সমান ঢল নামছে ক্ষেতে!
+[sfx: bicycle-skid | Fast rusty village bicycle tires skidding sharply on dry earthen path with squeaky brake | 2.0s]
+[sabbir_narrator] ঠিক তখনি ধুলা উড়াইয়া সাইকেল থামাইল ইউনিয়ন পরিষদের সহকারী বাইশ বছরের সুজন! চোখে গনগনে রাগ! [pause: 0.3s]
+[ratan] [shouts] এই বুড়া মিয়া! বইসা বিড়ি ফুঁকতাছেন, আর ওদিকে বাঁধ ভাইঙা তিন বিঘার বীজতলা ভেসে যাইতাছে! চোখ কি মাথায় উঠছে?!
+[rohim] [hesitates] অ্যাই ছোঁড়া, মুখ সামলাইয়া কথা ক! আমি তোর বাপের বয়সী ফজলু!
+[ratan] [scoffs] বয়স হইছে বইলা কি কাম ভুইলা যাইবেন?! আপনের মতো অপদার্থ চাষীর হাতে সেচের দায়িত্ব দেওয়াই ভুল হইছে!
+[sfx: comic-drum-hit | Playful comic Bengali dhol rimshot and thud accent for sudden awkward silence | 1.5s]
+[sfx: bird-flap-scatter | Startled flock of village birds flapping wings rapidly and scattering into sky | 2.2s]
+[sabbir_narrator] ‘অপদার্থ চাষী’! কথাটা শেলের মতো বুকে বিঁধল ফজলু মিয়ার! পাড়ের ওপর দাঁড়ানো গ্রামবাসীরা স্তব্ধ হইয়া তাকাইয়া রইল! [pause: 0.4s]
+[bystander] [whispers] হায় হায়, সুজন এইডা কী কইল রে?! ফজলু চাচারে সবার সামনে অপদার্থ বইলা দিল!
+[bystander] [hesitates] মানুষটার বয়স হইছে, এমন অপমান করা ঠিক হইলো না...
+[rohim] [shouts] কী কইলি তুই?! আমি অপদার্থ চাষী?! [groans] আরে ধুর মিয়া—ইঁদুরে গর্ত করছে, আমার কী দোষ?!
+[rohim] [shouts] যা, তোর সেচ-নালা তোরেই দিলাম! আইজ থিকা আমি এই মাটি ছুঁমুও না!
+[sabbir_narrator] রাগে কাঁপতে কাঁপতে সজোরে কোদালটা কাদামাটিতে ঠুইকা দিয়া হনহন কইরা বাড়ির দিকে হাঁটা দিলেন ফজলু মিয়া! [pause: 0.7s]
+
+[Scene 2 — মকবুল ডাক্তারের মাটির ডিসপেনসারি, সকালের শেষ ভাগ]
+[sfx: village-birds | Gentle peaceful rural morning birds chirping outside earthen dispensary | 12s | loop]
+[sfx: bottle-clink | Glass medicine bottles clinking angrily on wooden rural clinic table | 2.0s]
+[sabbir_narrator] বেলা একটু চড়তেই মকবুল ডাক্তারের মাটির ডিসপেনসারি। সুজনের হাতের ঝাপটায় কাঠের তাকের ওষুধের শিশিগুলা ঝনঝন কইরা নাচতাছে! [pause: 0.4s]
+[ratan] [shouts] আরে বাপ রে বাপ, এত বড় তেজ বুড়ার! একটু ধমক দিছি বইলা কোদাল ফালাইয়া চইলা গেল! বুড়া মানুষ, তাও দায়িত্বজ্ঞান নাই!
+[sabbir_narrator] সাদা পাঞ্জাবি পরা মকবুল ডাক্তার শান্ত হাতে প্রেসক্রিপশন লিখতেছেন। চশমার ফাঁক দিয়া তাকাইলেন সুজনের দিকে। [pause: 0.3s]
+[malek] [calm] থাম তো সুজন। শিশিগুলা ভাঙবি নাকি? তোর গলার আওয়াজ তো ওষুধের চেয়েও কড়া!
+[ratan] [scoffs] আপনে জানেন না ডাক্তার চাচা—ফজলু মিয়া গোটা পাড়ার পানি নষ্ট করতাছে!
+[malek] [softly] হুন বাজান, ঘা হইছে মানুষের পায়ে, আর তুই যদি তার মাথায় লাঠি মারস—তাইলে ঘা কি সারব? নাকি মানুষটা আরও খেইপা যাইব? [pause: 0.4s]
+[sfx: curtain-rustle | Heavy cotton doorway curtain rustling softly as woman enters earthen room | 1.8s]
+[sfx: soft-ektara-tension | Soft plaintive Bengali ektara and gentle flute emotional tension pad in minor key | 12s | loop]
+[sabbir_narrator] ঠিক তখনি দরজার পর্দা সরাইয়া কাঁদতে কাঁদতে ঢুকলেন ফজলু মিয়ার স্ত্রী নূরবানু—গায়ে তালি-দেওয়া পুরানো শাড়ি, চোখে অসহায় ভয়! [pause: 0.4s]
+[female] [sad] ও ডাক্তার ভাইইই—! আমারে বাঁচাও গো! আইজ না হইলে গ্রামটাই ডুইবা যাইব!
+[malek] [calm] আরে ভাবি, বসো, শান্ত হও! কী হইছে খুইলা কও তো?
+[female] [panicking] উনি তো রাগে ঘরে গুম হইয়া বইসা আছেন! [sad] কিন্তু আসল বিপদ তো বাঁধের না ভাই—ইউনিয়ন পরিষদের স্যালো-টিউবওয়েলের নতুন পাইপটা উনি মাপ দিয়া বসাইতে কইছিলেন নিচু লোনা জমির দিকে!
+[ratan] [panicking] অ্যাঁ?! কয় কী চাচী?! লোনা জমির দিকে পাইপের ঢাল নামাইয়া দিছেন?!
+[female] [sad] হ রে বাপ! ওইখানে তো চৈত্রের নোনা পানি ঢোকে—আমাদের তিন বিঘা বোরো ধান আর পাড়ার সবার ক্ষেত ছারখার হইয়া যাইব! আমারেও ধমক দিয়া চুপ করাইয়া দিছেন!
+[ratan] [shouts] দেখলেন ডাক্তার চাচা?! একগুঁয়েমির চূড়ান্ত! আমি এহনি পাবলিকের সামনে সালিশ বসামু—সালিশে ফজলু বুড়ার চামড়া তুইলা দিমু!
+[malek] [shouts] একদম না! খবরদার সুজন, এই পাগলামি ভুলেও করবি না!
+[sabbir_narrator] আচমকা চেয়ার ছাইড়া উইঠা সুজনের শক্ত হাতটা চিপে ধরলেন মকবুল ডাক্তার! চোখে বজ্রের মতো দৃঢ়তা! [pause: 0.4s]
+[malek] [calm] সম্মানই ফজলু ভাইয়ের শেষ সম্বল। তুই সালিশ ডাইকা আবার বেইজ্জতি করলে, জেদের চোটে তিনি মরলেও পাইপ সরাইবেন না!
+[ratan] [hesitates] তাইলে কেমনে কী হইব চাচা?! বিকালের আগেই মিস্ত্রি আইসা পড়ব!
+[malek] [softly] তুই এইখানেই থাক। বেইজ্জতির বিষ বেইজ্জতি দিয়া নামে না রে—ইজ্জতের দাওয়াই দিয়াই নামাইতে হয়! আমিই যাইতাছি তাঁর বাড়ি। [pause: 0.7s]
+
+[Scene 3 — ফজলু মিয়ার উঠান ও বারান্দা, দুপুর]
+[sfx: noon-cicadas | Hot dry Bangladeshi village noon cicadas buzzing steadily in guava trees | 12s | loop]
+[sfx: dove-coo | Gentle lonely village dove cooing softly in midday guava tree | 3.0s]
+[sabbir_narrator] তপ্ত দুপুর। ফজলু মিয়ার ফাটা মাটির উঠান, খুঁটিতে ঝুলতাছে মরিচা-ধরা মাপার শিকল ও ফিতা। পেয়ারা গাছে ডাকে ঘুঘু। [pause: 0.4s]
+[sfx: hookah-bubble | Traditional Bengali village clay hookah water bubbling slowly in quiet noon | 2.5s]
+[sabbir_narrator] বাঁশের মাচায় গম্ভীর মুখে হুঁকা টানতেছেন ফজলু মিয়া। ঠিক তখনি ছাতা মাথায় ঘাম মুছতে মুছতে উঠানে পা রাখলেন মকবুল ডাক্তার। [pause: 0.4s]
+[malek] [groans] উফ্ফ... রোদটা যে আইজ তালু ফুটাইয়া ফেলল রে ফজলু ভাই!
+[rohim] [hesitates] অ্যাঁ? ডাক্তার ভাই আপনে?! এই তপ্ত দুপুরে গরিবের উঠানে কী মনে কইরা?!
+[malek] [sighs] রুগী দেইখা ফিরতেছিলাম, মাথাটা চক্কর দিল! আপনার মাটির ঘটির একটু ঠাণ্ডা পানি খাওয়ান দেহি, জানটা বাঁচুক!
+[rohim] [calm] আরে বসেন, পাটিতে বসেন! নূরবানু, মাটির ঘটি থিকা ঠাণ্ডা পানি আন তো!
+[sfx: water-pour-clay | Cool drinking water pouring briskly from clay pitcher ghoti into brass glass | 2.2s]
+[sfx: deep-sigh | Relieved weary middle-aged man exhaling a deep satisfied sigh after drinking water | 1.8s]
+[sabbir_narrator] মাটির ঘটির ঠাণ্ডা পানি এক চুমুকে খাইয়া আরামের নিশ্বাস ছাড়লেন মকবুল ডাক্তার। [pause: 0.4s]
+[malek] [softly] আহ্! ফজলু ভাই, আপনার বাড়ির পানিতে যে কী মায়া—ভাবির হাতের যত্ন আর আপনার আতিথেয়তা আলাদা।
+[rohim] [sighs] গরিবের ঘরের পানি ভাই... সকাল থিকা মনটাও বড় ভার হইয়া আছে।
+[malek] [calm] হুঁ, নতুন পোলাপানের কথার ধার সহ্য করা কঠিনই হয়। [softly] তবে জানেন, বিশ বছর আগে আমিও এমন বড় এক ভুল কইরা বসছিলাম।
+[rohim] [hesitates] আপনে?! আপনে ভুল করছিলেন কবে?!
+[malek] [sighs] হ ভাই। পেটের ব্যথার এক রোগীর প্রেসক্রিপশনে ভুল কইরা ডোজের একটা শূন্য বেশি লিখছিলাম—রোগী মারাও যাইতে পারত!
+[rohim] [panicking] সর্বনাশ! তারপর কী হইলো?!
+[malek] [softly] আমার ওস্তাদ সব দেখলেন। কিন্তু দশজন রোগীর সামনে ‘অপদার্থ’ বইলা গালাগাল দেন নাই। সন্ধ্যায় একা ডাইকা কইলেন—‘মকবুল, চশমাটা মুইছা হিসেবটা আরেকবার দেখো তো বাপ’।
+[malek] [softly] আমি নিজেই ধরলাম বাড়তি শূন্যটা! ওস্তাদ আমার সম্মান বাঁচাইছিলেন বইলাই, আইজও এই হাতে সেবা করতাছি ভাই! [pause: 0.5s]
+[sabbir_narrator] নিস্তব্ধ হইয়া গেলেন ফজলু মিয়া। হুঁকার নলটা হাত থিকা নামাইয়া ফেললেন—অহংকার যেন মোমের মতো গইল্যা যাইতে লাগল! [pause: 0.7s]
+
+[Scene 4 — ফজলুর নিচু জমির সীমানা, দুপুরের শেষ ভাগ]
+[sfx: village-birds | Warm late afternoon rural marsh birds calling gently across open paddy field | 12s | loop]
+[sabbir_narrator] ফজলু মিয়ার লগেই নিচু বিলের কিনারায় আইলেন ডাক্তার। একদিকে মিঠা পানির নালা, আরেকদিকে লোনা জোয়ারের খাল, মাটিতে চুনের দাগ আর লাল নিশান—পাড়ে দাঁড়ানো দুইটা সাদা বক। [pause: 0.4s]
+[malek] [excited] বাব্বাহ! ফজলু ভাই, আপনের মাপের হাত এখনো ওস্তাদ! দড়ির চেয়েও সোজা চুনের দাগ টানছেন!
+[rohim] [chuckles] হুঁ, পঁয়ত্রিশ বছর ধইরা এই বিলের নাড়ি-নক্ষত্র চিনি ভাই! মাপে কোনোদিন চুল এদিক-ওদিক হয় নাই!
+[sabbir_narrator] ফজলুর বুক গর্বে ফুইলা উঠতেই, মকবুল ডাক্তার মাথা চুলকাইয়া একদম বোকার মতো প্রশ্ন ছুঁড়লেন! [pause: 0.4s]
+[malek] [hesitates] আচ্ছা ফজলু ভাই... আমি তো চাষবাস বুঝি না, ডাক্তার মানুষ। একটা ছোট্ট কথা জিগাই?
+[rohim] [calm] হ্যাঁ কন না ভাই, লজ্জা কিসের!
+[malek] [softly] ওই দক্ষিণ খালের চৈত্রের জোয়ারে নাকি পাঁচ হাত গভীর লোনা পানি ওঠে? যদি স্যালো পাইপ এই নিচু চুনের দাগেই থাকে—নোনা আর মিঠা কি আলাদা থাকব?
+[malek] [hesitates] মানে... পাইপটা যদি ডান দিকে দশ হাত উঁচু ওই ঢিবিটায় সরাইয়া নেওয়া হইত, তাইলে কি আর ভয় থাকত? নাকি আমারই বোঝার ভুল?
+[sfx: cartoon-gear-spin | Playful rapid cartoon brain gears spinning and ticking during sudden realization | 2.0s]
+[sfx: warning-bell-ding | Sharp bright brass alarm realization bell ding resonating cleanly | 1.8s]
+[sabbir_narrator] ঠং! ডাক্তারের নিরীহ প্রশ্নে ফজলু মিয়ার চোখের ভেতর দপ কইরা ভাসল ভয়ংকর দৃশ্য—নোনা জোয়ারে সবুজ ধান পুইড়া ছাই হইতাছে! [pause: 0.4s]
+[rohim] [panicking] পাঁচ হাত জোয়ার... চৈত্রের পূর্ণিমা... ঢাল তো দেড় হাত নিচু! [groans] আরে সর্বনাশ! আমি কী মাপ দিছি রেএএ—!
+[rohim] [sad] সকালের রাগে জমির ঢালটাই হিসাব করি নাই! পাইপ বসলে তো পাড়ার কারও ঘরে ধান উঠত না!
+[malek] [softly] অ্যাঁ, কিছু কইলেন ভাই? আমারই ভুল মনে হয়...
+[rohim] [calm] না ভাই, ভুল আমারই। ভাগ্যিস আপনে বোকামির ভান ধইরা আমার চোখটা খুইলা দিলেন! [pause: 0.7s]
+
+[Scene 5 — জমির সীমানা, নিজের তাগিদে ভুল সংশোধন]
+[sfx: spade-digging | Iron spade digging vigorously into damp alluvial farmland soil and tossing mud | 3.0s]
+[sabbir_narrator] আর দাঁড়াইলেন না ফজলু মিয়া! মাথায় গামছা বাইন্ধা কোদাল আর ফিতা নিয়া ঝাঁপাইয়া পড়লেন মাটিতে! [pause: 0.4s]
+[sabbir_narrator] পুরানো ভুল দাগ মুইছা ডান দিকে দশ হাত উঁচা ঢিবিতে লাল নিশান পুঁইতা নতুন নালা কাটতে লাগলেন—ঘামে ভেজা মুখে তৃপ্তির হাসি! [pause: 0.4s]
+[rohim] [excited] হুঁ... এইবার আসল মাপ! দশ হাত উঁচু ঢিবি—জোয়ার আর নাগাল পাইব না! পাড়ার ধান বাঁচব!
+[sabbir_narrator] ঠিক তখনি কাঁধে ভারী পাইপ লইয়া ইউনিয়ন পরিষদের দুই কামলা নিয়া হাজির হইলো সুজন! [pause: 0.3s]
+[sfx: pipe-clank | Heavy galvanized iron irrigation pipes clanking together while carried by workers | 2.2s]
+[ratan] [scoffs] কী বুড়া মিয়া, এখনো কি পুরান ভুল মাপেই গাঁইতি চালাইতাছেন?
+[sabbir_narrator] কিন্তু ফজলু মিয়া রাগলেন না! কোদাল কাঁধে তুইলা হাসিমুখে ডাকলেন সুজনরে! [pause: 0.3s]
+[rohim] [chuckles] আয় সুজন বাপ, আয়! ডান দিকে দশ হাত উঁচায় নতুন লাইন কাইটা রাখছি—তোর পাইপগুলা লইয়া আয়!
+[ratan] [hesitates] অ্যাঁ?! আপনে... আপনে নিজেই নতুন নালা কাইটা ফেলছেন?! তাও ঝগড়া ছাড়াই?!
+[bystander] [excited] দেখেন সুজন ভাই, কী চমৎকার উঁচা পাড় কাটছে চাচা! আর কোনো ভয় নাই!
+[sfx: comic-whistle-flute | Lighthearted cheerful comic bamboo flute wink trill accent | 1.8s]
+[sabbir_narrator] সুজন অবাক হইয়া তাকাইল মকবুল ডাক্তারের দিকে! ডাক্তার মুচকি হাইসা এক চোখ টিপলেন! [pause: 0.4s]
+[malek] [chuckles] দেখলি তো? ইজ্জত ফিরাইয়া দিলে, হাতের কোদাল নিজেই সোজা চলে রে বাপ! [pause: 0.7s]
+
+[Scene 6 — সেচ নালার বাঁধ, বিকেল]
+[sfx: village-birds | Warm golden late afternoon village birds chirping peacefully near canal | 12s | loop]
+[sfx: flute-theme-warm | Gentle soulful rural Bengali bamboo flute melody rising warmly | 14s | loop]
+[sabbir_narrator] বিকেলের সোনালী আলো। খালের বাঁধটা এখন বাঁশের চাটাই আর এঁটেল মাটিতে লোহার মতো মজবুত! স্বচ্ছ মিঠা পানি বইয়া যাইতাছে ধানের ক্ষেতে। [pause: 0.4s]
+[mokhles] [excited] আলহামদুলিল্লাহ্‌! পানি দেখছো ফজলু ভাই—কাঁচের মতো টলটলে!
+[sabbir_narrator] রহমত চাষী দৌড়াইয়া আইসা দুই হাতে কৃতজ্ঞতায় জড়াইয়া ধরল ফজলু মিয়ার হাত! [pause: 0.4s]
+[mokhles] [softly] ফজলু ভাই, আইজ তুমি এই বাঁধ আর নতুন লাইন না বান্ধলে আমার সারা বছরের ভাত নোনা পানিতে ভাইসা যাইত রে ভাই!
+[rohim] [softly] আরে পাগল রহমত! তোমার ক্ষেত বাঁচলেই তো আমার পেট ভরব।
+[sabbir_narrator] দূরে বাঁধের কিনারায় চুপ কইরা দাঁড়াইয়া লজ্জায় আঙুল কচলাইতেছিল সুজন, মাথা নিচু। ডাক্তার ধীরে ধীরে আইসা হাত রাখলেন তার কাঁধে! [pause: 0.4s]
+[malek] [chuckles] কী রে সুজন? বুড়া কি এখনো অপদার্থ আছে, নাকি তোর চশমাটায় ধুলা জমছিল?
+[ratan] [sad] না ডাক্তার চাচা... আমারই জ্ঞানের বড় অভাব। সকালে আমি বড় অন্যায় কইরা ফেলছি চাচাআআ—!
+[malek] [softly] ভুল বুঝতে পারাটাই আসল শিক্ষা রে বাজান। চল, সন্ধ্যা হইলো। [pause: 0.7s]
+
+[Scene 7 — ডিসপেনসারির বারান্দা, সন্ধ্যা]
+[sfx: night-crickets | Warm peaceful Bangladeshi village evening crickets and distant frogs under starry sky | 14s | loop]
+[sabbir_narrator] সন্ধ্যা। ডিসপেনসারির বারান্দায় ঝুলতাছে উষ্ণ হারিকেন, চারপাশে ঝিঁঝিঁর ডাক আর জোনাকি। চৌকির ওপর মুড়ি আর গরম পেঁয়াজুর আসর! [pause: 0.4s]
+[sabbir_narrator] ঠিক তখনি পরিষ্কার পাঞ্জাবি পইরা, হাতে এক হাঁড়ি ক্ষীর নিয়া হাসিমুখে হাজির হইলেন ফজলু মিয়া! [pause: 0.3s]
+[rohim] [excited] এই নাও ডাক্তার ভাই! তোমার ভাবি নূরবানু আমাদের গাইয়ের প্রথম দুধের ক্ষীর রান্ধা পাঠাইছে!
+[malek] [chuckles] আরে বাব্বাহ! ক্ষীরের গন্ধেই তো বারান্দা মউমউ করতাছে!
+[sabbir_narrator] ফজলু মিয়ার সামনেই মাথা নিচু কইরা হাত জোড় কইরা দাঁড়াইল সুজন। [pause: 0.4s]
+[ratan] [sad] ফজলু চাচাআআ—! সকালে রাগের মাথায় অনেক কটু কথা কইছি... আমারে মাফ কইরা দেন চাচা!
+[sabbir_narrator] ফজলু মিয়া হো-হো কইরা হাইসা পরম স্নেহে চাপড় দিলেন সুজনের পিঠে! [pause: 0.3s]
+[sfx: hearty-laugh | Warm hearty joyful Bengali elder man chuckling kindly | 2.0s]
+[rohim] [chuckles] ধুর বোকা ছেলে! মাফ কিসের রে বাপ?! তুই না চিল্লাইলে তো আসল গলদটাই ধরা পড়ত না!
+[rohim] [softly] তবে মনে রাখিস—গাছের পাকা ফল পারতে গেলে ডাল ধইরা বাঁশ দিয়া পিটাইলে ফল থেঁতলাইয়া যায়! নরম হাতে শাখা ঝাঁকাইতে হয়, তবেই মিঠা ফল মেলে! [pause: 0.5s]
+[ratan] [softly] ঠিক কইছেন চাচা... সারা জীবন মনে রাখুম!
+[sabbir_narrator] মকবুল ডাক্তার মৃদু হাসি মুখে সোজা তাকাইলেন আমাদের দিকে। [pause: 0.4s]
+[malek] [calm] শুনলেন তো বন্ধুরা? মানুষের ভুল হইলো তার চোখের ধুলার মতো!
+[malek] [softly] জোরে ফুঁ দিয়া বা ঝাঁটা দিয়া তুলতে গেলে চোখটাই কানা হইয়া যায়—আদরের ভেজা কাপড়ে আলতো কইরা মুছতে হয়!
+[malek] [calm] কারও ভুল ধইরা দিতে হইলে সরাসরি অপমান না কইরা, আকারে-ইঙ্গিতে সম্মান বাঁচাইয়া শুধরাইয়া দেন—সে নিজেই ভুল সারায়া নিব! [pause: 0.5s]
+[sabbir_narrator] হারিকেনের আলোয় হাসি আর আলিঙ্গনে জড়াইয়া ধরলেন তিনজন! তারাভরা আকাশের নিচে মিলল অমূল্য দাওয়াই—বেইজ্জতির বদলে ইজ্জতের দাওয়াই! [pause: 0.6s]
+[sfx: baul-ektara-flute-outro | Warm uplifting Bengali Baul ektara and bamboo flute moral story outro melody | 8.5s]

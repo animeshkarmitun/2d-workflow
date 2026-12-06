@@ -1,0 +1,3916 @@
+{
+  "title": "আমার নাম শাপলা",
+  "episode": 2,
+  "fps": 30,
+  "totalSec": 597.0,
+  "characters": [
+    {
+      "id": "habib",
+      "name": "হাবিব",
+      "look": {
+        "build": "মাঝারি উচ্চতা, চওড়া কাঁধ, শক্তপোক্ত (প্রস্তাবিত)",
+        "hairFace": "ছোট কালো চুল, ঘন গোঁফ",
+        "outfit": "নীল-সাদা চেক লুঙ্গি, সাদা স্যান্ডো গেঞ্জি",
+        "accessories": "কাঁধে লাল গামছা (রাগ উঠলে গামছা কাঁধে ঝাড়ে — চলতি ভঙ্গি)",
+        "palette": [
+          "#f8fafc",
+          "#1e40af",
+          "#dc2626"
+        ],
+        "skinTone": "#dca278"
+      }
+    },
+    {
+      "id": "rokeya",
+      "name": "রোকেয়া",
+      "look": {
+        "build": "মাঝারি, সোজা ভঙ্গি (প্রস্তাবিত)",
+        "hairFace": "মাথায় শাড়ির আঁচল",
+        "outfit": "সবুজ সুতি শাড়ি, লাল পাড়",
+        "accessories": "হাতে কাচের চুড়ি, স্টিলের টিফিন ক্যারিয়ার",
+        "palette": [
+          "#15803d",
+          "#dc2626",
+          "#fde68a"
+        ],
+        "skinTone": "#deb08b"
+      }
+    },
+    {
+      "id": "dadu",
+      "name": "রহিম দাদু",
+      "look": {
+        "build": "রোগা, একটু কুঁজো, লাঠিতে ভর (প্রস্তাবিত)",
+        "hairFace": "সাদা লম্বা দাড়ি, মাথায় সাদা টুপি",
+        "outfit": "সাদা পাঞ্জাবি, সাদা লুঙ্গি",
+        "accessories": "গোল চশমা, বাঁশের লাঠি, হাতে ছোট রেডিও",
+        "palette": [
+          "#f8fafc",
+          "#e2e8f0",
+          "#f1f5f9"
+        ],
+        "skinTone": "#d69e76"
+      }
+    },
+    {
+      "id": "nupur",
+      "name": "নুপুর",
+      "look": {
+        "build": "ছোটখাটো; তিন বাচ্চার মধ্যে সবচেয়ে খাটো (প্রস্তাবিত)",
+        "hairFace": "দুই বেণী, একটায় লাল ফিতা (অন্যটা ছাগলে খেয়েছে!)",
+        "outfit": "হলুদ ফ্রক",
+        "accessories": "পায়ে ছোট নুপুর, হাতে স্লেট",
+        "palette": [
+          "#facc15",
+          "#ef4444",
+          "#fef9c3"
+        ],
+        "skinTone": "#e8b892"
+      }
+    },
+    {
+      "id": "shapla",
+      "name": "শাপলা",
+      "look": {
+        "build": "নুপুরের চেয়ে আধা মাথা লম্বা, বাবলুর সমান",
+        "hairFace": "ছোট সোজা বব-চুল, কপালে সোজা কাটা ঝুঁটি, একটা গোলাপি-সাদা শাপলা-আকারের প্লাস্টিকের ক্লিপ",
+        "outfit": "আকাশি নীল সুতি ফ্রক, সাদা গোল কলার, খালি পা বা রাবারের স্যান্ডেল",
+        "accessories": "আড়াআড়ি ঝোলানো ছোট চটের স্কুলব্যাগ; ডিফল্ট মুখ: আধবোজা 'মুগ্ধ নই' চাহনি",
+        "palette": [
+          "#7EC8E3",
+          "#FFFFFF",
+          "#F4A7B9",
+          "#C9A66B"
+        ],
+        "skinTone": "#e2ad84"
+      }
+    },
+    {
+      "id": "bablu",
+      "name": "বাবলু",
+      "look": {
+        "build": "গোলগাল, শক্তপোক্ত; শাপলার সমান উচ্চতা (প্রস্তাবিত)",
+        "hairFace": "ন্যাড়া মাথায় খোঁচা খোঁচা চুল",
+        "outfit": "সবুজ হাফ শার্ট (একটা বোতাম নেই), নীল হাফপ্যান্ট",
+        "accessories": "হাতে ছাগলের দড়ি, কানে গোঁজা পেন্সিল",
+        "palette": [
+          "#16a34a",
+          "#1d4ed8",
+          "#fbbf24"
+        ],
+        "skinTone": "#e0aa80"
+      }
+    },
+    {
+      "id": "kalachan",
+      "name": "কালাচান (ছাগল)",
+      "look": {
+        "build": "ছোট-মাঝারি দেশি ছাগল",
+        "hairFace": "কালো লোম, ছোট বাঁকা শিং, থুতনিতে দাড়ি",
+        "outfit": "গলায় লাল দড়ি আর ছোট পিতলের ঘণ্টি",
+        "accessories": "মুখে সবসময় কিছু একটা চিবানো",
+        "palette": [
+          "#1e293b",
+          "#334155",
+          "#dc2626",
+          "#fbbf24"
+        ],
+        "skinTone": "#1e293b"
+      }
+    },
+    {
+      "id": "montu",
+      "name": "মন্টু",
+      "look": {
+        "build": "রোগা, বয়সের তুলনায় ছোটখাটো; শার্ট গায়ে ঢলঢলে",
+        "hairFace": "এলোমেলো খাড়া চুল",
+        "outfit": "গায়ে বড় হওয়া রং-জ্বলা লাল শার্ট, খাকি হাফপ্যান্ট, খালি পা",
+        "accessories": "নেই",
+        "palette": [
+          "#c25951",
+          "#9e3b39",
+          "#a17a43"
+        ],
+        "skinTone": "#dca278"
+      }
+    },
+    {
+      "id": "master",
+      "name": "জালাল মাস্টার",
+      "look": {
+        "build": "মাঝারি, একটু ভুঁড়ি, সোজা হয়ে দাঁড়ান (প্রস্তাবিত)",
+        "hairFace": "কাঁচাপাকা চুল, পাশে সিঁথি",
+        "outfit": "সাদা হাফ শার্ট, ধূসর প্যান্ট",
+        "accessories": "মোটা কালো ফ্রেমের চশমা, কালো ছাতা, হাতে পত্রিকা",
+        "palette": [
+          "#f8fafc",
+          "#64748b",
+          "#1e293b"
+        ],
+        "skinTone": "#d8a47c"
+      }
+    },
+    {
+      "id": "salma",
+      "name": "সালমা",
+      "look": {
+        "build": "মাঝারি, শান্ত ভঙ্গি",
+        "hairFace": "সিঁথি করা খোঁপা, মাথায় শাড়ির আঁচল",
+        "outfit": "ফিকে আকাশি-সাদা তাঁতের শাড়ি, নীল পাড়",
+        "accessories": "হাতে সেলাইয়ের সুই-সুতা বা বাঁশের ঝুড়ি",
+        "palette": [
+          "#93C5FD",
+          "#FFFFFF",
+          "#1E3A8A"
+        ],
+        "skinTone": "#e2ad84"
+      }
+    },
+    {
+      "id": "announcer",
+      "name": "রেডিও ঘোষক",
+      "look": {
+        "offscreen": true,
+        "source": "দাদুর পকেট রেডিও ('অনুরোধের আসর')"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "BG01",
+      "description": "হাবিবের টিনের চা-দোকান (এখন BG07-এর বাঁ দিক)। মাটির চুলায় কালো কেতলি (পর্ব ৫ থেকে নতুন ঢাকনা), তাকে দুইটা একই রকম কাচের বয়াম, গায়ে বাচ্চাদের হাতে লেখা লেবেল 'চিনি' আর 'লবন' (ভুল বানান রেখে দিন), টিনের ক্যাশবাক্স, রেডিও, তাকের কোণে মন্টুর 'মন্টুর যন্তর' কৌটা, সামনে বাঁশের বেঞ্চ, খুঁটিতে দুইটা খালি পেরেক। টোল-খাওয়া মগ আর নেই (পর্ব ১-এ মন্টুকে দেওয়া)।"
+    },
+    {
+      "id": "BG02",
+      "description": "টিন আর বাঁশের ঘর, সামনে লেপা মাটির উঠান। এক কোণে টিউবওয়েল, দড়িতে শাড়ি-গামছা শুকাচ্ছে, তুলসী গাছ, মাটিতে পাটি বিছানো।"
+    },
+    {
+      "id": "BG04",
+      "description": "ইটের বাঁধানো ঘাট, পানিতে শাপলা, পাড়ে কলাগাছ আর বাঁশঝাড়। সন্ধ্যায় আকাশ কমলা, পানিতে আলো চিকচিক করে।"
+    },
+    {
+      "id": "BG05",
+      "description": "সরু মাটির রাস্তা, দুই পাশে ধানক্ষেত, দূরে লাল ইটের প্রাইমারি স্কুল। সকালের নরম রোদ।"
+    },
+    {
+      "id": "BG08",
+      "description": "টিনের চালের ক্লাসঘর। সামনে কালো ব্ল্যাকবোর্ড (লেখা আলাদা লেয়ারে, যাতে বদলানো যায়), বোর্ডের পাশে কাঠের টেবিলে চকের বাক্স আর বেত। সামনের সারির লম্বা বেঞ্চে নুপুর, শাপলা, বাবলু বসে; পেছনের বেঞ্চগুলো ঝাপসা সিলুয়েট (কোনো অ্যানিমেশন নেই)। ডান দিকে খোলা জানালা, বাইরে কলাগাছ, জানালার তাকে কালাচান মাথা রাখতে পারে। দেয়ালে বাংলাদেশের মানচিত্র আর হাতে আঁকা নামতার চার্ট।"
+    },
+    {
+      "id": "BG11",
+      "description": "বাঁশের বেড়া আর টিনের ছাউনি দেওয়া ছোট বারান্দা, খুঁটির পাশে মাটির কলস ও জলচৌকি, চৌকির ওপর পুরনো ছোট ট্রানজিস্টর রেডিও। সামনে বাঁশের বেড়া আর দূরে বিলের কিনারায় শাপলা পুকুরের আভাস। সকাল ও সন্ধ্যার নরম আলো।"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "durationSec": 8,
+      "startSecInEpisode": 0.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "fussy"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "mischievous"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "deadpan"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "এই ছেলে, পেন্সিল মুখ থেইকা সরাও।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "fussy"
+        },
+        {
+          "speaker": "master",
+          "text": "নতুন মেয়ে… তোমার নাম যেন… শেফালি?",
+          "startSec": 3.72,
+          "endSec": 6.79,
+          "expression": "confident"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "classroom-buzz",
+        "chalk-write"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S02",
+      "durationSec": 6,
+      "startSecInEpisode": 8.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "left",
+          "pose": "sit",
+          "expression": "shy"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "shocked"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "windowPeek",
+          "expression": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "স্যার, আমার নাম—",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "shy"
+        },
+        {
+          "speaker": "bablu",
+          "text": "স্যার! ছাগল আমার খাতা খায়!",
+          "startSec": 2.46,
+          "endSec": 5.11,
+          "expression": "excited"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "goat-chew",
+        "paper-rustle"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S03",
+      "durationSec": 6,
+      "startSecInEpisode": 14.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "walk",
+          "expression": "startled"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "windowPeek",
+          "expression": "cheeky"
+        },
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "closed"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "যা! আবার এই ছাগল!",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "angry"
+        },
+        {
+          "speaker": "kalachan",
+          "text": "ব্যাঁ!",
+          "startSec": 2.88,
+          "endSec": 4.28,
+          "expression": "cheeky"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "goat-short",
+        "bell-jingle",
+        "crowd-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S04",
+      "durationSec": 4,
+      "startSecInEpisode": 20.0,
+      "background": "BG05",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [],
+      "lines": [],
+      "textCard": "আমার নাম শাপলা",
+      "sfx": [
+        "flute-theme-warm"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S05",
+      "durationSec": 9,
+      "startSecInEpisode": 24.0,
+      "background": "BG11",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "salma",
+          "position": "left",
+          "pose": "stand",
+          "expression": "gentle"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "deadpan"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "salma",
+          "text": "বাবার কাজের লাইগা এই নতুন গ্রামে আসা।",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "gentle"
+        },
+        {
+          "speaker": "salma",
+          "text": "প্রথম দিন, ভয় পাইস না, শাপলা।",
+          "startSec": 4.14,
+          "endSec": 7.21,
+          "expression": "warm"
+        }
+      ],
+      "textCard": "শাপলাদের নতুন বাড়ি",
+      "sfx": [
+        "village-birds"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S06",
+      "durationSec": 7,
+      "startSecInEpisode": 33.0,
+      "background": "BG11",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "salma",
+          "position": "left",
+          "pose": "stand",
+          "expression": "warm"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "quiet"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "salma",
+          "text": "তোর সুন্দর নাম, সবাই ঠিক ডাকবো।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "warm"
+        },
+        {
+          "speaker": "shapla",
+          "text": "হুঁ, আম্মা।",
+          "startSec": 3.72,
+          "endSec": 5.12,
+          "expression": "quiet"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S07",
+      "durationSec": 9,
+      "startSecInEpisode": 40.0,
+      "background": "BG01",
+      "camera": {
+        "type": "panLeft",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "montu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "focused"
+        },
+        {
+          "id": "habib",
+          "position": "right",
+          "pose": "stand",
+          "expression": "calm"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "habib",
+          "text": "মন্টু, চা দে… আস্তে, তাড়া নাই।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "calm"
+        },
+        {
+          "speaker": "montu",
+          "text": "জি চাচা, আপনার আদা-চা দিছি।",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "happy"
+        }
+      ],
+      "textCard": "হাবিবের চা-দোকান, সকাল",
+      "sfx": [
+        "kettle-boil"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S08",
+      "durationSec": 9,
+      "startSecInEpisode": 49.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "smile"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "curious"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "stand",
+          "expression": "curious"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "announcer",
+          "text": "শুনছেন অনুরোধের আসর! নাম বলবো আমরা!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "dadu",
+          "text": "প্রতি শুক্রবার বিকালে এই আসর জমে।",
+          "startSec": 3.72,
+          "endSec": 6.79,
+          "expression": "smile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "radio-tune",
+        "radio-folk-bg"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S09",
+      "durationSec": 8,
+      "startSecInEpisode": 58.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.07,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "excited"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "রেডিওতে নাম কয়?!",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "excited"
+        },
+        {
+          "speaker": "bablu",
+          "text": "এই শুক্রবার আমার নাম উঠবো! বাবলু মিয়া!",
+          "startSec": 2.46,
+          "endSec": 5.95,
+          "expression": "proud"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "comic-twang"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S10",
+      "durationSec": 6,
+      "startSecInEpisode": 66.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "stand",
+          "expression": "teasing"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "stand",
+          "expression": "proud"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "তুই চিঠি লিখতে পারস?",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "teasing"
+        },
+        {
+          "speaker": "bablu",
+          "text": "একশো বার পারি!",
+          "startSec": 2.88,
+          "endSec": 4.69,
+          "expression": "proud"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S11",
+      "durationSec": 8,
+      "startSecInEpisode": 72.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "fussy"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "nervous"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "sit",
+          "expression": "attentive"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "এই ছেলে, চুল আঁচড়াও নাই?",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "fussy"
+        },
+        {
+          "speaker": "master",
+          "text": "এই মেয়ে, স্লেট সোজা ধরো।",
+          "startSec": 3.3,
+          "endSec": 5.95,
+          "expression": "fussy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "classroom-buzz"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S12",
+      "durationSec": 8,
+      "startSecInEpisode": 80.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "confident"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "deadpan"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "আর তুমি… শিরিন, তাই না?",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "confident"
+        },
+        {
+          "speaker": "shapla",
+          "text": "জি না স্যার, শাপলা।",
+          "startSec": 3.3,
+          "endSec": 5.53,
+          "expression": "quiet"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S13",
+      "durationSec": 8,
+      "startSecInEpisode": 88.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "cheerful"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "giggle"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "hurt"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "ওই একই, ফুলের নাম! বসো, শেফালি।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "bablu",
+          "text": "নতুন মাইয়ার নাম রোজ বদলায়!",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "giggle"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "crowd-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S14",
+      "durationSec": 5,
+      "startSecInEpisode": 96.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "lines": [],
+      "textCard": null,
+      "sfx": [
+        "ektara-sad"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S15",
+      "durationSec": 7,
+      "startSecInEpisode": 101.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "curious"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "casual"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "closed"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "এই নতুন মাইয়া, খাতা সামনে দাও।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "casual"
+        },
+        {
+          "speaker": "nupur",
+          "text": "তুই নাম জিগাইলি না ক্যান?",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "curious"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S16",
+      "durationSec": 5,
+      "startSecInEpisode": 108.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "casual"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "closed"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "মাস্টার সাবই তো কয়—নতুন মাইয়া!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "casual"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S17",
+      "durationSec": 8,
+      "startSecInEpisode": 113.0,
+      "background": "BG02",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "focused"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "sit",
+          "expression": "curious"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "গ্রাম সোনাপুর… নাম বাবলু মিয়া…",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "focused"
+        },
+        {
+          "speaker": "nupur",
+          "text": "ডাকটিকিট লাগাইছস?",
+          "startSec": 3.3,
+          "endSec": 4.7,
+          "expression": "curious"
+        }
+      ],
+      "textCard": "হাবিবের বাড়ির উঠান",
+      "sfx": [
+        "village-birds"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S18",
+      "durationSec": 8,
+      "startSecInEpisode": 121.0,
+      "background": "BG02",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "proud"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "এই যে লাগাইলাম! এখন পোস্টঅফিস যামু।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "proud"
+        },
+        {
+          "speaker": "bablu",
+          "text": "শুনবি—বাবলু মিয়া, সোনাপুর!",
+          "startSec": 3.72,
+          "endSec": 5.53,
+          "expression": "excited"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "paper-rustle"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S19",
+      "durationSec": 7,
+      "startSecInEpisode": 129.0,
+      "background": "BG02",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "alarmed"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "busy"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "stand",
+          "expression": "sneaky"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "বাবলু… তোর পেছনে—",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "alarmed"
+        },
+        {
+          "speaker": "bablu",
+          "text": "কথা কইস না, নাম ভুইলা যামু!",
+          "startSec": 2.46,
+          "endSec": 5.53,
+          "expression": "annoyed"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "hoof-tap"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S20",
+      "durationSec": 7,
+      "startSecInEpisode": 136.0,
+      "background": "BG02",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.07,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "shocked"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "আরে! আমার ডাকটিকিট খাইয়া ফালাইলি!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "shocked"
+        },
+        {
+          "speaker": "kalachan",
+          "text": "ব্যাঁ!",
+          "startSec": 3.3,
+          "endSec": 4.7,
+          "expression": "happy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "goat-chew",
+        "comic-boing"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S21",
+      "durationSec": 8,
+      "startSecInEpisode": 143.0,
+      "background": "BG02",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "montu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "amused"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "sad"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "stand",
+          "expression": "sympathetic"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "montu",
+          "text": "কালাচান ডাকটিকিটও খায়?",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "amused"
+        },
+        {
+          "speaker": "bablu",
+          "text": "আমার নাম রেডিওতে যাইবো ক্যামনে!",
+          "startSec": 2.46,
+          "endSec": 5.11,
+          "expression": "sad"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "bell-jingle"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S22",
+      "durationSec": 8,
+      "startSecInEpisode": 151.0,
+      "background": "BG02",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "montu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "kind"
+        },
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "stand",
+          "expression": "attentive"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "stand",
+          "expression": "hopeful"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "montu",
+          "text": "লও, দোকানের কার্ড দিলাম। লেইখা দেই।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "kind"
+        },
+        {
+          "speaker": "nupur",
+          "text": "এই ঠিকানায় পাঠাইলে রেডিওতে বলে?",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "curious"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "paper-rustle"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S23",
+      "durationSec": 4,
+      "startSecInEpisode": 159.0,
+      "background": "BG02",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "montu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "smile"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "walk",
+          "expression": "excited"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "montu",
+          "text": "হ, স্পষ্ট লিখলে ঠিকই পড়ে।",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "smile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "barefoot-steps"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S24",
+      "durationSec": 8,
+      "startSecInEpisode": 163.0,
+      "background": "BG05",
+      "camera": {
+        "type": "panRight",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "shy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "টিফিনে মুড়ি আর পেঁয়াজু, জব্বর!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "happy"
+        },
+        {
+          "speaker": "nupur",
+          "text": "চানাচুর দে, বাবলু!",
+          "startSec": 3.3,
+          "endSec": 5.11,
+          "expression": "cheerful"
+        }
+      ],
+      "textCard": "স্কুলের বাইরে টিফিন",
+      "sfx": [
+        "village-birds"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S25",
+      "durationSec": 7,
+      "startSecInEpisode": 171.0,
+      "background": "BG05",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "casual"
+        },
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "sit",
+          "expression": "hesitant"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "hurt"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "ঐ যে তুমি, ব্যাগটা একটু সরাও!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "casual"
+        },
+        {
+          "speaker": "nupur",
+          "text": "ওরে ডাকবি না?",
+          "startSec": 3.72,
+          "endSec": 5.53,
+          "expression": "hesitant"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S26",
+      "durationSec": 6,
+      "startSecInEpisode": 178.0,
+      "background": "BG05",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "casual"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "lonely"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "ও তো কারো লগে কথা কয় না!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "casual"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S27",
+      "durationSec": 6,
+      "startSecInEpisode": 184.0,
+      "background": "BG05",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.07,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "lines": [],
+      "textCard": null,
+      "sfx": [
+        "ektara-sad"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S28",
+      "durationSec": 6,
+      "startSecInEpisode": 190.0,
+      "background": "BG05",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "concerned"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "sad"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "বেচারি একলাই বইসা থাকে…",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "concerned"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S29",
+      "durationSec": 5,
+      "startSecInEpisode": 196.0,
+      "background": "BG05",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "hurried"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "stand",
+          "expression": "reluctant"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "চল, ঘণ্টা পড়ছে!",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "hurried"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "classroom-buzz"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S30",
+      "durationSec": 8,
+      "startSecInEpisode": 201.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "smile"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "eager"
+        },
+        {
+          "id": "habib",
+          "position": "right",
+          "pose": "stand",
+          "expression": "attentive"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dadu",
+          "text": "সবাই চুপ, অনুরোধের আসর শুরু!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "smile"
+        },
+        {
+          "speaker": "bablu",
+          "text": "এখনই আমার নাম কইবো!",
+          "startSec": 3.3,
+          "endSec": 5.53,
+          "expression": "excited"
+        }
+      ],
+      "textCard": "শুক্রবার বিকাল, চা-দোকান",
+      "sfx": [
+        "radio-tune",
+        "kettle-boil"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S31",
+      "durationSec": 9,
+      "startSecInEpisode": 209.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "attentive"
+        },
+        {
+          "id": "master",
+          "position": "center",
+          "pose": "sit",
+          "expression": "surprised"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "stand",
+          "expression": "tense"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "announcer",
+          "text": "প্রথম অনুরোধ পাঠাইছেন সোনাপুরের করিম চাচা!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "announcer",
+          "text": "আর পাঠাইছেন প্রাইমারির জালাল মাস্টার!",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "cheerful"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "radio-folk-bg"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S32",
+      "durationSec": 7,
+      "startSecInEpisode": 218.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "sit",
+          "expression": "proud"
+        },
+        {
+          "id": "habib",
+          "position": "right",
+          "pose": "stand",
+          "expression": "amused"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "হু, আমার নাম! শুনছো, হাবিব?",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "proud"
+        },
+        {
+          "speaker": "habib",
+          "text": "বাহ, মাস্টার সাব তো বিখ্যাত!",
+          "startSec": 3.3,
+          "endSec": 5.95,
+          "expression": "amused"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "hearty-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S33",
+      "durationSec": 7,
+      "startSecInEpisode": 225.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "calm"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "stand",
+          "expression": "shocked"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "announcer",
+          "text": "আজকের শেষ অনুরোধ—নাসিমা বেগম। শুভ বিকাল!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "dadu",
+          "text": "আজকের মতো শেষ।",
+          "startSec": 3.72,
+          "endSec": 5.53,
+          "expression": "calm"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "radio-click"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S34",
+      "durationSec": 5,
+      "startSecInEpisode": 232.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "forcedSmile"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "ধুর! রেডিওতে নাম উঠলে কী হয়?",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "forcedSmile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "comic-twang"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S35",
+      "durationSec": 8,
+      "startSecInEpisode": 237.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "pretend"
+        },
+        {
+          "id": "rokeya",
+          "position": "center",
+          "pose": "stand",
+          "expression": "sympathetic"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "stand",
+          "expression": "observant"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "আমার নাম কইবার দরকার নাই! এমনি লিখছি!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "pretend"
+        },
+        {
+          "speaker": "rokeya",
+          "text": "পোলাডার মন খারাপ হইছে।",
+          "startSec": 4.14,
+          "endSec": 6.37,
+          "expression": "sympathetic"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S36",
+      "durationSec": 5,
+      "startSecInEpisode": 245.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "stand",
+          "expression": "observant"
+        },
+        {
+          "id": "montu",
+          "position": "right",
+          "pose": "stand",
+          "expression": "smile"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "কয় দরকার নাই, কিন্তু কান লাল হইছে!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "observant"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "barefoot-steps"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S37",
+      "durationSec": 9,
+      "startSecInEpisode": 250.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "proud"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "attentive"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "এই সপ্তাহে সেরা হাতের লেখা হইছে…",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "proud"
+        },
+        {
+          "speaker": "master",
+          "text": "আমাগো নতুন মেয়ে, খুব পরিষ্কার লেখে!",
+          "startSec": 3.72,
+          "endSec": 6.79,
+          "expression": "happy"
+        }
+      ],
+      "textCard": "পরের সপ্তাহ, ক্লাসঘর",
+      "sfx": [
+        "paper-rustle"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S38",
+      "durationSec": 5,
+      "startSecInEpisode": 259.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.07,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "hopeful"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "আমার খাতা…?",
+          "startSec": 0.4,
+          "endSec": 1.8,
+          "expression": "hopeful"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "sparkle-shine"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S39",
+      "durationSec": 8,
+      "startSecInEpisode": 264.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "cheerful"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "confused"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "shocked"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "প্রথম হইছে… শাহানা! সবাই তালি দাও!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "bablu",
+          "text": "আরে, ওর নাম কি শাহানা?!",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "confused"
+        }
+      ],
+      "textCard": "প্রথম: শাহানা",
+      "sfx": [
+        "crowd-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S40",
+      "durationSec": 6,
+      "startSecInEpisode": 272.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "hurt"
+        }
+      ],
+      "lines": [],
+      "textCard": null,
+      "sfx": [
+        "ektara-sad"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S41",
+      "durationSec": 9,
+      "startSecInEpisode": 278.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "concerned"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "closed"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "তুই কইলি না ক্যান তোর নাম না?",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "concerned"
+        },
+        {
+          "speaker": "shapla",
+          "text": "বইলা লাভ নাই। কেউ মনে রাখে না।",
+          "startSec": 4.14,
+          "endSec": 7.63,
+          "expression": "closed"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S42",
+      "durationSec": 5,
+      "startSecInEpisode": 287.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "busy"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "closed"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "এই ছেলে, খাতা নিয়া আসো।",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "busy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S43",
+      "durationSec": 8,
+      "startSecInEpisode": 292.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "excited"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "sit",
+          "expression": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "আইজ ছড়া-পাঠের আসর! সবাই সামনে বসো!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "excited"
+        },
+        {
+          "speaker": "bablu",
+          "text": "নুপুর, তোর পাশে জায়গা রাখছি!",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "happy"
+        }
+      ],
+      "textCard": "বিশেষ ছড়া-পাঠের দিন",
+      "sfx": [
+        "classroom-buzz"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S44",
+      "durationSec": 7,
+      "startSecInEpisode": 300.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "concerned"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "casual"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "hurt"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "আরে, ও কই বসবে?",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "concerned"
+        },
+        {
+          "speaker": "bablu",
+          "text": "জায়গা নাই তো! পেছনে দাঁড়াও, এই মেয়ে!",
+          "startSec": 2.88,
+          "endSec": 6.37,
+          "expression": "casual"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S45",
+      "durationSec": 6,
+      "startSecInEpisode": 307.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "stand",
+          "expression": "empty"
+        }
+      ],
+      "lines": [],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S46",
+      "durationSec": 5,
+      "startSecInEpisode": 313.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "confident"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "empty"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "এই মেয়ে! শাহানা! তোর ছড়াটা বলো!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "confident"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S47",
+      "durationSec": 6,
+      "startSecInEpisode": 318.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "stand",
+          "expression": "frozen"
+        }
+      ],
+      "lines": [],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S48",
+      "durationSec": 8,
+      "startSecInEpisode": 324.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "confused"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "confused"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "stand",
+          "expression": "frozen"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "ঐ, মাস্টার সাব তরে ডাকে!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "confused"
+        },
+        {
+          "speaker": "master",
+          "text": "কী হইলো? কথা কয় না ক্যান?",
+          "startSec": 3.3,
+          "endSec": 6.37,
+          "expression": "confused"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S49",
+      "durationSec": 6,
+      "startSecInEpisode": 332.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "walk",
+          "expression": "concerned"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "walk",
+          "expression": "sad"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "শাপলা… মানে, এই মেয়ে! দাঁড়া!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "concerned"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "barefoot-steps"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S50",
+      "durationSec": 7,
+      "startSecInEpisode": 338.0,
+      "background": "BG04",
+      "camera": {
+        "type": "panLeft",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "stand",
+          "expression": "gentle"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "quiet"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "পাশে বসবো?",
+          "startSec": 0.4,
+          "endSec": 1.8,
+          "expression": "gentle"
+        },
+        {
+          "speaker": "shapla",
+          "text": "হুম।",
+          "startSec": 2.05,
+          "endSec": 3.45,
+          "expression": "quiet"
+        }
+      ],
+      "textCard": "পুকুর ঘাট, ছুটির পর",
+      "sfx": [
+        "pond-frogs",
+        "flute-theme-warm"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S51",
+      "durationSec": 8,
+      "startSecInEpisode": 345.0,
+      "background": "BG04",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "gentle"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "quiet"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "আমি জানি তোর নাম শাহানা না।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "gentle"
+        },
+        {
+          "speaker": "nupur",
+          "text": "তোর আসল নাম কী রে?",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "curious"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S52",
+      "durationSec": 7,
+      "startSecInEpisode": 353.0,
+      "background": "BG04",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "bright"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "soft"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "আমার নাম শাপলা।",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "soft"
+        },
+        {
+          "speaker": "nupur",
+          "text": "শাপলা! পুকুরের ফুলের মতো?",
+          "startSec": 2.46,
+          "endSec": 4.69,
+          "expression": "bright"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S53",
+      "durationSec": 14,
+      "startSecInEpisode": 360.0,
+      "background": "BG04",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.07,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "emotional"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "আমি যেদিন হইছি, বিলে প্রথম শাপলা ফুটছিল।",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "emotional"
+        },
+        {
+          "speaker": "shapla",
+          "text": "দাদি এই ক্লিপ দিছিল—কইছে, শাপলা নাম কেউ ভুলে না।",
+          "startSec": 4.14,
+          "endSec": 8.47,
+          "expression": "emotional"
+        },
+        {
+          "speaker": "shapla",
+          "text": "কিন্তু এইখানে কেউ জানেই না।",
+          "startSec": 8.72,
+          "endSec": 11.37,
+          "expression": "sad"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "ektara-sad"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S54",
+      "durationSec": 8,
+      "startSecInEpisode": 374.0,
+      "background": "BG04",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "determined"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "surprised"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "তোর দাদি ঠিক কইছে।",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "determined"
+        },
+        {
+          "speaker": "nupur",
+          "text": "শাপলা নাম কেমনে ভুলে?!",
+          "startSec": 2.88,
+          "endSec": 5.11,
+          "expression": "warm"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "cup-splash"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S55",
+      "durationSec": 7,
+      "startSecInEpisode": 382.0,
+      "background": "BG04",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "smile"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "warm"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "তোর… নাম নুপুর, তাই না?",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "warm"
+        },
+        {
+          "speaker": "nupur",
+          "text": "হ! পায়ের নুপুরের মতো।",
+          "startSec": 3.3,
+          "endSec": 5.53,
+          "expression": "smile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S56",
+      "durationSec": 5,
+      "startSecInEpisode": 389.0,
+      "background": "BG04",
+      "camera": {
+        "type": "zoomOut",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "determined"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "hopeful"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "কাইল দেখিস, সবাই তোর নাম জানবো।",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "determined"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "flute-theme-warm"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S57",
+      "durationSec": 8,
+      "startSecInEpisode": 394.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "attentive"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "sulking"
+        },
+        {
+          "id": "nupur",
+          "position": "right",
+          "pose": "stand",
+          "expression": "curious"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "announcer",
+          "text": "পরবর্তী অনুরোধ পাঠাইছেন সোনাপুর গ্রামের… বাবুল!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "bablu",
+          "text": "বাবুল?! ওইটা তো আমি না…",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "hurt"
+        }
+      ],
+      "textCard": "পরের শুক্রবার, চা-দোকান",
+      "sfx": [
+        "radio-tune",
+        "evening-crickets"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S58",
+      "durationSec": 8,
+      "startSecInEpisode": 402.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "sit",
+          "expression": "shocked"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "announcer",
+          "text": "ওহ, মাফ করবেন—বাবলু! বাবলু মিয়া, সোনাপুর!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "dadu",
+          "text": "বাবলু! এইবার ঠিক কইছে!",
+          "startSec": 3.72,
+          "endSec": 5.95,
+          "expression": "happy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "sparkle-shine"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S59",
+      "durationSec": 8,
+      "startSecInEpisode": 410.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "jump",
+          "expression": "overjoyed"
+        },
+        {
+          "id": "habib",
+          "position": "right",
+          "pose": "stand",
+          "expression": "laugh"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "আমার নাম! রেডিওতে আমার নাম কইছে!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "overjoyed"
+        },
+        {
+          "speaker": "habib",
+          "text": "শাবাশ, রেডিও তারকা!",
+          "startSec": 3.72,
+          "endSec": 5.53,
+          "expression": "laugh"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "hearty-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S60",
+      "durationSec": 5,
+      "startSecInEpisode": 418.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "stand",
+          "expression": "inspired"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "নিজের নাম শুনলে মানুষ এত খুশি হয়!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "inspired"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "sparkle-shine"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S61",
+      "durationSec": 8,
+      "startSecInEpisode": 423.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "stand",
+          "expression": "excited"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "curious"
+        },
+        {
+          "id": "montu",
+          "position": "right",
+          "pose": "stand",
+          "expression": "attentive"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "বাবলু, পেন্সিল দে! মন্টু ভাই, পোস্টকার্ড!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "excited"
+        },
+        {
+          "speaker": "bablu",
+          "text": "আবার কী করবি?",
+          "startSec": 3.72,
+          "endSec": 5.53,
+          "expression": "curious"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S62",
+      "durationSec": 5,
+      "startSecInEpisode": 431.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "conspiratorial"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "sit",
+          "expression": "eager"
+        },
+        {
+          "id": "montu",
+          "position": "right",
+          "pose": "sit",
+          "expression": "smile"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "এই শুক্রবার আরেকজনের নাম পাঠামু!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "conspiratorial"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "paper-rustle"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S63",
+      "durationSec": 7,
+      "startSecInEpisode": 436.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "fussy"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "closed"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "ছড়া কে বলবে? তুমি… শিরিন?",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "fussy"
+        }
+      ],
+      "textCard": "পরের দিন সকাল, ক্লাসঘর",
+      "sfx": [
+        "classroom-buzz"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S64",
+      "durationSec": 8,
+      "startSecInEpisode": 443.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "stand",
+          "expression": "determined"
+        },
+        {
+          "id": "master",
+          "position": "right",
+          "pose": "stand",
+          "expression": "startled"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "স্যার, ও শিরিন না, শেফালিও না!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "determined"
+        },
+        {
+          "speaker": "nupur",
+          "text": "ওর নাম শাপলা!",
+          "startSec": 3.72,
+          "endSec": 5.53,
+          "expression": "proud"
+        }
+      ],
+      "textCard": "শাপলা",
+      "sfx": [
+        "comic-twang"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S65",
+      "durationSec": 11,
+      "startSecInEpisode": 451.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "stand",
+          "expression": "warm"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "surprised"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "যেদিন ও হইছে, বিলে প্রথম শাপলা ফুটছিল!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "warm"
+        },
+        {
+          "speaker": "nupur",
+          "text": "দাদির এই ক্লিপ—যাতে কেউ ওর নাম না ভুলে!",
+          "startSec": 4.14,
+          "endSec": 8.05,
+          "expression": "warm"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "flute-theme-warm"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S66",
+      "durationSec": 13,
+      "startSecInEpisode": 462.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "warm"
+        },
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "tearsSmile"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "শাপলা… এইখানে আয়। জায়গা রাখছি।",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "warm"
+        },
+        {
+          "speaker": "shapla",
+          "text": "আমার নাম… মনে রাখছস?",
+          "startSec": 3.3,
+          "endSec": 5.53,
+          "expression": "tearsSmile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "emotional-pad"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S67",
+      "durationSec": 7,
+      "startSecInEpisode": 475.0,
+      "background": "BG08",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "nupur",
+          "position": "left",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "smile"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "sit",
+          "expression": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "nupur",
+          "text": "এখন আর কোনোদিন ভুলুম না।",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "happy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S68",
+      "durationSec": 9,
+      "startSecInEpisode": 482.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "apologetic"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "warm"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "শাপলা… ভারী সুন্দর নাম।",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "soft"
+        },
+        {
+          "speaker": "master",
+          "text": "মাফ কইরো, মা। আমি ভুইলা যাইতাম।",
+          "startSec": 2.88,
+          "endSec": 5.95,
+          "expression": "apologetic"
+        }
+      ],
+      "textCard": "প্রথম: শাপলা",
+      "sfx": [
+        "chalk-write"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S69",
+      "durationSec": 8,
+      "startSecInEpisode": 491.0,
+      "background": "BG08",
+      "camera": {
+        "type": "zoomOut",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "stand",
+          "expression": "earnest"
+        },
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "sit",
+          "expression": "smile"
+        },
+        {
+          "id": "bablu",
+          "position": "right",
+          "pose": "sit",
+          "expression": "amused"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "তুমি নুপুর, তুমি বাবুল… না, বাবলু!",
+          "startSec": 0.4,
+          "endSec": 3.47,
+          "expression": "earnest"
+        },
+        {
+          "speaker": "master",
+          "text": "সবাই নাম কও, খাতায় তুলি!",
+          "startSec": 3.72,
+          "endSec": 6.37,
+          "expression": "earnest"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "crowd-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S70",
+      "durationSec": 8,
+      "startSecInEpisode": 499.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "smile"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "excited"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "curious"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "চুপ! আজকে বড় খবর আছে!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "excited"
+        },
+        {
+          "speaker": "shapla",
+          "text": "আমার আর কী খবর?",
+          "startSec": 3.3,
+          "endSec": 5.53,
+          "expression": "deadpan"
+        }
+      ],
+      "textCard": "শুক্রবার বিকাল, চা-দোকান",
+      "sfx": [
+        "radio-tune",
+        "kettle-boil"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S71",
+      "durationSec": 10,
+      "startSecInEpisode": 507.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.05,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "stand",
+          "expression": "excited"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "shocked"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "announcer",
+          "text": "শেষ অনুরোধ পাঠাইছেন নুপুর, বাবলু আর মন্টু—",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "cheerful"
+        },
+        {
+          "speaker": "announcer",
+          "text": "বান্ধবী শাপলার জন্য! স্বাগতম, শাপলা!",
+          "startSec": 4.14,
+          "endSec": 6.79,
+          "expression": "cheerful"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "sparkle-shine",
+        "radio-folk-bg"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S72",
+      "durationSec": 6,
+      "startSecInEpisode": 517.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.08,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "joy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "আমার নাম… রেডিওতে?!",
+          "startSec": 0.4,
+          "endSec": 2.21,
+          "expression": "joy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "flute-theme-warm"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S73",
+      "durationSec": 10,
+      "startSecInEpisode": 523.0,
+      "background": "BG11",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "salma",
+          "position": "center",
+          "pose": "sit",
+          "expression": "tearsSmile"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "salma",
+          "text": "শুনছো? পুরা গ্রাম তোর নাম ডাকতাছে, শাপলা!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "tearsSmile"
+        }
+      ],
+      "textCard": "শাপলাদের বারান্দা",
+      "sfx": [
+        "flute-theme-warm",
+        "evening-crickets"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S74",
+      "durationSec": 8,
+      "startSecInEpisode": 533.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "habib",
+          "position": "left",
+          "pose": "stand",
+          "expression": "warm"
+        },
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "master",
+          "position": "right",
+          "pose": "sit",
+          "expression": "proud"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "habib",
+          "text": "এই নে, শাপলা মা—দোকানের বিস্কুট!",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "warm"
+        },
+        {
+          "speaker": "master",
+          "text": "খুশি হইছো, শাপলা?",
+          "startSec": 3.3,
+          "endSec": 5.11,
+          "expression": "proud"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "crowd-laugh"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S75",
+      "durationSec": 7,
+      "startSecInEpisode": 541.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "day",
+      "filter": null,
+      "characters": [
+        {
+          "id": "rokeya",
+          "position": "left",
+          "pose": "stand",
+          "expression": "warm"
+        },
+        {
+          "id": "montu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "smile"
+        },
+        {
+          "id": "shapla",
+          "position": "right",
+          "pose": "sit",
+          "expression": "warm"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "rokeya",
+          "text": "একদিন আমাগো বাড়িও আইস, শাপলা।",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "warm"
+        },
+        {
+          "speaker": "montu",
+          "text": "হ, তোমার নাম আর ভুলুম না!",
+          "startSec": 3.3,
+          "endSec": 6.37,
+          "expression": "smile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [],
+      "transition": "cut"
+    },
+    {
+      "id": "S76",
+      "durationSec": 9,
+      "startSecInEpisode": 548.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.04,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "proud"
+        },
+        {
+          "id": "nupur",
+          "position": "center",
+          "pose": "stand",
+          "expression": "smile"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "stand",
+          "expression": "sneaky"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "শুনছস? রেডিওতে কইছে—বাবলু মিয়া!",
+          "startSec": 0.4,
+          "endSec": 2.63,
+          "expression": "proud"
+        },
+        {
+          "speaker": "nupur",
+          "text": "নিজের নাম শুনতে সবারই তো মিঠা লাগে!",
+          "startSec": 2.88,
+          "endSec": 6.37,
+          "expression": "smile"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "evening-crickets"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S77",
+      "durationSec": 7,
+      "startSecInEpisode": 557.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "bablu",
+          "position": "left",
+          "pose": "stand",
+          "expression": "shocked"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "stand",
+          "expression": "cheeky"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "kalachan",
+          "text": "ব্যাঁ!",
+          "startSec": 0.4,
+          "endSec": 1.8,
+          "expression": "cheeky"
+        },
+        {
+          "speaker": "bablu",
+          "text": "আরে! আমার নামের কার্ড আবার খাইতাছে!",
+          "startSec": 2.05,
+          "endSec": 5.12,
+          "expression": "shocked"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "goat-chew",
+        "comic-boing"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S78",
+      "durationSec": 9,
+      "startSecInEpisode": 564.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomIn",
+        "amount": 0.07,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "deadpan"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "shapla",
+          "text": "ছাগলটাও মনে হয় নিজের নাম রেডিওতে পাঠাইতে চায়।",
+          "startSec": 0.4,
+          "endSec": 4.31,
+          "expression": "deadpan"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "comic-twang"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S79",
+      "durationSec": 7,
+      "startSecInEpisode": 573.0,
+      "background": "BG01",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "master",
+          "position": "left",
+          "pose": "sit",
+          "expression": "laugh"
+        },
+        {
+          "id": "habib",
+          "position": "center",
+          "pose": "stand",
+          "expression": "laugh"
+        },
+        {
+          "id": "dadu",
+          "position": "right",
+          "pose": "sit",
+          "expression": "laugh"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "master",
+          "text": "হা হা! শাপলা তো কম যায় না!",
+          "startSec": 0.4,
+          "endSec": 3.89,
+          "expression": "laugh"
+        },
+        {
+          "speaker": "habib",
+          "text": "এই মেয়ে আসল জিনিস!",
+          "startSec": 4.14,
+          "endSec": 6.37,
+          "expression": "laugh"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "hearty-laugh"
+      ],
+      "transition": "cut"
+    },
+    {
+      "id": "S80",
+      "durationSec": 9,
+      "startSecInEpisode": 580.0,
+      "background": "BG01",
+      "camera": {
+        "type": "zoomOut",
+        "amount": 0.06,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [
+        {
+          "id": "dadu",
+          "position": "left",
+          "pose": "sit",
+          "expression": "happy"
+        },
+        {
+          "id": "shapla",
+          "position": "center",
+          "pose": "sit",
+          "expression": "content"
+        },
+        {
+          "id": "bablu",
+          "position": "center",
+          "pose": "stand",
+          "expression": "amused"
+        },
+        {
+          "id": "kalachan",
+          "position": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "bablu",
+          "text": "তোর নাম কি লিখবো, কালাচান?",
+          "startSec": 0.4,
+          "endSec": 3.05,
+          "expression": "amused"
+        },
+        {
+          "speaker": "kalachan",
+          "text": "ব্যাঁ-আ-আ!",
+          "startSec": 3.3,
+          "endSec": 4.7,
+          "expression": "happy"
+        }
+      ],
+      "textCard": null,
+      "sfx": [
+        "goat-happy",
+        "bell-jingle",
+        "flute-theme-warm"
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "S81",
+      "durationSec": 8,
+      "startSecInEpisode": 589.0,
+      "background": "BG05",
+      "camera": {
+        "type": "static",
+        "amount": 0.0,
+        "anchor": "center"
+      },
+      "lighting": "evening",
+      "filter": null,
+      "characters": [],
+      "lines": [],
+      "textCard": "পরের পর্ব: রাস্তার ওপারে নতুন চায়ের দোকান! হাবিবের ছোটবেলার দোস্ত কাশেম কি সব খদ্দের নিয়া যাইবো?",
+      "sfx": [
+        "flute-theme-warm"
+      ],
+      "transition": "fade"
+    }
+  ]
+}

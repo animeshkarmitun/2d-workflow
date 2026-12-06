@@ -1,0 +1,308 @@
+[
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping with soft breeze in bamboo grove",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-rooster-morning.mp3",
+    "name": "rooster-morning",
+    "prompt": "Distant village rooster crowing in calm Bangladesh morning",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-mud-squelch.mp3",
+    "name": "mud-squelch",
+    "prompt": "Sticky thick mud squelching as bicycle wheels and sandals slog through wet village clay road",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-bike-rattle.mp3",
+    "name": "bike-rattle",
+    "prompt": "Old rusty village bicycle rattling with loose chain and squeaky pedals",
+    "durationSeconds": 4,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-chicken-cluck.mp3",
+    "name": "chicken-cluck",
+    "prompt": "Startled village hens and rooster squawking and flapping inside bamboo baskets",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-mud-splash.mp3",
+    "name": "mud-splash",
+    "prompt": "Big comical wet mud splash sploosh as someone tumbles belly-first into a muddy puddle",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 4,
+    "afterText": "[shouts] এই হাবইইল্লা রে—! ডাইনে চাইপাস না কইলাম! ডাইনে কোমর সমান ডোবার খাদা! ওওও ডাইনে না!"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 4,
+    "afterText": "[shouts] এই হাবইইল্লা রে—! ডাইনে চাইপাস না কইলাম! ডাইনে কোমর সমান ডোবার খাদা! ওওও ডাইনে না!"
+  },
+  {
+    "file": "audio/sfx-rooster-peck.mp3",
+    "name": "rooster-peck",
+    "prompt": "Angry rooster crowing loudly followed by a sharp comical peck",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "[shouts] এই হাবইইল্লা রে—! ডাইনে চাইপাস না কইলাম! ডাইনে কোমর সমান ডোবার খাদা! ওওও ডাইনে না!"
+  },
+  {
+    "file": "audio/sfx-comic-twang.mp3",
+    "name": "comic-twang",
+    "prompt": "Light comedic cartoon jaw harp twang",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 11,
+    "afterText": "[shouts] ধুর মিয়া! কালাম ভাইইই, ওর বৈঠকখানায় গিয়া কমু—ঐ মাতব্বর! রাস্তায় ইট না ফালাইলে তোমারে জুতাপেটা করুম!"
+  },
+  {
+    "file": "audio/sfx-hookah-bubble.mp3",
+    "name": "hookah-bubble",
+    "prompt": "Traditional clay hookah water pipe bubbling slowly in a quiet rural courtyard",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 16,
+    "afterText": "তুই খালি আমার পাছে হাঁটবি, আর মুখখান কুলুপ মাইরা রাখবি। যা কমু, খালি হুঁ-হাঁ করবি। আয়!"
+  },
+  {
+    "file": "audio/sfx-betel-crunch.mp3",
+    "name": "betel-crunch",
+    "prompt": "Loud crispy betel nut and paan leaf chewing crunching sound",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 16,
+    "afterText": "তুই খালি আমার পাছে হাঁটবি, আর মুখখান কুলুপ মাইরা রাখবি। যা কমু, খালি হুঁ-হাঁ করবি। আয়!"
+  },
+  {
+    "file": "audio/sfx-tension-drum.mp3",
+    "name": "tension-drum",
+    "prompt": "Short dramatic percussive tension hit for heated village argument",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "[whispers] সমস্যা পাশের গ্রামের ঐ চ্যাংড়া তমিজ শিকদারে লইয়া! রাইতে ঘুম হারাম হইয়া গেছে।"
+  },
+  {
+    "file": "audio/sfx-spit-spittoon.mp3",
+    "name": "spit-spittoon",
+    "prompt": "Wet comic spit followed by resonant brass spittoon clink ding",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "[whispers] সমস্যা পাশের গ্রামের ঐ চ্যাংড়া তমিজ শিকদারে লইয়া! রাইতে ঘুম হারাম হইয়া গেছে।"
+  },
+  {
+    "file": "audio/sfx-shock-sting.mp3",
+    "name": "shock-sting",
+    "prompt": "Dramatic cartoon comedy shock chord sting",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 35,
+    "afterText": "[sighs] আগে তো দিত চাচা... কিন্তু তমিইজ্জা যে চাল চালছে! সে তলে তলে আমাগো গ্রামের সব মানষেরে নিজের পকেটে ঢুকাইতেছে!"
+  },
+  {
+    "file": "audio/sfx-comic-twang.mp3",
+    "name": "comic-twang",
+    "prompt": "Light comedic cartoon jaw harp twang",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 41,
+    "afterText": "তোরা রমিজের হাটে যাবি না, সোজা আমার চকের ওপর দিয়া সদরে মাল নিয়া আসবি!"
+  },
+  {
+    "file": "audio/sfx-comic-slap.mp3",
+    "name": "comic-slap",
+    "prompt": "Playful cartoon slap and hollow bonk on wooden bench",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 45,
+    "afterText": "আমাগো চাষীরাও চাচা লোভের মুখে তমিইজ্জার আড়তেই যাওয়ার ফন্দি করতেছে। এখন আপনেই কন, আপনে ছাড়া এই ডাকাতরে ঠেকানোর সাধ্য কার আছে?"
+  },
+  {
+    "file": "audio/sfx-clock-tick-comic.mp3",
+    "name": "clock-tick-comic",
+    "prompt": "Light playful cartoon pizzicato suspense tick-tock loop",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 50,
+    "afterText": "[sighs] সে তো কাদার অজুহাত দেখাইয়া মানুষ ভাগাইতাছে! আমাদের মাতব্বরের এই অপমান চোখে দেখা যায় না চাচা! আপনার মাথায় কি কোনো বুদ্ধি খেলে না?"
+  },
+  {
+    "file": "audio/sfx-lightbulb-ding.mp3",
+    "name": "lightbulb-ding",
+    "prompt": "Bright cartoon idea lightbulb chime ding followed by sparkle",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "তমিইজ্জার আড়ত... হাটের বেপারি... উত্তর পাড়ার প্যাক... হুঁ!"
+  },
+  {
+    "file": "audio/sfx-comic-slap.mp3",
+    "name": "comic-slap",
+    "prompt": "Playful cartoon slap and hollow bonk on wooden bench",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "তমিইজ্জার আড়ত... হাটের বেপারি... উত্তর পাড়ার প্যাক... হুঁ!"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 60,
+    "afterText": "[shouts] তারপর আর কি! সব চাষী নিজের গরুর গাড়ি নিয়া সোজা বনবন কইরা আমার হাটে ঢুকব! শিকদারের আড়তে যাইব তার বাপের ভূত! মুখে এমন ঝামা ঘষুম, জীবনে আর মেম্বারির নাম আনব না!"
+  },
+  {
+    "file": "audio/sfx-comic-thud.mp3",
+    "name": "comic-thud",
+    "prompt": "Light playful cartoon dull thud sound effect",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 61,
+    "afterText": "[excited] আরে কালাম ভাইইই! এই কাদার রাস্তায় ইট ফালানোর কথাই তো আপনে একটু আগে আমারে কইলেন—"
+  },
+  {
+    "file": "audio/sfx-comic-slap.mp3",
+    "name": "comic-slap",
+    "prompt": "Playful cartoon slap and hollow bonk on wooden bench",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 64,
+    "afterText": "[laughs] হাহাহা! দেখলি বারেক? কালামের চোখ-কান খোলা আছে!"
+  },
+  {
+    "file": "audio/sfx-festive-dhol.mp3",
+    "name": "festive-dhol",
+    "prompt": "Energetic joyful Bengali village dhol drum rhythm celebration",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 69,
+    "afterText": "[shouts] হারামজাদা! রমিজ মাতব্বরের মান-ইজ্জতের থেইকা ইটের দেওয়াল বড়? নিজের ঘর ভাইঙ্গা ইট বিছামু! ইতিহাস সৃষ্টি করব!"
+  },
+  {
+    "file": "audio/sfx-hammer-tap.mp3",
+    "name": "hammer-tap",
+    "prompt": "Rhythmic iron hammer tapping and breaking red bricks on road construction",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 69,
+    "afterText": "[shouts] হারামজাদা! রমিজ মাতব্বরের মান-ইজ্জতের থেইকা ইটের দেওয়াল বড়? নিজের ঘর ভাইঙ্গা ইট বিছামু! ইতিহাস সৃষ্টি করব!"
+  },
+  {
+    "file": "audio/sfx-road-roller.mp3",
+    "name": "road-roller",
+    "prompt": "Small vintage diesel road roller engine chugging steadily outdoors during road construction",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 69,
+    "afterText": "[shouts] হারামজাদা! রমিজ মাতব্বরের মান-ইজ্জতের থেইকা ইটের দেওয়াল বড়? নিজের ঘর ভাইঙ্গা ইট বিছামু! ইতিহাস সৃষ্টি করব!"
+  },
+  {
+    "file": "audio/sfx-lungi-rip.mp3",
+    "name": "lungi-rip",
+    "prompt": "Sharp comical cloth tearing rip and startled cartoon zip",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 74,
+    "afterText": "[laughs] উঠ, রহিম উঠ! রমিজ মাতব্বর থাকতে কোনো চাষীর চোখের পানি পড়ব না! আরে কোদালটা দে তো আমার হাতে! এইভাবে কোপ মারবি—হেইয়া!"
+  },
+  {
+    "file": "audio/sfx-kettle-boil.mp3",
+    "name": "kettle-boil",
+    "prompt": "Steaming aluminium tea kettle simmering on a village clay stove",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 78,
+    "afterText": "[chuckles] আস্তে হাস হাবুল! আরেকটা ডাবে নল লাগা! ওনার অহংকারের চুল্লি গরম করছি বইলা নিজের খরচেই ভাজাভুজি করতাছেন!"
+  },
+  {
+    "file": "audio/sfx-tea-slurp.mp3",
+    "name": "tea-slurp",
+    "prompt": "Hot tea slurped noisily from a small glass cup",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 78,
+    "afterText": "[chuckles] আস্তে হাস হাবুল! আরেকটা ডাবে নল লাগা! ওনার অহংকারের চুল্লি গরম করছি বইলা নিজের খরচেই ভাজাভুজি করতাছেন!"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 84,
+    "afterText": "[panicking] অ্যাঁ?! কী কইলা?! নিজের বাউন্ডারির ইট দিয়া রাস্তা বানাইয়া দিছে?! এই বুড়া তো আমার পুরা ব্যবসা লালবাতি জ্বালাইয়া দিল রেএএ!"
+  },
+  {
+    "file": "audio/sfx-cheeky-whistle.mp3",
+    "name": "cheeky-whistle",
+    "prompt": "Playful cheeky rising-falling village whistle wink sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 85,
+    "afterText": "শিকদারের সানগ্লাস খুইলা নাকের ডগায় ঝুইলা পড়ল! ঠিক তখনি মিষ্টি পান চিবাইতে চিবাইতে দোকানের সামনে দিয়া হাঁইটা গেলেন কালাম আর হাবুল।"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Gentle soulful rural Bengali bamboo flute melody in golden afternoon",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 87,
+    "afterText": "[laughs] হি-হি! বেগুন আর মুরগি নিয়া এক্কেরে উড়োজাহাজের বেগে হাটে গেলাম ভাইইই!"
+  },
+  {
+    "file": "audio/sfx-dove-coo.mp3",
+    "name": "dove-coo",
+    "prompt": "Gentle rural spotted dove cooing peacefully in a warm late afternoon village breeze",
+    "durationSeconds": 4,
+    "loop": false,
+    "lineIndex": 87,
+    "afterText": "[laughs] হি-হি! বেগুন আর মুরগি নিয়া এক্কেরে উড়োজাহাজের বেগে হাটে গেলাম ভাইইই!"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Two friends bursting into warm hearty belly laughter together outdoors",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 99,
+    "afterText": "[shouts] এই বারেক! হারামজাদা! ফলকের নামের ওপর আর এক পোঁচ আলকাতরা মার, দূর থেইকা সূর্যের আলোয় যেন চকচক করে!"
+  },
+  {
+    "file": "audio/sfx-baul-ektara-outro.mp3",
+    "name": "baul-ektara-outro",
+    "prompt": "Lively joyful Bengali Baul ektara dotara and folk flute comedy outro",
+    "durationSeconds": 6,
+    "loop": false,
+    "lineIndex": 99,
+    "afterText": "[shouts] এই বারেক! হারামজাদা! ফলকের নামের ওপর আর এক পোঁচ আলকাতরা মার, দূর থেইকা সূর্যের আলোয় যেন চকচক করে!"
+  }
+]

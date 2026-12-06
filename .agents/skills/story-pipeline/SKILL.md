@@ -27,7 +27,9 @@ The **Main Agent** acts as **Coordinator**:
 [Step 4] Coordinator wires <ProjectVideo>.tsx + Root.tsx
                                          │
 [Step 5] Independent QA Monitor (read-only visual/continuity audit)
-         ──► Fix loop (if FAIL) ──► Final 1080p MP4 Render
+         ──► Fix loop (if FAIL)
+         ──► User Render Target Checkpoint (Remote Server 1 / Remote Server 2 / Local PC)
+         ──► Final 1080p MP4 Render + Verification
 ```
 
 ---
@@ -40,7 +42,7 @@ Define only the roles needed for the current story via `define_subagent`:
 - **Tools:** `EnableWriteTools: true`
 - **Owns:** `app-data/<project-id>/script.txt`, `src/projects/<project-id>/storyData.ts`
 - **Responsibilities:**
-  1. Enhance the raw story/idea into expressive dialogue with supported speaker tags (`[narrator]`, `[male]`, `[female]`, `[elder]`, `[deep]`, `[ghost]`, `[villain]`), ElevenLabs v4 expression tags (`[whispers]`, `[sighs]`), and `[sfx: slug | prompt | Xs | loop]` cues.
+  1. Enhance the raw story/idea into expressive colloquial dialogue with native Bangladeshi voice tags (`[narrator]`, `[male]`/`[kalam]`, `[young]`/`[habul]`, `[elder]`/`[rohim]`, `[villain]`/`[matobbor]`, `[kashem]`/`[barek]`, `[deep]`/`[mokhles]`, `[tomiz]`, `[dokandar]`, `[female]`, `[ghost]`), rural phonetic drawl (`ভাইইই—`, `রেএএ—`, `হাবইইল্লা রে` + interjections like `আরে বাপ রে বাপ`, `ধুর মিয়া`), ElevenLabs v4 expression tags (`[panicking]`, `[scoffs]`, `[chuckles]`, `[whispers]`, `[sighs]`, `[excited]`), and `[sfx: slug | prompt | Xs | loop]` cues. Normalize any stretched phonetic tokens in `storyData.ts` `SINGLE_WORD_FIXES` so captions stay clean.
   2. Run `npx tsx scripts/prepare-audio.ts --project <project-id>` (never read or print `.env`).
   3. Read `src/projects/<project-id>/data/transcript.json`, `sfx-cues.json`, and `app-data/<project-id>/voice-segments.json`.
   4. Author `src/projects/<project-id>/storyData.ts` exporting `FPS` (`24` for >4 min stories), `TOTAL_DURATION_SEC`, `TOTAL_FRAMES`, `SCENE_TIMES`, `SCENE_FRAMES`, `CAPTION_CHUNKS` (via `buildCaptionChunks`), `SPEAKER_STYLES`, and `getCharacterMouth` (via `getEnvelopeMouthActivity`).
@@ -81,4 +83,5 @@ Define only the roles needed for the current story via `define_subagent`:
   - [ ] **Lighting & Fire Rules:** No floating flames without `charredBase`, consistent location palette, reactive `rimLightColor`.
   - [ ] **AmbientLife Fit:** `AmbientSceneLayer` matches scene mood/setting and avoids distracting walkers on tight close-ups.
   - [ ] **12-Principle Motion Check:** Sudden jumps/drops/slams include `computeAnticipation` wind-up, `computeSquashStretch` on impact, `followThroughLag` settle, parabolic `computeArcPosition` on thrown/dropped props, `SpeedLines` on fast dashes, and brief still holds on emotional peak poses.
-- **Output:** Concise `PASS` or `FAIL` report listing exact `SceneXX.tsx` + frame/beat + required fix, plus **Top 3 Motion/Acting Upgrades** when any beat feels stiff. Coordinator dispatches fixes only to the owning `scene-animator` (or `world-artist`) and re-runs `batch-stills.ts` before final 1080p render (`scripts/render-video.ts`).
+- **Output:** Concise `PASS` or `FAIL` report listing exact `SceneXX.tsx` + frame/beat + required fix, plus **Top 3 Motion/Acting Upgrades** when any beat feels stiff. Coordinator dispatches fixes only to the owning `scene-animator` (or `world-artist`) and re-runs `batch-stills.ts` before proceeding.
+- **Mandatory Render Target Gate:** Once QA passes, **ALWAYS ask the user** whether to run the final 1080p render on **Remote Server 1**, **Remote Server 2**, or **Local PC** (`scripts/remote-render.ts --server 1|2` if configured locally, or `scripts/render-video.ts` locally).

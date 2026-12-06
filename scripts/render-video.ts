@@ -137,6 +137,9 @@ function main() {
     ensureActionBeatsQa(composition);
   }
 
+  const glRenderer =
+    parseArg("--gl") ?? (process.platform === "win32" ? "angle" : "swangle");
+
   const renderArgs = [
     "remotion",
     "render",
@@ -145,7 +148,7 @@ function main() {
     `--concurrency=${concurrency}`,
     `--x264-preset=${preset}`,
     `--jpeg-quality=${jpegQuality}`,
-    "--gl=angle",
+    `--gl=${glRenderer}`,
   ];
   if (framesRange) {
     renderArgs.push(`--frames=${framesRange}`);
