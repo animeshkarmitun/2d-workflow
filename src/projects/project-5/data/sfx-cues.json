@@ -1,0 +1,227 @@
+[
+  {
+    "file": "audio/sfx-chalk-write.mp3",
+    "name": "chalk-write",
+    "prompt": "Chalk writing briskly on a school blackboard and tapping wood",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-goat-chew.mp3",
+    "name": "goat-chew",
+    "prompt": "Goat munching paper and fabric noisily",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[excited] স্যার! ছাগল! চক খাইতাছে!"
+  },
+  {
+    "file": "audio/sfx-comic-thud.mp3",
+    "name": "comic-thud",
+    "prompt": "Light playful cartoon dull thud sound effect",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[excited] স্যার! ছাগল! চক খাইতাছে!"
+  },
+  {
+    "file": "audio/sfx-crowd-laugh.mp3",
+    "name": "crowd-laugh",
+    "prompt": "Cheerful rural classroom and crowd laughter outdoors",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[excited] স্যার! ছাগল! চক খাইতাছে!"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping with soft breeze in trees",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 4,
+    "afterText": "[excited] স্যার! ছাগল! চক খাইতাছে!"
+  },
+  {
+    "file": "audio/sfx-kettle-boil.mp3",
+    "name": "kettle-boil",
+    "prompt": "Steaming aluminium tea kettle simmering on a village clay stove",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 4,
+    "afterText": "[excited] স্যার! ছাগল! চক খাইতাছে!"
+  },
+  {
+    "file": "audio/sfx-torch-click.mp3",
+    "name": "torch-click",
+    "prompt": "Small plastic flashlight switch clicking on sharply",
+    "durationSeconds": 1,
+    "loop": false,
+    "lineIndex": 4,
+    "afterText": "[excited] স্যার! ছাগল! চক খাইতাছে!"
+  },
+  {
+    "file": "audio/sfx-paper-rustle.mp3",
+    "name": "paper-rustle",
+    "prompt": "Unfolding an old folded paper letter slowly in a silent room",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "হাটের ফর্দ। চিনি দুই সের, আদা আধা সের।"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Warm hopeful Bengali bansuri bamboo flute morning melody",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 16,
+    "afterText": "[excited] কাইল বিকালেই বাজামু, স্যার!"
+  },
+  {
+    "file": "audio/sfx-spring-twang.mp3",
+    "name": "spring-twang",
+    "prompt": "Cartoon metallic coil spring boinging loudly through the air",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 20,
+    "afterText": "মন্টু, পারলে একটা মাইকও বানাইস! আমি মাইকে ভালো কথা কই।"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon startled boing and spit take sound effect",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 20,
+    "afterText": "মন্টু, পারলে একটা মাইকও বানাইস! আমি মাইকে ভালো কথা কই।"
+  },
+  {
+    "file": "audio/sfx-radio-screech.mp3",
+    "name": "radio-screech",
+    "prompt": "Vintage radio electrical hiss pop and sharp high squeal cutting into sudden silence",
+    "durationSeconds": 2.8,
+    "loop": false,
+    "lineIndex": 20,
+    "afterText": "মন্টু, পারলে একটা মাইকও বানাইস! আমি মাইকে ভালো কথা কই।"
+  },
+  {
+    "file": "audio/sfx-ektara-sad.mp3",
+    "name": "ektara-sad",
+    "prompt": "Melancholic slow Bengali ektara single-string folk melody with soft bamboo flute",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 29,
+    "afterText": "[hesitates] …না, স্যার। কিছু না।"
+  },
+  {
+    "file": "audio/sfx-tin-scrape.mp3",
+    "name": "tin-scrape",
+    "prompt": "Small empty tin can scraping along wooden bench and dirt ground",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 36,
+    "afterText": "স্প্রিং মিয়া, টিং টিং—রেডিও খুললে ফুস ফুস ফিং! ও মন্টু ভাই! তুমিই তো!"
+  },
+  {
+    "file": "audio/sfx-hammer-tap.mp3",
+    "name": "hammer-tap",
+    "prompt": "Light wooden hammer tapping a small iron nail into wood post",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 37,
+    "afterText": "[chuckles] হা-কা চা ঘরের প্রথম মেডেল!"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Quick playful goat bleat call",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 38,
+    "afterText": "[laughs] স্প্রিং মিয়ার মেডেল! হা হা!"
+  },
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Soft rural evening crickets chirping outside a tin-roof house",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 41,
+    "afterText": "মন্টু, হারিকেনের স্ক্রুটা একটু…"
+  },
+  {
+    "file": "audio/sfx-mic-feedback.mp3",
+    "name": "mic-feedback",
+    "prompt": "Outdoor village megaphone microphone squeal feedback and tap",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 58,
+    "afterText": "[excited] আমি? মাইকে? দেখবেন কেমন জমাই!"
+  },
+  {
+    "file": "audio/sfx-classroom-buzz.mp3",
+    "name": "classroom-buzz",
+    "prompt": "Distant school children footsteps and chatter fading down a village hall",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 71,
+    "afterText": "[softly] আইজ দোকানে গল্প নাই?"
+  },
+  {
+    "file": "audio/sfx-stove-crackle.mp3",
+    "name": "stove-crackle",
+    "prompt": "Soft wood stove fire crackling quietly indoors at evening",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 77,
+    "afterText": "সবাই হাসলে খারাপ লাগে, স্যার।"
+  },
+  {
+    "file": "audio/sfx-rickshaw-bell.mp3",
+    "name": "rickshaw-bell",
+    "prompt": "Busy Bangladesh town bicycle rickshaw bell ringing gently with wall clock ticks",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 80,
+    "afterText": "কাইল আমারে সবাই চিনি দুই সের কইছে। তোরে যা কইছি, তার শোধ। চল, শহরে যাই, রেডিওটা নিয়া।"
+  },
+  {
+    "file": "audio/sfx-solder-sizzle.mp3",
+    "name": "solder-sizzle",
+    "prompt": "Tiny soldering iron sizzling gently on metal circuit board",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 86,
+    "afterText": "হুঁ… এইবার ধীরে। চাপ দাও।"
+  },
+  {
+    "file": "audio/sfx-radio-tune.mp3",
+    "name": "radio-tune",
+    "prompt": "Vintage wooden radio dial tuning static clearing into warm Bengali Bhatiyali bamboo flute and dotara folk melody",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 87,
+    "afterText": "[excited] বইছে! স্প্রিং বইছে!"
+  },
+  {
+    "file": "audio/sfx-comic-twang.mp3",
+    "name": "comic-twang",
+    "prompt": "Light comedic cartoon jaw harp twang",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 96,
+    "afterText": "লেখ, পরীক্ষা শুরু।"
+  },
+  {
+    "file": "audio/sfx-goat-happy.mp3",
+    "name": "goat-happy",
+    "prompt": "Long cheerful rising goat bleat sound effect outdoors",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 111,
+    "afterText": "[excited] কালাচান! ওইটা দাদুর রেডিওর!"
+  }
+]

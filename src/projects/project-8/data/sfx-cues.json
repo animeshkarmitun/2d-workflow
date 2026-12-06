@@ -1,0 +1,326 @@
+[
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Gentle morning village birds chirping with soft breeze in rural market",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-market-bustle-morning.mp3",
+    "name": "market-bustle-morning",
+    "prompt": "Busy rural Bangladeshi village morning haat market chatter footsteps and vendor calls",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-jilapi-fry-sizzle.mp3",
+    "name": "jilapi-fry-sizzle",
+    "prompt": "Hot oil sizzling crisply frying sweet jilapi spirals in wide street pan",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Heavy wooden walking stick banging sharply on dry earthen market road",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 8,
+    "afterText": "[panicking] আরে কসাই চাচা, যার দোষ তারে ধরেন! আমি সারাদিন ঘাটে মুটেগিরি করছি—বিশ্বাস না হইলে ঘাটের মাঝিরে জিগান!"
+  },
+  {
+    "file": "audio/sfx-comic-slap.mp3",
+    "name": "comic-slap",
+    "prompt": "Hard sharp open-hand slap impact echo in village market",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "[shouts] চুপ কর শয়তান! মুখে আবার তর্ক করে?! নে, এই নে তোর আসল প্রাপ্য!"
+  },
+  {
+    "file": "audio/sfx-crowd-laugh.mp3",
+    "name": "crowd-laugh",
+    "prompt": "Mocking village market crowd laughing and jeering rudely",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "[shouts] চুপ কর শয়তান! মুখে আবার তর্ক করে?! নে, এই নে তোর আসল প্রাপ্য!"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Morning village birds chirping peacefully near market lane",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 20,
+    "afterText": "[sad] তাইলে কথা দিলাম—সুযোগ পাইলে আইজ থিকা তোদের ভিটা চষাইয়া চুরি করুম! দেখি কে আটকায়!"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Wooden stick tapping briskly on earthen shopfront",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 20,
+    "afterText": "[sad] তাইলে কথা দিলাম—সুযোগ পাইলে আইজ থিকা তোদের ভিটা চষাইয়া চুরি করুম! দেখি কে আটকায়!"
+  },
+  {
+    "file": "audio/sfx-wood-chest-latch.mp3",
+    "name": "wood-chest-latch",
+    "prompt": "Heavy old mahogany cashbox wooden lid closing and brass latch clicking shut",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 26,
+    "afterText": "চোখ খিঁচিয়া মাইর খাওয়ার জন্য দাঁত কটমট কইরা বইসা রইল রতন। কিন্তু ষাট বছরের মালেক মাস্টার বিন্দুমাত্র রাগলেন না।"
+  },
+  {
+    "file": "audio/sfx-gamcha-wipe.mp3",
+    "name": "gamcha-wipe",
+    "prompt": "Soft cotton gamcha cloth gently wiping dust off cheeks",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 30,
+    "afterText": "[calm] প্রমাণ ছাড়া কাউরে চোর বানানো বড় গুনাহ মেম্বার সাব। ছেড়ে দেন ওরে।"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Gentle soulful rural Bengali bamboo flute melody rising warmly",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 33,
+    "afterText": "[softly] কাদা তো মানুষ মাখে না রে বাজান, কাদা লাগাইয়া দেয় আশেপাশের মানুষ। [shouts] এই, চকবাজারের সব্বাই কান খুইলা হুনো!"
+  },
+  {
+    "file": "audio/sfx-crow-caw.mp3",
+    "name": "crow-caw",
+    "prompt": "Lazy afternoon crow cawing faintly over quiet village market roof",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 44,
+    "afterText": "[whispers] খালি একটা সুযোগ পাইতে দে... দুইজনের গলাতেই ফাঁস লাগামু আইজ!"
+  },
+  {
+    "file": "audio/sfx-clock-tick-comic.mp3",
+    "name": "clock-tick-comic",
+    "prompt": "Quiet wooden wall clock ticking steadily in silent grocery shop",
+    "durationSeconds": 8,
+    "loop": true,
+    "lineIndex": 44,
+    "afterText": "[whispers] খালি একটা সুযোগ পাইতে দে... দুইজনের গলাতেই ফাঁস লাগামু আইজ!"
+  },
+  {
+    "file": "audio/sfx-brass-keys-jingle.mp3",
+    "name": "brass-keys-jingle",
+    "prompt": "Heavy old brass keyring jingling crisply as placed into trembling hand",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "মালেক মাস্টার হাসলেন। ক্যাশবাক্সের দিকে তাকাইয়া টেবিলের ওপর থিকা ভারী পিতলের চাবির গোছাটা রতনের হাতে তুলে দিলেন!"
+  },
+  {
+    "file": "audio/sfx-coin-clink.mp3",
+    "name": "coin-clink",
+    "prompt": "Heavy silver coins and cash bundles clinking softly inside wooden chest",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "মালেক মাস্টার হাসলেন। ক্যাশবাক্সের দিকে তাকাইয়া টেবিলের ওপর থিকা ভারী পিতলের চাবির গোছাটা রতনের হাতে তুলে দিলেন!"
+  },
+  {
+    "file": "audio/sfx-heartbeat-slowmo.mp3",
+    "name": "heartbeat-slowmo",
+    "prompt": "Deep tense pounding heartbeat echoing slowly in shocked silence",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 53,
+    "afterText": "[calm] মেম্বাররে ক্যান দিমু? দোকানের চাবি থাকব তোর কাছে। এই বাক্সে পুরা পঞ্চাশ হাজার টেকা আছে—কাইল ভোরে ঢাকার লবণের নৌকার মহাজন আইলে এই টেকা গুইনা দিবি।"
+  },
+  {
+    "file": "audio/sfx-boat-ghat-horn.mp3",
+    "name": "boat-ghat-horn",
+    "prompt": "Distant rural river launch boat horn blowing softly across water",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 62,
+    "afterText": "[sad] আল্লা, তুমি আমারে শক্তি দিও... আমি যেন চাচার মুখ ছোট না করি!"
+  },
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Deep pitch black village midnight crickets and eerie wind rustling",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 63,
+    "afterText": "ছাতা আর ব্যাগ হাতে লইয়া নৌকাঘাটের দিকে পা বাড়াইলেন মাস্টার। আর খোলা ক্যাশবাক্সের দিকে পাথরের মূর্তির মতো তাকাইয়া রইল রতন!"
+  },
+  {
+    "file": "audio/sfx-night-jackals.mp3",
+    "name": "night-jackals",
+    "prompt": "Distant rural village jackals howling eerily in dark midnight",
+    "durationSeconds": 4,
+    "loop": false,
+    "lineIndex": 63,
+    "afterText": "ছাতা আর ব্যাগ হাতে লইয়া নৌকাঘাটের দিকে পা বাড়াইলেন মাস্টার। আর খোলা ক্যাশবাক্সের দিকে পাথরের মূর্তির মতো তাকাইয়া রইল রতন!"
+  },
+  {
+    "file": "audio/sfx-amloki-roof-patter.mp3",
+    "name": "amloki-roof-patter",
+    "prompt": "Small wild fruits dropping and pattering sharply onto corrugated tin roof",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 63,
+    "afterText": "ছাতা আর ব্যাগ হাতে লইয়া নৌকাঘাটের দিকে পা বাড়াইলেন মাস্টার। আর খোলা ক্যাশবাক্সের দিকে পাথরের মূর্তির মতো তাকাইয়া রইল রতন!"
+  },
+  {
+    "file": "audio/sfx-ektara-sad.mp3",
+    "name": "ektara-sad",
+    "prompt": "Lonely tense Bengali ektara string plucking slowly in dark moral struggle",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 65,
+    "afterText": "খিদার জ্বালায় পেট মোচড়াইয়া শীতলপাটির ওপর কুঁকড়ে শুইয়া আছে রতন। সামনেই কুপির আলোয় ঝকমক করতাছে খোলা ক্যাশবাক্সের পঞ্চাশ হাজার টেকা!"
+  },
+  {
+    "file": "audio/sfx-fence-pry-creak.mp3",
+    "name": "fence-pry-creak",
+    "prompt": "Dry wooden bamboo rear fence planks creaking and snapping open stealthily",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 72,
+    "afterText": "[groans] আঃ! ছিঃ ছিঃ! আমি কী করতে যাইতাছিলাম?! চাচা আমারে মানুষ ভাবছে... আর আমি কি পশুর মতো বিশ্বাস ভাঙুম?!"
+  },
+  {
+    "file": "audio/sfx-knife-unsheathe.mp3",
+    "name": "knife-unsheathe",
+    "prompt": "Sharp steel butcher knife sliding out menacingly in dark quiet warehouse",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 84,
+    "afterText": "[shouts] আমি নিজের পেটে ছুরি মারুম নুরু, তাও আমার মাস্টার চাচার দেওয়া সম্মানে এক ফোঁটা চুনকালি পড়তে দিমু না! বের হ দোকান থিকা!"
+  },
+  {
+    "file": "audio/sfx-tension-drum.mp3",
+    "name": "tension-drum",
+    "prompt": "Intense rapid dramatic Bengali percussive tension drums for fight",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 84,
+    "afterText": "[shouts] আমি নিজের পেটে ছুরি মারুম নুরু, তাও আমার মাস্টার চাচার দেওয়া সম্মানে এক ফোঁটা চুনকালি পড়তে দিমু না! বের হ দোকান থিকা!"
+  },
+  {
+    "file": "audio/sfx-kupi-shatter-flame.mp3",
+    "name": "kupi-shatter-flame",
+    "prompt": "Glass kerosene lamp tipping crashing and oil igniting with sudden whoosh",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 87,
+    "afterText": "ঝাঁপাইয়া পড়ল নুরু! ধস্তাধস্তিতে টেবিলের কেরোসিনের কুপি ছিটকে পড়ে গেল কোণের বস্তার ওপর—দপ কইরা জ্বইলা উঠল ছোট্ট তেলের আগুন!"
+  },
+  {
+    "file": "audio/sfx-oil-tin-clang.mp3",
+    "name": "oil-tin-clang",
+    "prompt": "Heavy metal mustard oil tin slamming loudly against skull with metallic clang",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 93,
+    "afterText": "[scoffs] আরে পাগল নাকি?! সামান্য চাকর হইয়া মালিকের টেকার জন্য জান দিবি?! মর তাইলে!"
+  },
+  {
+    "file": "audio/sfx-nightguard-whistle.mp3",
+    "name": "nightguard-whistle",
+    "prompt": "Loud sharp bamboo nightguard emergency whistle blowing frantically in dark market",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 99,
+    "afterText": "[shouts] আমার জান যাইব, তাও মাস্টারের আমানত আমি দিমু না! ওরে কে আছিস রেএএ—! ডাকাততত! বাঁচাআআও—!"
+  },
+  {
+    "file": "audio/sfx-torches-crowd-rush.mp3",
+    "name": "torches-crowd-rush",
+    "prompt": "Running footsteps and shouting village guards approaching with bamboo torches",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 99,
+    "afterText": "[shouts] আমার জান যাইব, তাও মাস্টারের আমানত আমি দিমু না! ওরে কে আছিস রেএএ—! ডাকাততত! বাঁচাআআও—!"
+  },
+  {
+    "file": "audio/sfx-dawn-fog-breeze.mp3",
+    "name": "dawn-fog-breeze",
+    "prompt": "Soft cool misty early morning breeze with distant peaceful birds",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 105,
+    "afterText": "রক্তভেজা ক্যাশবাক্সটা বুকে আঁকড়ে ধইরাই অজ্ঞান হইয়া লুটাইয়া পড়ল রতন। ঠিক সেই মুহূর্তে পূর্ব আকাশের প্রথম ভোরের আলো আইসা পড়ল সেই রক্তাক্ত বাক্সের ওপরে!"
+  },
+  {
+    "file": "audio/sfx-emotional-pad.mp3",
+    "name": "emotional-pad",
+    "prompt": "Soft warm emotional Bengali acoustic ambient pad rising gently",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 105,
+    "afterText": "রক্তভেজা ক্যাশবাক্সটা বুকে আঁকড়ে ধইরাই অজ্ঞান হইয়া লুটাইয়া পড়ল রতন। ঠিক সেই মুহূর্তে পূর্ব আকাশের প্রথম ভোরের আলো আইসা পড়ল সেই রক্তাক্ত বাক্সের ওপরে!"
+  },
+  {
+    "file": "audio/sfx-brass-keys-jingle.mp3",
+    "name": "brass-keys-jingle",
+    "prompt": "Heavy brass keyring returning gently into waiting hands",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 116,
+    "afterText": "[softly] চাচা... কান্দেন ক্যান? মেজো আপা ভালা আছে তো? আর এই নেন... আপনার আমানত।"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Peaceful warm midday village birds and gentle breeze outside tidy shop",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 124,
+    "afterText": "[softly] সত্যিই রে ভাই, আমরা বড় ভুল চিনছিলাম ছেলেটারে! খোদা ওর হায়াত দারাজ করুক!"
+  },
+  {
+    "file": "audio/sfx-flute-theme-warm.mp3",
+    "name": "flute-theme-warm",
+    "prompt": "Gentle soulful rural Bengali bamboo flute melody in golden sunlight",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 124,
+    "afterText": "[softly] সত্যিই রে ভাই, আমরা বড় ভুল চিনছিলাম ছেলেটারে! খোদা ওর হায়াত দারাজ করুক!"
+  },
+  {
+    "file": "audio/sfx-scale-balance-clink.mp3",
+    "name": "scale-balance-clink",
+    "prompt": "Traditional brass grocery balance scale weights clinking cleanly on counter",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 126,
+    "afterText": "গায়ে পরিষ্কার সাদা-নীল ফতুয়া, হাতে হালকা ব্যান্ডেজ নিয়া দাঁড়িপাল্লায় যত্ন কইরা ডাল মাপতাছে রতন। সামনে দাঁড়াইয়া জলিল মেম্বার।"
+  },
+  {
+    "file": "audio/sfx-coin-clink.mp3",
+    "name": "coin-clink",
+    "prompt": "Silver coins and taka notes placed respectfully on counter",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 127,
+    "afterText": "[softly] তোমার মাপ আবার আমি দেখতে যামু ক্যান রতন বাবা? এই বাজারে সবচেয়ে নিখুঁত পাল্লা তো এখন তোমারই।"
+  },
+  {
+    "file": "audio/sfx-dotara-moral-outro.mp3",
+    "name": "dotara-moral-outro",
+    "prompt": "Warm soulful Bengali dotara and bamboo flute peaceful moral outro melody",
+    "durationSeconds": 8.5,
+    "loop": false,
+    "lineIndex": 138,
+    "afterText": "চকবাজারের রোদ ঝলমল করতাছে নীল সাইনবোর্ডের গায়ে—‘সততাই মূলধন’। পুকুরপাড়ের পাখি আর বাতাসের সুরে মিশে গেল দুই প্রজন্মের এক অটুট বিশ্বাসের গল্প!"
+  }
+]

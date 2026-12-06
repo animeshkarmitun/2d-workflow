@@ -17,4 +17,7 @@ app-data/*/.tts-tmp/
 Thumbs.db
 *.log
 
+# Local-only remote render runner (contains local server target setup)
+scripts/remote-render.ts
+
 

@@ -1,0 +1,245 @@
+[sfx: classroom-buzz]
+[sfx: chalk-write]
+[master] এই ছেলে, পেন্সিল মুখ থেইকা সরাও।
+[master] নতুন মেয়ে… তোমার নাম যেন… শেফালি?
+[sfx: goat-chew]
+[sfx: paper-rustle]
+[shapla] স্যার, আমার নাম—
+[bablu] স্যার! ছাগল আমার খাতা খায়!
+[sfx: goat-short]
+[sfx: bell-jingle]
+[sfx: crowd-laugh]
+[master] যা! আবার এই ছাগল!
+[sfx: goat-short] [pause: 1.2s]
+
+[Scene S04 — আমার নাম শাপলা]
+[sfx: flute-theme-warm]
+[pause: 4s]
+
+[Scene S05 — শাপলাদের নতুন বাড়ি]
+[sfx: village-birds]
+[morjina] বাবার কাজের লাইগা এই নতুন গ্রামে আসা।
+[morjina] প্রথম দিন, ভয় পাইস না, শাপলা।
+[morjina] তোর সুন্দর নাম, সবাই ঠিক ডাকবো।
+[shapla] হুঁ, আম্মা।
+
+[Scene S07 — হাবিবের চা-দোকান, সকাল]
+[sfx: kettle-boil]
+[habib] মন্টু, চা দে… আস্তে, তাড়া নাই।
+[montu] জি চাচা, আপনার আদা-চা দিছি।
+[sfx: radio-tune]
+[sfx: radio-folk-bg]
+[deep] শুনছেন অনুরোধের আসর! নাম বলবো আমরা!
+[dadu] প্রতি শুক্রবার বিকালে এই আসর জমে।
+[sfx: comic-twang]
+[bablu] রেডিওতে নাম কয়?!
+[bablu] এই শুক্রবার আমার নাম উঠবো! বাবলু মিয়া!
+[nupur] তুই চিঠি লিখতে পারস?
+[bablu] একশো বার পারি!
+[sfx: classroom-buzz]
+[master] এই ছেলে, চুল আঁচড়াও নাই?
+[master] এই মেয়ে, স্লেট সোজা ধরো।
+[master] আর তুমি… শিরিন, তাই না?
+[shapla] জি না স্যার, শাপলা।
+[sfx: crowd-laugh]
+[master] ওই একই, ফুলের নাম! বসো, শেফালি।
+[bablu] নতুন মাইয়ার নাম রোজ বদলায়!
+[sfx: ektara-sad]
+[pause: 5s]
+[bablu] এই নতুন মাইয়া, খাতা সামনে দাও।
+[nupur] তুই নাম জিগাইলি না ক্যান?
+[bablu] মাস্টার সাবই তো কয়—নতুন মাইয়া!
+
+[Scene S17 — হাবিবের বাড়ির উঠান]
+[sfx: village-birds]
+[bablu] গ্রাম সোনাপুর… নাম বাবলু মিয়া…
+[nupur] ডাকটিকিট লাগাইছস?
+[sfx: paper-rustle]
+[bablu] এই যে লাগাইলাম! এখন পোস্টঅফিস যামু।
+[bablu] শুনবি—বাবলু মিয়া, সোনাপুর!
+[sfx: hoof-tap]
+[nupur] বাবলু… তোর পেছনে—
+[bablu] কথা কইস না, নাম ভুইলা যামু!
+[sfx: goat-chew]
+[sfx: comic-boing]
+[bablu] আরে! আমার ডাকটিকিট খাইয়া ফালাইলি!
+[sfx: goat-short] [pause: 1.2s]
+[sfx: bell-jingle]
+[montu] কালাচান ডাকটিকিটও খায়?
+[bablu] আমার নাম রেডিওতে যাইবো ক্যামনে!
+[sfx: paper-rustle]
+[montu] লও, দোকানের কার্ড দিলাম। লেইখা দেই।
+[nupur] এই ঠিকানায় পাঠাইলে রেডিওতে বলে?
+[sfx: barefoot-steps]
+[montu] হ, স্পষ্ট লিখলে ঠিকই পড়ে।
+
+[Scene S24 — স্কুলের বাইরে টিফিন]
+[sfx: village-birds]
+[bablu] টিফিনে মুড়ি আর পেঁয়াজু, জব্বর!
+[nupur] চানাচুর দে, বাবলু!
+[bablu] ঐ যে তুমি, ব্যাগটা একটু সরাও!
+[nupur] ওরে ডাকবি না?
+[bablu] ও তো কারো লগে কথা কয় না!
+[sfx: ektara-sad]
+[pause: 6s]
+[nupur] বেচারি একলাই বইসা থাকে…
+[sfx: classroom-buzz]
+[bablu] চল, ঘণ্টা পড়ছে!
+
+[Scene S30 — শুক্রবার বিকাল, চা-দোকান]
+[sfx: radio-tune]
+[sfx: kettle-boil]
+[dadu] সবাই চুপ, অনুরোধের আসর শুরু!
+[bablu] এখনই আমার নাম কইবো!
+[sfx: radio-folk-bg]
+[deep] প্রথম অনুরোধ পাঠাইছেন সোনাপুরের করিম চাচা!
+[deep] আর পাঠাইছেন প্রাইমারির জালাল মাস্টার!
+[sfx: hearty-laugh]
+[master] হু, আমার নাম! শুনছো, হাবিব?
+[habib] বাহ, মাস্টার সাব তো বিখ্যাত!
+[sfx: radio-click]
+[deep] আজকের শেষ অনুরোধ—নাসিমা বেগম। শুভ বিকাল!
+[dadu] আজকের মতো শেষ।
+[sfx: comic-twang]
+[bablu] ধুর! রেডিওতে নাম উঠলে কী হয়?
+[bablu] আমার নাম কইবার দরকার নাই! এমনি লিখছি!
+[rokeya] পোলাডার মন খারাপ হইছে।
+[sfx: barefoot-steps]
+[nupur] কয় দরকার নাই, কিন্তু কান লাল হইছে!
+
+[Scene S37 — পরের সপ্তাহ, ক্লাসঘর]
+[sfx: paper-rustle]
+[master] এই সপ্তাহে সেরা হাতের লেখা হইছে…
+[master] আমাগো নতুন মেয়ে, খুব পরিষ্কার লেখে!
+[sfx: sparkle-shine]
+[shapla] আমার খাতা…?
+
+[Scene S39 — প্রথম: শাহানা]
+[sfx: crowd-laugh]
+[master] প্রথম হইছে… শাহানা! সবাই তালি দাও!
+[bablu] আরে, ওর নাম কি শাহানা?!
+[sfx: ektara-sad]
+[pause: 6s]
+[nupur] তুই কইলি না ক্যান তোর নাম না?
+[shapla] বইলা লাভ নাই। কেউ মনে রাখে না।
+[master] এই ছেলে, খাতা নিয়া আসো।
+
+[Scene S43 — বিশেষ ছড়া-পাঠের দিন]
+[sfx: classroom-buzz]
+[master] আইজ ছড়া-পাঠের আসর! সবাই সামনে বসো!
+[bablu] নুপুর, তোর পাশে জায়গা রাখছি!
+[nupur] আরে, ও কই বসবে?
+[bablu] জায়গা নাই তো! পেছনে দাঁড়াও, এই মেয়ে!
+[pause: 6s]
+[master] এই মেয়ে! শাহানা! তোর ছড়াটা বলো!
+[pause: 6s]
+[bablu] ঐ, মাস্টার সাব তরে ডাকে!
+[master] কী হইলো? কথা কয় না ক্যান?
+[sfx: barefoot-steps]
+[nupur] শাপলা… মানে, এই মেয়ে! দাঁড়া!
+
+[Scene S50 — পুকুর ঘাট, ছুটির পর]
+[sfx: pond-frogs]
+[sfx: flute-theme-warm]
+[nupur] পাশে বসবো?
+[shapla] হুম।
+[nupur] আমি জানি তোর নাম শাহানা না।
+[nupur] তোর আসল নাম কী রে?
+[shapla] আমার নাম শাপলা।
+[nupur] শাপলা! পুকুরের ফুলের মতো?
+[sfx: ektara-sad]
+[shapla] আমি যেদিন হইছি, বিলে প্রথম শাপলা ফুটছিল।
+[shapla] দাদি এই ক্লিপ দিছিল—কইছে, শাপলা নাম কেউ ভুলে না।
+[shapla] কিন্তু এইখানে কেউ জানেই না।
+[sfx: cup-splash]
+[nupur] তোর দাদি ঠিক কইছে।
+[nupur] শাপলা নাম কেমনে ভুলে?!
+[shapla] তোর… নাম নুপুর, তাই না?
+[nupur] হ! পায়ের নুপুরের মতো।
+[sfx: flute-theme-warm]
+[nupur] কাইল দেখিস, সবাই তোর নাম জানবো।
+
+[Scene S57 — পরের শুক্রবার, চা-দোকান]
+[sfx: radio-tune]
+[sfx: evening-crickets]
+[deep] পরবর্তী অনুরোধ পাঠাইছেন সোনাপুর গ্রামের… বাবুল!
+[bablu] বাবুল?! ওইটা তো আমি না…
+[sfx: sparkle-shine]
+[deep] ওহ, মাফ করবেন—বাবলু! বাবলু মিয়া, সোনাপুর!
+[dadu] বাবলু! এইবার ঠিক কইছে!
+[sfx: hearty-laugh]
+[bablu] আমার নাম! রেডিওতে আমার নাম কইছে!
+[habib] শাবাশ, রেডিও তারকা!
+[sfx: sparkle-shine]
+[nupur] নিজের নাম শুনলে মানুষ এত খুশি হয়!
+[nupur] বাবলু, পেন্সিল দে! মন্টু ভাই, পোস্টকার্ড!
+[bablu] আবার কী করবি?
+[sfx: paper-rustle]
+[nupur] এই শুক্রবার আরেকজনের নাম পাঠামু!
+
+[Scene S63 — পরের দিন সকাল, ক্লাসঘর]
+[sfx: classroom-buzz]
+[master] ছড়া কে বলবে? তুমি… শিরিন?
+
+[Scene S64 — শাপলা]
+[sfx: comic-twang]
+[nupur] স্যার, ও শিরিন না, শেফালিও না!
+[nupur] ওর নাম শাপলা!
+[sfx: flute-theme-warm]
+[nupur] যেদিন ও হইছে, বিলে প্রথম শাপলা ফুটছিল!
+[nupur] দাদির এই ক্লিপ—যাতে কেউ ওর নাম না ভুলে!
+[sfx: emotional-pad]
+[bablu] শাপলা… এইখানে আয়। জায়গা রাখছি।
+[shapla] আমার নাম… মনে রাখছস?
+[nupur] এখন আর কোনোদিন ভুলুম না।
+
+[Scene S68 — প্রথম: শাপলা]
+[sfx: chalk-write]
+[master] শাপলা… ভারী সুন্দর নাম।
+[master] মাফ কইরো, মা। আমি ভুইলা যাইতাম।
+[sfx: crowd-laugh]
+[master] তুমি নুপুর, তুমি বাবুল… না, বাবলু!
+[master] সবাই নাম কও, খাতায় তুলি!
+
+[Scene S70 — শুক্রবার বিকাল, চা-দোকান]
+[sfx: radio-tune]
+[sfx: kettle-boil]
+[bablu] চুপ! আজকে বড় খবর আছে!
+[shapla] আমার আর কী খবর?
+[sfx: sparkle-shine]
+[sfx: radio-folk-bg]
+[deep] শেষ অনুরোধ পাঠাইছেন নুপুর, বাবলু আর মন্টু—
+[deep] বান্ধবী শাপলার জন্য! স্বাগতম, শাপলা!
+[sfx: flute-theme-warm]
+[shapla] আমার নাম… রেডিওতে?!
+
+[Scene S73 — শাপলাদের বারান্দা]
+[sfx: flute-theme-warm]
+[sfx: evening-crickets]
+[morjina] শুনছো? পুরা গ্রাম তোর নাম ডাকতাছে, শাপলা!
+[sfx: crowd-laugh]
+[habib] এই নে, শাপলা মা—দোকানের বিস্কুট!
+[master] খুশি হইছো, শাপলা?
+[rokeya] একদিন আমাগো বাড়িও আইস, শাপলা।
+[montu] হ, তোমার নাম আর ভুলুম না!
+[sfx: evening-crickets]
+[bablu] শুনছস? রেডিওতে কইছে—বাবলু মিয়া!
+[nupur] নিজের নাম শুনতে সবারই তো মিঠা লাগে!
+[sfx: goat-chew]
+[sfx: comic-boing]
+[sfx: goat-short] [pause: 1.2s]
+[bablu] আরে! আমার নামের কার্ড আবার খাইতাছে!
+[sfx: comic-twang]
+[shapla] ছাগলটাও মনে হয় নিজের নাম রেডিওতে পাঠাইতে চায়।
+[sfx: hearty-laugh]
+[master] হা হা! শাপলা তো কম যায় না!
+[habib] এই মেয়ে আসল জিনিস!
+[sfx: goat-happy]
+[sfx: bell-jingle]
+[sfx: flute-theme-warm]
+[bablu] তোর নাম কি লিখবো, কালাচান?
+[sfx: goat-short] [pause: 1.2s]
+
+[Scene S81 — পরের পর্ব: রাস্তার ওপারে নতুন চায়ের দোকান! হাবিবের ছোটবেলার দোস্ত কাশেম কি সব খদ্দের নিয়া যাইবো?]
+[sfx: flute-theme-warm]
+[pause: 8s]

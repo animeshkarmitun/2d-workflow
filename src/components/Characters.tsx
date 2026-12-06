@@ -946,6 +946,57 @@ export const CharacterRig: React.FC<CharacterProps> = ({
   if (pose === "kneel") {
     const sobBob = Math.sin(frame * 0.25) * 2.5 + breathY * 0.6;
     const handY = gesture === "plead" ? 28 : 44;
+    const kneelLeftElbow =
+      gesture === "handsOnHead"
+        ? { x: -58, y: -38 }
+        : gesture === "coverFace"
+          ? { x: -50, y: -12 }
+          : gesture === "hugLeft" || gesture === "reachLeft"
+            ? { x: -58, y: -6 }
+            : gesture === "holdHandLeft"
+              ? { x: -56, y: 10 }
+              : { x: -54, y: 24 };
+    const kneelLeftHand =
+      gesture === "handsOnHead"
+        ? { x: -26, y: -82 }
+        : gesture === "coverFace"
+          ? { x: -16, y: -50 }
+          : gesture === "hugLeft"
+            ? { x: -88, y: -12 }
+            : gesture === "reachLeft"
+              ? { x: -82, y: -34 }
+              : gesture === "holdHandLeft"
+                ? { x: -76, y: 18 }
+                : { x: -18, y: handY };
+    const kneelRightElbow =
+      gesture === "handsOnHead"
+        ? { x: 58, y: -38 }
+        : gesture === "coverFace"
+          ? { x: 50, y: -12 }
+          : gesture === "comfortReach"
+            ? { x: 58, y: -22 }
+            : gesture === "hugRight"
+              ? { x: 58, y: -6 }
+              : gesture === "holdHandRight"
+                ? { x: 56, y: 10 }
+                : gesture === "handOnHeart"
+                  ? { x: 52, y: 16 }
+                  : { x: 54, y: 24 };
+    const kneelRightHand =
+      gesture === "handsOnHead"
+        ? { x: 26, y: -82 }
+        : gesture === "coverFace"
+          ? { x: 16, y: -50 }
+          : gesture === "comfortReach"
+            ? { x: 82, y: -34 }
+            : gesture === "hugRight"
+              ? { x: 88, y: -12 }
+              : gesture === "holdHandRight"
+                ? { x: 76, y: 18 }
+                : gesture === "handOnHeart"
+                  ? { x: 14, y: 10 }
+                  : { x: 18, y: handY };
+
     return (
       <g
         transform={`translate(${x + shakeX}, ${y + 38 + shakeY}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, 144) scale(${squashX}, ${squashY}) translate(0, -144)`}
@@ -970,20 +1021,20 @@ export const CharacterRig: React.FC<CharacterProps> = ({
           <ArticulatedArm
             shoulderX={-36}
             shoulderY={-6}
-            elbowX={-54}
-            elbowY={24}
-            handX={-18}
-            handY={handY}
+            elbowX={kneelLeftElbow.x}
+            elbowY={kneelLeftElbow.y}
+            handX={kneelLeftHand.x}
+            handY={kneelLeftHand.y}
             color={armColor}
             skinShadow={skinShadow}
           />
           <ArticulatedArm
             shoulderX={36}
             shoulderY={-6}
-            elbowX={54}
-            elbowY={24}
-            handX={18}
-            handY={handY}
+            elbowX={kneelRightElbow.x}
+            elbowY={kneelRightElbow.y}
+            handX={kneelRightHand.x}
+            handY={kneelRightHand.y}
             color={armColor}
             skinShadow={skinShadow}
           />
@@ -1049,6 +1100,7 @@ export const CharacterRig: React.FC<CharacterProps> = ({
     (gesture === "plead" ||
       gesture === "coverFace" ||
       gesture === "handsOnHead" ||
+      gesture === "armsOutPanic" ||
       gesture === "holdHandLeft");
   const usesRightArticulated =
     !pointingRight &&
@@ -1056,6 +1108,7 @@ export const CharacterRig: React.FC<CharacterProps> = ({
       gesture === "handOnHeart" ||
       gesture === "coverFace" ||
       gesture === "handsOnHead" ||
+      gesture === "armsOutPanic" ||
       gesture === "cough" ||
       gesture === "holdHandRight");
 
@@ -1140,6 +1193,17 @@ export const CharacterRig: React.FC<CharacterProps> = ({
             color={armColor}
             skinShadow={skinShadow}
           />
+        ) : gesture === "armsOutPanic" ? (
+          <ArticulatedArm
+            shoulderX={-39}
+            shoulderY={-10}
+            elbowX={-58}
+            elbowY={6}
+            handX={-68}
+            handY={-24 + Math.sin(frame * 0.45) * 4}
+            color={armColor}
+            skinShadow={skinShadow}
+          />
         ) : null}
 
         {/* Right Arm (lower layer when not covering face or coughing) */}
@@ -1186,6 +1250,17 @@ export const CharacterRig: React.FC<CharacterProps> = ({
             elbowY={22}
             handX={76}
             handY={48}
+            color={armColor}
+            skinShadow={skinShadow}
+          />
+        ) : gesture === "armsOutPanic" ? (
+          <ArticulatedArm
+            shoulderX={39}
+            shoulderY={-10}
+            elbowX={58}
+            elbowY={6}
+            handX={68}
+            handY={-24 - Math.sin(frame * 0.45) * 4}
             color={armColor}
             skinShadow={skinShadow}
           />

@@ -67,10 +67,17 @@ export function extractPauseSeconds(line: string): number | undefined {
   PAUSE_TAG_REGEX.lastIndex = 0;
   let match: RegExpExecArray | null;
   while ((match = PAUSE_TAG_REGEX.exec(line)) !== null) {
-    const val = Math.min(5, Math.max(0.1, parseFloat(match[1])));
+    const val = Math.min(20, Math.max(0.1, parseFloat(match[1])));
     maxPause = maxPause === undefined ? val : Math.max(maxPause, val);
   }
   return maxPause;
+}
+
+export function stripAudioDeliveryTags(text: string): string {
+  return text
+    .replace(/\[(?:whispers|sighs|laughs|chuckles|excited|calm|sad|hesitates|amused|groans|shouts|softly|sarcastic|stability\s*:\s*\d+(?:\.\d+)?)\]/gi, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
 }
 
 export function stripInlinePauseTags(line: string): string {
