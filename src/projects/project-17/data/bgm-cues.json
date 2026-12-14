@@ -1,0 +1,65 @@
+[
+  {
+    "file": "audio/bgm-tense-confrontation.mp3",
+    "name": "tense-confrontation",
+    "prompt": "Dark dramatic low cello and tabla tension underscore",
+    "durationSeconds": 25,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/bgm-soft-night-piano.mp3",
+    "name": "soft-night-piano",
+    "prompt": "Gentle melancholic acoustic piano and soft bansuri flute night drama underscore",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 5,
+    "afterText": "[sad] [calm] সারা শরীরের লোম তার সজারুর কাঁটার মতো খাড়া, চোখ দুটো আগুনের মতো জ্বলছে! মাত্র ছয় মাস আগে যে পুঁচকে বিড়ালটাকে এই বাড়ি থেকে তাড়িয়ে দেওয়ার জন্য পুরো পরিবার এক হয়েছিল, আজ সেই ছোট্ট প্রাণটাই নিজের জীবন বাজি রেখে আমাদের কলিজার টুকরোকে বাঁচাতে ঝাঁপিয়ে পড়েছে! কোনো মানুষ যা করার সাহস পায়নি, এক মুঠো সমান সেই প্রাণীটাই আজ তা করে দেখাল। আমাদের এই গল্পের শুরুটা হয়েছিল ছয় মাস আগের এক বৃষ্টির বিকেলে।"
+  },
+  {
+    "file": "audio/bgm-comedy-folk.mp3",
+    "name": "comedy-folk",
+    "prompt": "Playful lighthearted Bengali folk plucked dotara and bamboo flute comedy instrumental",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 16,
+    "afterText": "[chuckles] [warm] আরে বাবা অনির্বাণ, একরত্তি ছানা—ও আর কী এমন ক্ষতি করবে! আজকে রাতটা চটের বস্তার ওপর থাকুক না, রোদ উঠলে দেখা যাবে।"
+  },
+  {
+    "file": "audio/bgm-grief-ektara.mp3",
+    "name": "grief-ektara",
+    "prompt": "Deep heartbreaking Bengali folk ektara and sorrowful bamboo flute",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 28,
+    "afterText": "[angry] [sighs] মায়া করতে গিয়ে আমার পুরো সংসার তছনছ হয়ে যাচ্ছে মা! আজ আমি কারো কথা শুনব না। অনির্বাণ, রিমিকে আমি বুঝিয়ে বলব ও নিজেই চলে গেছে।"
+  },
+  {
+    "file": "audio/bgm-warm-family.mp3",
+    "name": "warm-family",
+    "prompt": "Warm gentle Bengali acoustic guitar and soft bansuri flute family affection underscore",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 35,
+    "afterText": "[crying] [tender] আয় সোনা, আয়... ক্ষমা করিস রে মানিক, আমার বুকটা ফেটে যাচ্ছে! নিজের শাড়ির আঁচলে লুকিয়ে নে তো—আর কোনোদিন তোকে তাড়িয়ে দেব না। তুই আজ থেকে আমার রিমির মতোই আমার সন্তান।"
+  },
+  {
+    "file": "audio/bgm-tense-confrontation.mp3",
+    "name": "tense-confrontation",
+    "prompt": "Dark dramatic low cello and tabla tension underscore",
+    "durationSeconds": 25,
+    "loop": true,
+    "lineIndex": 44,
+    "afterText": "[joyful] [excited] বাপ রে বাপ, এত বড় একটা ইঁদুর ঢুকেছিল রান্নাঘরে! আর আমার মিনি এক নিমেষে ধাওয়া করে সেটিকে বাড়িছাড়া করে দিলো! বাহ আমার লক্ষ্মী মিনি! তুই তো দেখছি আমার রান্নাঘরের আসল পাহারাদার হয়ে গেছিস! নে, তোর জন্য আলাদা বাটিতে তাজা ভাজা মাছ!"
+  },
+  {
+    "file": "audio/bgm-hopeful-dawn.mp3",
+    "name": "hopeful-dawn",
+    "prompt": "Warm uplifting Bengali bamboo flute, dotara and gentle sunrise melody",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 56,
+    "afterText": "[crying] [warm] অবলা প্রাণী যে একটুখানি ভালোবাসার দাম নিজের জীবন দিয়ে শোধ করে, তা আজ নিজের চোখে দেখলাম রে! আমার বুকটা গর্বে ভরে গেল!"
+  }
+]

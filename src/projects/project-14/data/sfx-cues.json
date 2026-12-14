@@ -1,0 +1,245 @@
+[
+  {
+    "file": "audio/sfx-village-morning-birds.mp3",
+    "name": "village-morning-birds",
+    "prompt": "Cheerful Bangladeshi village morning birds chirping and gentle breeze outside rural landlord courtyard",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-tea-cup-clink.mp3",
+    "name": "tea-cup-clink",
+    "prompt": "Ceramic tea cups and brass saucers clinking lightly on wooden center table",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "[hesitates] আরে মা জননী, খাইতে চাই নাই! ভাবতাছিলাম—জামাই সব চমচম খাইলে আমার ভাগে খালি প্লেট চাটা থাকব নি?!"
+  },
+  {
+    "file": "audio/sfx-curtain-rustle.mp3",
+    "name": "curtain-rustle",
+    "prompt": "Decorative paper-frill and glass-bead doorway curtain rustling softly",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 13,
+    "afterText": "[sarcastic] আরে মুর্খ, বিএসসি হইলো বিশাল ডিগ্রি! গরু চড়াইয়া তুই কী বুঝবি?!"
+  },
+  {
+    "file": "audio/sfx-village-morning-birds.mp3",
+    "name": "village-morning-birds",
+    "prompt": "Warm rural morning courtyard birds chirping and bamboo leaves rustling",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 19,
+    "afterText": "[excited] জী কত্তা! দুধ-সাদা পাঞ্জাবি দেখলেই বাঘের লাহান দৌড়াইয়া খবর দিমু!"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Rural courtyard goat bleating playfully while munching guava leaves",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 20,
+    "afterText": "শিকদার বাড়ির ইটের সদর দরজা। পাশে সবুজ বাঁশঝাড়, আর উঠানের পেয়ারা গাছে বাঁধা একটা ছাগল।"
+  },
+  {
+    "file": "audio/sfx-squeaky-shoes.mp3",
+    "name": "squeaky-shoes",
+    "prompt": "Brand new tight leather shoes squeaking comically with every step on brick gate path",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 21,
+    "afterText": "পাতা চিবাইতে চিবাইতে কান খাড়া করল ছাগলটা। গলি ঘুইরা হাঁইটা আইতাছে এক সহজ-সরল যুবক।"
+  },
+  {
+    "file": "audio/sfx-comic-drum-hit.mp3",
+    "name": "comic-drum-hit",
+    "prompt": "Punchy comedic Bengali dhol drum hit for sudden mistaken realization",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 26,
+    "afterText": "গেটের ফাঁক দিয়া উঁকি মারল টেক্কা। সাদা পাঞ্জাবি আর মিষ্টির হাঁড়ি দেইখাই ওর চোখ গোল গোল!"
+  },
+  {
+    "file": "audio/sfx-afternoon-village-breeze.mp3",
+    "name": "afternoon-village-breeze",
+    "prompt": "Quiet sunny indoor sitting room breeze with faint outdoor village chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 37,
+    "afterText": "ভুল আদরের ঠেলায় সোজা বৈঠকখানার গদিতে গিয়া বসল কাঠমিস্ত্রী আলমগীর!"
+  },
+  {
+    "file": "audio/sfx-ice-clink-glass.mp3",
+    "name": "ice-clink-glass",
+    "prompt": "Cold lemon sherbet glass with ice cubes clinking gently on brass tray",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 39,
+    "afterText": "ভদ্রতার খাতিরে হলুদ ফিতাটা সোফার বালিশের পেছনে লুকাইয়া রাখছে সে।"
+  },
+  {
+    "file": "audio/sfx-cartoon-boing.mp3",
+    "name": "cartoon-boing",
+    "prompt": "Comical high-pitched cartoon spring boing sound effect for shocking double meaning",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 49,
+    "afterText": "[excited] পাঁচ হাত বাই ছয় হাত হইলে দুইজন খুব আয়েশে ঘুমাইতে পারব! নইলে মাঝখানে কড়িকাঠ দেওয়া লাগব!"
+  },
+  {
+    "file": "audio/sfx-table-knock-firm.mp3",
+    "name": "table-knock-firm",
+    "prompt": "Solid wooden sofa armrest slapped firmly with palm twice",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 54,
+    "afterText": "[hesitates] এহম... শহরের খোলামেলা কথা! তা বাবা... স্থায়িত্ব কেমন হইব? সংসার মজবুত থাকব তো?"
+  },
+  {
+    "file": "audio/sfx-bansuri-folk-sweet.mp3",
+    "name": "bansuri-folk-sweet",
+    "prompt": "Gentle melodious rural Bengali bamboo flute tune for shy bride entrance",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 61,
+    "afterText": "[softly] আরে বাদ দাও! পাত্র নার্ভাস হইছে—মেয়ে সামনে আইলেই সব ফর্সা হইব!"
+  },
+  {
+    "file": "audio/sfx-tape-measure-zip.mp3",
+    "name": "tape-measure-zip",
+    "prompt": "Yellow metal carpenter measuring tape snapping out briskly with metallic zip",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 67,
+    "afterText": "মিষ্টি থামাইয়া লাফ দিয়া উঠল আলমগীর! বালিশের পেছন থিকা টান দিয়া বাইর করল হলুদ ফিতা!"
+  },
+  {
+    "file": "audio/sfx-record-scratch.mp3",
+    "name": "record-scratch",
+    "prompt": "Sudden dramatic vinyl record scratch comedy freeze cue",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 76,
+    "afterText": "[hesitates] আরে চাচা, আমি বিএসসি কই?! আমি তো কাষ্ঠমিস্ত্রী আলমগীর! কাইল আপনেই না খাটের মাপ নিতে ডাকলেন?!"
+  },
+  {
+    "file": "audio/sfx-pin-drop-silence.mp3",
+    "name": "pin-drop-silence",
+    "prompt": "Dead stunned room silence after shocking comic revelation",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 76,
+    "afterText": "[hesitates] আরে চাচা, আমি বিএসসি কই?! আমি তো কাষ্ঠমিস্ত্রী আলমগীর! কাইল আপনেই না খাটের মাপ নিতে ডাকলেন?!"
+  },
+  {
+    "file": "audio/sfx-clay-pot-shatter.mp3",
+    "name": "clay-pot-shatter",
+    "prompt": "Sweet brass bowl and clay dessert cups clattering and tumbling onto floor",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 77,
+    "afterText": "থাইমা গেল সারা বাড়ির হইচই! রাহেলার হাতের মিষ্টির বাটি পইড়া গেল মেঝেতে!"
+  },
+  {
+    "file": "audio/sfx-afternoon-village-breeze.mp3",
+    "name": "afternoon-village-breeze",
+    "prompt": "Damp rural courtyard breeze after light drizzle with puddles on mud path",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 80,
+    "afterText": "[laughs] হা হা হা! এই জন্যেই তো ভাবি মিস্ত্রী ভাইয়ের কথা এত খাঁটি লাগছিল ক্যান!"
+  },
+  {
+    "file": "audio/sfx-cng-auto-arrive.mp3",
+    "name": "cng-auto-arrive",
+    "prompt": "Yellow village CNG three-wheeler sputtering noisily and braking outside brick gate",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 82,
+    "afterText": "লজ্জায় বিদায় নিতে ঘুরছে আলমগীর, ঠিক তখনি দূর থিকা শোনা গেল ভটভট শব্দ!"
+  },
+  {
+    "file": "audio/sfx-comedy-horn-honk.mp3",
+    "name": "comedy-horn-honk",
+    "prompt": "Loud flashy rubber comedy horn honking twice proudly",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 82,
+    "afterText": "লজ্জায় বিদায় নিতে ঘুরছে আলমগীর, ঠিক তখনি দূর থিকা শোনা গেল ভটভট শব্দ!"
+  },
+  {
+    "file": "audio/sfx-mud-splat-fall.mp3",
+    "name": "mud-splat-fall",
+    "prompt": "Loud wet comical mud splat as fancy shoes slip and faceplants into black puddle",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 85,
+    "afterText": "নিচে না তাকাইয়াই বড় লাফ দিল মাসুম—আর তখনি ঘটল কেলেঙ্কারি!"
+  },
+  {
+    "file": "audio/sfx-comic-drum-roll.mp3",
+    "name": "comic-drum-roll",
+    "prompt": "Playful slapstick drum roll and cymbal crash after mud fall",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 85,
+    "afterText": "নিচে না তাকাইয়াই বড় লাফ দিল মাসুম—আর তখনি ঘটল কেলেঙ্কারি!"
+  },
+  {
+    "file": "audio/sfx-cng-zoom-off.mp3",
+    "name": "cng-zoom-off",
+    "prompt": "Angry yellow CNG auto-rickshaw revving harshly and speeding off down dirt road",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 99,
+    "afterText": "[groans] হুহ! ফকিরের বাড়িতে আসাই ভুল হইছে! ড্রাইভার, গাড়ি ঘোরাও!"
+  },
+  {
+    "file": "audio/sfx-ektara-flute-peace.mp3",
+    "name": "ektara-flute-peace",
+    "prompt": "Warm peaceful Bengali ektara and gentle flute melody in quiet sunlit courtyard",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 100,
+    "afterText": "ধোঁয়া উড়াইয়া কাদামাখা মাসুমকে নিয়া ছুইটা পালাল হলুদ সিএনজি!"
+  },
+  {
+    "file": "audio/sfx-shehnai-uplifting.mp3",
+    "name": "shehnai-uplifting",
+    "prompt": "Warm joyful Bengali wedding shehnai notes rising gently with emotional hope",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 111,
+    "afterText": "[calm] মা লতিফা... তুই কি এই খাঁটি সেগুন মিস্ত্রীর ঘরে সারা জীবনের সংসারের মাপ নিবি নি?"
+  },
+  {
+    "file": "audio/sfx-wedding-shehnai-finale.mp3",
+    "name": "wedding-shehnai-finale",
+    "prompt": "Joyful celebratory rural Bengali wedding shehnai and warm festive night ambience",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 117,
+    "afterText": "[softly] চাচা... এত সম্মান দিলেন! সারা জীবন নিজের কাজের মতোই মেয়েটারেও আগলাইয়া রাখমু!"
+  },
+  {
+    "file": "audio/sfx-bangles-chime.mp3",
+    "name": "bangles-chime",
+    "prompt": "Delicate glass wedding bangles chiming softly in quiet flower-decorated bridal room",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 120,
+    "afterText": "খোলা জানালা দিয়া ঘরে ঢুকতাছে কোমল জ্যোৎস্নার আলো।"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm joyful newlywed couple laughing lightly together in quiet moonlit room",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 129,
+    "afterText": "[laughs] হা হা হা! খাঁটি কথা কইছো বউ! আমার সেগুন কাঠও হার মানল তোমার কথার কাছে!"
+  }
+]

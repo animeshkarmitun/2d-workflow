@@ -1,0 +1,173 @@
+[
+  {
+    "file": "audio/sfx-evening-crickets-river.mp3",
+    "name": "evening-crickets-river",
+    "prompt": "Quiet riverside village dusk crickets and distant gentle river breeze",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-sewing-machine-night.mp3",
+    "name": "sewing-machine-night",
+    "prompt": "Gentle rhythmic manual sewing machine turning inside quiet rainy tin room",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 5,
+    "afterText": "[dramatic] [softly] যে মা নিজের বুকের ওমে তিন ছেলেকে মানুষ করলেন, শেষ বয়সে নিজেরই তৈরি ঘরে তাঁর থাকার হিসাব শুরু হলো কেন?"
+  },
+  {
+    "file": "audio/sfx-night-rain-tin.mp3",
+    "name": "night-rain-tin",
+    "prompt": "Steady monsoon rain pattering softly on village tin roof",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 5,
+    "afterText": "[dramatic] [softly] যে মা নিজের বুকের ওমে তিন ছেলেকে মানুষ করলেন, শেষ বয়সে নিজেরই তৈরি ঘরে তাঁর থাকার হিসাব শুরু হলো কেন?"
+  },
+  {
+    "file": "audio/sfx-rooster-morning.mp3",
+    "name": "rooster-morning",
+    "prompt": "Early village dawn rooster crowing and birds waking near riverside",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "[tender] [softly] এই তো সোনা, মা জাগনা আছি তো! ভয় নাই বাবা... কপালে জলপট্টি দিয়া দিতাছি, এখনি জ্বর কইমা যাইবো।"
+  },
+  {
+    "file": "audio/sfx-village-afternoon-birds.mp3",
+    "name": "village-afternoon-birds",
+    "prompt": "Warm afternoon village birds chirping and mango leaves rustling",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 12,
+    "afterText": "[warm] সেলাই, হাঁস-মুরগি আর ধান কাটার কাজে দিন-রাত এক করেছিলেন রহিমা—স্বপ্ন ছিল তিন ছেলে মানুষের মতো মানুষ হবে।"
+  },
+  {
+    "file": "audio/sfx-stamp-ink-paper.mp3",
+    "name": "stamp-ink-paper",
+    "prompt": "Soft rustle of legal land deed papers and thumbprint stamping",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 18,
+    "afterText": "[tender] [happy] তোরা মিলামিশা থাকলেই শান্তি রে বাবা। তয় এই পুরান টিনের বসতভিটাডা আমার নামেই থাক—বাপের স্মৃতি ছাইড়া যাইতে চাই না।"
+  },
+  {
+    "file": "audio/sfx-indoor-ceiling-fan.mp3",
+    "name": "indoor-ceiling-fan",
+    "prompt": "Low steady hum of ceiling fan in afternoon house",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 19,
+    "afterText": "[sad] দলিলে টিপসই পড়ে গেল, আর সেই কাগজের দাগের সঙ্গে সঙ্গেই যেন বদলাতে শুরু করল ঘরের ভেতরের বাতাস।"
+  },
+  {
+    "file": "audio/sfx-spoon-plate-clink.mp3",
+    "name": "spoon-plate-clink",
+    "prompt": "Quiet metallic spoon touching aluminum rice plate in silent room",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 25,
+    "afterText": "[sighs] [tense] বুঝি তো মিতু, সামনের সপ্তাহে বাড়ি গিয়াই ভাইদের সাথে কথা বলমু।"
+  },
+  {
+    "file": "audio/sfx-distant-family-chatter.mp3",
+    "name": "distant-family-chatter",
+    "prompt": "Muffled cheerful dinner party chatter and clinking dishes from next room",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 26,
+    "afterText": "[sad] [whispers] আমার জন্যই তো ওগো সংসারে এত অশান্তি... থাক, কেউ না ডাকলে নিজেরটুকু চুপচাপ খাইয়া নেওয়াই ভালো।"
+  },
+  {
+    "file": "audio/sfx-night-crickets-quiet.mp3",
+    "name": "night-crickets-quiet",
+    "prompt": "Quiet village evening crickets after dusk",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 29,
+    "afterText": "[sad] [warm] হায় খোদা! বেলা তিনটা বাজে! এই নেন, গরম ভাত আর ডাল আনছি—একটু মুখে দেন তো!"
+  },
+  {
+    "file": "audio/sfx-clay-stove-crackle.mp3",
+    "name": "clay-stove-crackle",
+    "prompt": "Soft wood-fire crackling in clay earthen stove outside rural tin hut",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 34,
+    "afterText": "[calm] হুঁ, ঠিকই। এক মাস কইরা ভাগ করলে কারও ওপর চাপ পড়বো না।"
+  },
+  {
+    "file": "audio/sfx-old-woman-cough.mp3",
+    "name": "old-woman-cough",
+    "prompt": "Soft tired dry cough of elderly woman inside quiet clinic",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 43,
+    "afterText": "[sad] মায়ের সামনে হাসিমুখ রাখলেও রুবেলের বুকের ভেতর তখন একটা কথাই ঘুরপাক খাচ্ছিল—সামনের মাসে কাজ না পেলে মায়ের ওষুধ আনবে কোথা থেকে?"
+  },
+  {
+    "file": "audio/sfx-pen-paper-write.mp3",
+    "name": "pen-paper-write",
+    "prompt": "Fountain pen scratching briskly on prescription pad",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 43,
+    "afterText": "[sad] মায়ের সামনে হাসিমুখ রাখলেও রুবেলের বুকের ভেতর তখন একটা কথাই ঘুরপাক খাচ্ছিল—সামনের মাসে কাজ না পেলে মায়ের ওষুধ আনবে কোথা থেকে?"
+  },
+  {
+    "file": "audio/sfx-keypad-phone-dial.mp3",
+    "name": "keypad-phone-dial",
+    "prompt": "Classic button phone dialing tones and ringing earpieces",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 45,
+    "afterText": "[worried] জী ডাক্তার সাব, আমি চেষ্টা করমু... ভাইগো একটু ফোন দিয়া দেখি।"
+  },
+  {
+    "file": "audio/sfx-village-market-distant.mp3",
+    "name": "village-market-distant",
+    "prompt": "Faint distant rural market murmur and bicycle bell",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 55,
+    "afterText": "[sincere] [calm] তয় ভাই, এক কথায় থাইকেন কিন্তু—আমার একার রোজগারে মায়ের সব ওষুধ টানা কঠিন হইয়া যাইবো।"
+  },
+  {
+    "file": "audio/sfx-kids-laughing-distant.mp3",
+    "name": "kids-laughing-distant",
+    "prompt": "Distant joyful rural children laughing and playing in open field",
+    "durationSeconds": 10,
+    "loop": true,
+    "lineIndex": 56,
+    "afterText": "[warm] [softly] রূপা, মা'র তো জ্বরের পর মুখে রুচি নাই—এই কই মাছটা একটু ঝোল কইরা দিও তো!"
+  },
+  {
+    "file": "audio/sfx-roof-drip-bucket.mp3",
+    "name": "roof-drip-bucket",
+    "prompt": "Slow water drops dripping from leaking tin roof into metal pot",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 58,
+    "afterText": "[sad] [whispers] বুড়া বয়সে মানুষের তো দামি শাড়ি লাগে না, দালান-কোঠাও লাগে না... খালি একটু সময়, আর আপনজনের ডাকেই মনডা ভইরা যায় রে..."
+  },
+  {
+    "file": "audio/sfx-hammer-wood-repair.mp3",
+    "name": "hammer-wood-repair",
+    "prompt": "Warm rhythmic light carpenter hammer tapping tin roof nails cleanly",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 60,
+    "afterText": "[sad] [calm] কইয়া লাভ কী বড় ভাই? দুই মাস ধইরা তো দু'জনেরই সময় নাই... যা পারছি নিজের হাতেই সামলাইছি।"
+  },
+  {
+    "file": "audio/sfx-morning-birds-hope.mp3",
+    "name": "morning-birds-hope",
+    "prompt": "Bright joyful morning birds chirping across sunny village courtyard",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 60,
+    "afterText": "[sad] [calm] কইয়া লাভ কী বড় ভাই? দুই মাস ধইরা তো দু'জনেরই সময় নাই... যা পারছি নিজের হাতেই সামলাইছি।"
+  }
+]

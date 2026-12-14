@@ -1,0 +1,515 @@
+[
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Quiet twilight rural village brick lane crickets chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-dog-bark-fierce.mp3",
+    "name": "dog-bark-fierce",
+    "prompt": "Fierce angry black dog barking and snarling aggressively",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-heavy-panting.mp3",
+    "name": "heavy-panting",
+    "prompt": "Child breathing fast and panting while running in terror",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": "[panicking] [crying] মা গোওও—! বাবাআআ—! বাঁচাও গো কেউ! এই পাগলা কালো কুকুরটা আমার পেছনে ধাওয়া করছে!"
+  },
+  {
+    "file": "audio/sfx-dog-bark-fierce.mp3",
+    "name": "dog-bark-fierce",
+    "prompt": "dog-bark-fierce",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 2,
+    "afterText": "[fearful] [crying] মা গো... বাবা... হাঁটু ছিলে গেছে, পা নাড়াতে পারছি না! কেউ কি নেই এই গলিতে?! কুকুরটা তো দাঁত খিঁচিয়ে মুখ থেকে লালা ঝরিয়ে একদম বুকের ওপর ঝাঁপিয়ে পড়ছে গো!"
+  },
+  {
+    "file": "audio/sfx-shock-sting.mp3",
+    "name": "shock-sting",
+    "prompt": "Sudden sharp dramatic orchestral shock sting",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[fearful] [crying] মা গো... বাবা... হাঁটু ছিলে গেছে, পা নাড়াতে পারছি না! কেউ কি নেই এই গলিতে?! কুকুরটা তো দাঁত খিঁচিয়ে মুখ থেকে লালা ঝরিয়ে একদম বুকের ওপর ঝাঁপিয়ে পড়ছে গো!"
+  },
+  {
+    "file": "audio/sfx-cat-hiss-fierce.mp3",
+    "name": "cat-hiss-fierce",
+    "prompt": "Fierce protective cat hissing and spitting angrily in battle",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[fearful] [crying] মা গো... বাবা... হাঁটু ছিলে গেছে, পা নাড়াতে পারছি না! কেউ কি নেই এই গলিতে?! কুকুরটা তো দাঁত খিঁচিয়ে মুখ থেকে লালা ঝরিয়ে একদম বুকের ওপর ঝাঁপিয়ে পড়ছে গো!"
+  },
+  {
+    "file": "audio/sfx-heartbeat-thump.mp3",
+    "name": "heartbeat-thump",
+    "prompt": "Slow heavy dramatic heartbeat pulse in silence",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[fearful] [crying] মা গো... বাবা... হাঁটু ছিলে গেছে, পা নাড়াতে পারছি না! কেউ কি নেই এই গলিতে?! কুকুরটা তো দাঁত খিঁচিয়ে মুখ থেকে লালা ঝরিয়ে একদম বুকের ওপর ঝাঁপিয়ে পড়ছে গো!"
+  },
+  {
+    "file": "audio/sfx-drizzle-night-soft.mp3",
+    "name": "drizzle-night-soft",
+    "prompt": "Soft afternoon monsoon rain drizzling on leaves",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 5,
+    "afterText": "[sad] [calm] সারা শরীরের লোম তার সজারুর কাঁটার মতো খাড়া, চোখ দুটো আগুনের মতো জ্বলছে! মাত্র ছয় মাস আগে যে পুঁচকে বিড়ালটাকে এই বাড়ি থেকে তাড়িয়ে দেওয়ার জন্য পুরো পরিবার এক হয়েছিল, আজ সেই ছোট্ট প্রাণটাই নিজের জীবন বাজি রেখে আমাদের কলিজার টুকরোকে বাঁচাতে ঝাঁপিয়ে পড়েছে! কোনো মানুষ যা করার সাহস পায়নি, এক মুঠো সমান সেই প্রাণীটাই আজ তা করে দেখাল। আমাদের এই গল্পের শুরুটা হয়েছিল ছয় মাস আগের এক বৃষ্টির বিকেলে।"
+  },
+  {
+    "file": "audio/sfx-kitten-meow-sad.mp3",
+    "name": "kitten-meow-sad",
+    "prompt": "Pathetic tiny shivering kitten meowing softly in the rain",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 6,
+    "afterText": "[warm] ছয় মাস আগে। শ্রাবণের এক টিপটিপ বৃষ্টির বিকেল—রঙিন ছাতা মাথায় দিয়ে স্কুল থেকে একলা বাড়ি ফিরছিল রিমি।"
+  },
+  {
+    "file": "audio/sfx-kitten-meow-sad.mp3",
+    "name": "kitten-meow-sad",
+    "prompt": "kitten-meow-sad",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "[tender] [sad] আহা রে! এ তো একদম আধহাত ছোট্ট একটা বিড়ালছানা! পুরা কাদায় মাখামাখি হয়ে বৃষ্টির পানিতে থরথর করে কাঁপছে! তোর কি খুব শীত লাগছে সোনা? তোর মা কোথায়? এই বৃষ্টির মধ্যে তুই একা একা ভিজছিস কেন? আয়, ভয় পাস না—আমার ফ্রকের আঁচলে আয়, আমি ছাতা ধরে তোকে আমাদের বাড়ি নিয়ে যাব।"
+  },
+  {
+    "file": "audio/sfx-footsteps-rain.mp3",
+    "name": "footsteps-rain",
+    "prompt": "Child footsteps splashing softly through courtyard rain puddles",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 8,
+    "afterText": "[tender] [sad] আহা রে! এ তো একদম আধহাত ছোট্ট একটা বিড়ালছানা! পুরা কাদায় মাখামাখি হয়ে বৃষ্টির পানিতে থরথর করে কাঁপছে! তোর কি খুব শীত লাগছে সোনা? তোর মা কোথায়? এই বৃষ্টির মধ্যে তুই একা একা ভিজছিস কেন? আয়, ভয় পাস না—আমার ফ্রকের আঁচলে আয়, আমি ছাতা ধরে তোকে আমাদের বাড়ি নিয়ে যাব।"
+  },
+  {
+    "file": "audio/sfx-stick-drop.mp3",
+    "name": "stick-drop",
+    "prompt": "Wooden mop handle dropping onto stone floor",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 8,
+    "afterText": "[angry] [shouts] রিমি! দাঁড়া ওখানে! এক পা-ও ভেতরে আসবি না! মাত্র আধঘণ্টা ধরে বারান্দাটা মুছে ঝকঝকে করলাম—আর তুই ওটা কী এনেছিস তোর কোলে?! রাস্তার নোংরা, কাদামাখা বিড়াল! এই মুহূর্তে ওটাকে বাইরে রেখে আয়! আমার সদ্য মোছা ঝকঝকে ঘর সব কাদায় ভরিয়ে দিলি!"
+  },
+  {
+    "file": "audio/sfx-betel-crunch.mp3",
+    "name": "betel-crunch",
+    "prompt": "Elderly woman chewing betel leaf paan softly",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 11,
+    "afterText": "[warm] [amused] আরে থাক না বউমা, অবলা জীব! বৃষ্টির দিনে আশ্রয় খুঁজতে আসছে। তাড়িয়ে দিলে পাপ হবে। দেখো তো কেমন ভেজা পাখির মতো গোল গোল চোখ করে মুখের দিকে চেয়ে আছে! একটু ভাত-মাছের কাঁটা খাবে, এক কোণে চুপচাপ পড়ে থাকবে।"
+  },
+  {
+    "file": "audio/sfx-balcony-rain-gust.mp3",
+    "name": "balcony-rain-gust",
+    "prompt": "balcony-rain-gust",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 14,
+    "afterText": "[calm] [sighs] কী ব্যাপার, বাড়ির উঠানে এত শোরগোল কিসের? মিতা, এই ভেজা বেড়ালছানা আবার কোত্থেকে এল? আমার স্কুলের পরীক্ষার খাতা আর টেবিলের কাগজপত্রের আশেপাশে যেন ভুলেও না যায়!"
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Warm daytime rural Bangladesh courtyard birds chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 16,
+    "afterText": "[chuckles] [warm] আরে বাবা অনির্বাণ, একরত্তি ছানা—ও আর কী এমন ক্ষতি করবে! আজকে রাতটা চটের বস্তার ওপর থাকুক না, রোদ উঠলে দেখা যাবে।"
+  },
+  {
+    "file": "audio/sfx-tea-slurp.mp3",
+    "name": "tea-slurp",
+    "prompt": "Man sipping hot morning tea peacefully",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 17,
+    "afterText": "[calm] আহা, সকালের চায়ের কাপে চুমুক দিয়ে তাজা খবরের কাগজটা পড়া দারুণ শান্তি... আজ দেখি কী খবর বেরোল—"
+  },
+  {
+    "file": "audio/sfx-newspaper-tear.mp3",
+    "name": "newspaper-tear",
+    "prompt": "Crisp paper newspaper ripping and bursting open loudly",
+    "durationSeconds": 1.4,
+    "loop": false,
+    "lineIndex": 18,
+    "afterText": "[calm] আহা, সকালের চায়ের কাপে চুমুক দিয়ে তাজা খবরের কাগজটা পড়া দারুণ শান্তি... আজ দেখি কী খবর বেরোল—"
+  },
+  {
+    "file": "audio/sfx-comic-boing.mp3",
+    "name": "comic-boing",
+    "prompt": "Playful cartoon spring boing sound",
+    "durationSeconds": 1,
+    "loop": false,
+    "lineIndex": 18,
+    "afterText": "[calm] আহা, সকালের চায়ের কাপে চুমুক দিয়ে তাজা খবরের কাগজটা পড়া দারুণ শান্তি... আজ দেখি কী খবর বেরোল—"
+  },
+  {
+    "file": "audio/sfx-cup-splash.mp3",
+    "name": "cup-splash",
+    "prompt": "Hot tea spilling from porcelain cup onto table",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 18,
+    "afterText": "[calm] আহা, সকালের চায়ের কাপে চুমুক দিয়ে তাজা খবরের কাগজটা পড়া দারুণ শান্তি... আজ দেখি কী খবর বেরোল—"
+  },
+  {
+    "file": "audio/sfx-stove-crackle.mp3",
+    "name": "stove-crackle",
+    "prompt": "Clay kitchen stove crackling softly while frying fish",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 21,
+    "afterText": "[warm] যাক, দুপুরের অতিথির জন্য চার পিস বড় রুই মাছ ভালো করে ভেজে ঢাকনা দিয়ে রাখলাম। ওই বাটিটা নিয়ে একটু পেছনের কলপাড় থেকে হাত ধুয়ে আসি।"
+  },
+  {
+    "file": "audio/sfx-comedy-tiptoe-sneak.mp3",
+    "name": "comedy-tiptoe-sneak",
+    "prompt": "Sneaky cartoon tiptoe footsteps creeping softly",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 22,
+    "afterText": "[warm] যাক, দুপুরের অতিথির জন্য চার পিস বড় রুই মাছ ভালো করে ভেজে ঢাকনা দিয়ে রাখলাম। ওই বাটিটা নিয়ে একটু পেছনের কলপাড় থেকে হাত ধুয়ে আসি।"
+  },
+  {
+    "file": "audio/sfx-pot-lid-clatter.mp3",
+    "name": "pot-lid-clatter",
+    "prompt": "Aluminum kitchen cooking pot lid clattering noisily onto floor",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 22,
+    "afterText": "[warm] যাক, দুপুরের অতিথির জন্য চার পিস বড় রুই মাছ ভালো করে ভেজে ঢাকনা দিয়ে রাখলাম। ওই বাটিটা নিয়ে একটু পেছনের কলপাড় থেকে হাত ধুয়ে আসি।"
+  },
+  {
+    "file": "audio/sfx-comic-whistle-flute.mp3",
+    "name": "comic-whistle-flute",
+    "prompt": "Fast comic slide whistle escaping sound",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 22,
+    "afterText": "[warm] যাক, দুপুরের অতিথির জন্য চার পিস বড় রুই মাছ ভালো করে ভেজে ঢাকনা দিয়ে রাখলাম। ওই বাটিটা নিয়ে একটু পেছনের কলপাড় থেকে হাত ধুয়ে আসি।"
+  },
+  {
+    "file": "audio/sfx-mud-squelch.mp3",
+    "name": "mud-squelch",
+    "prompt": "Wet muddy paws squelching softly onto clean white cloth",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 25,
+    "afterText": "[angry] মা, আপনার খালি হাসি পায়! সকাল থেকে কোমর ভেঙে কাপড় কেচে, এখন আমার প্রিয় ধবধবে সাদা শাড়িটা উঠানের তারে শুকাতে দিলাম..."
+  },
+  {
+    "file": "audio/sfx-comic-twang.mp3",
+    "name": "comic-twang",
+    "prompt": "Cartoon jaw harp comic boing twang",
+    "durationSeconds": 1,
+    "loop": false,
+    "lineIndex": 25,
+    "afterText": "[angry] মা, আপনার খালি হাসি পায়! সকাল থেকে কোমর ভেঙে কাপড় কেচে, এখন আমার প্রিয় ধবধবে সাদা শাড়িটা উঠানের তারে শুকাতে দিলাম..."
+  },
+  {
+    "file": "audio/sfx-afternoon-village-breeze.mp3",
+    "name": "afternoon-village-breeze",
+    "prompt": "Lonely wind rustling through tall bamboo grove",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 28,
+    "afterText": "[angry] [sighs] মায়া করতে গিয়ে আমার পুরো সংসার তছনছ হয়ে যাচ্ছে মা! আজ আমি কারো কথা শুনব না। অনির্বাণ, রিমিকে আমি বুঝিয়ে বলব ও নিজেই চলে গেছে।"
+  },
+  {
+    "file": "audio/sfx-thunder-distant.mp3",
+    "name": "thunder-distant",
+    "prompt": "Low distant monsoon thunder rumbling across dark sky",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 28,
+    "afterText": "[angry] [sighs] মায়া করতে গিয়ে আমার পুরো সংসার তছনছ হয়ে যাচ্ছে মা! আজ আমি কারো কথা শুনব না। অনির্বাণ, রিমিকে আমি বুঝিয়ে বলব ও নিজেই চলে গেছে।"
+  },
+  {
+    "file": "audio/sfx-dry-sal-leaves-steps.mp3",
+    "name": "dry-sal-leaves-steps",
+    "prompt": "Footsteps crunching on dry bamboo leaves",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 29,
+    "afterText": "[sad] [softly] যা, এখানেই থাক। তোর জায়গা আমাদের বাড়িতে না। অনেক জ্বালিয়েছিস! এখানে অনেক মানুষ চলাচল করে, বাজার আছে, ভাতের হোটেল আছে—কেউ না কেউ তোকে ঠিকই নিয়ে যাবে, ভালোই থাকবি।"
+  },
+  {
+    "file": "audio/sfx-kitten-meow-sad.mp3",
+    "name": "kitten-meow-sad",
+    "prompt": "Pathetic tiny shivering kitten meowing softly in the rain",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 30,
+    "afterText": "[sad] [softly] যা, এখানেই থাক। তোর জায়গা আমাদের বাড়িতে না। অনেক জ্বালিয়েছিস! এখানে অনেক মানুষ চলাচল করে, বাজার আছে, ভাতের হোটেল আছে—কেউ না কেউ তোকে ঠিকই নিয়ে যাবে, ভালোই থাকবি।"
+  },
+  {
+    "file": "audio/sfx-kitten-meow-sad.mp3",
+    "name": "kitten-meow-sad",
+    "prompt": "kitten-meow-sad",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "[softly] নিজের নরম মনটাকে পাথর করে দ্রুত পায়ে বাড়ির দিকে হাঁটা শুরু করলেন মিতা। কাঠের সাঁকো পার হয়ে কয়েক কদম এগোতেই, পেছন থেকে বাতাস চিরে ভেসে এলো এক করুণ, বুকফাটা ডাক।"
+  },
+  {
+    "file": "audio/sfx-sudden-rain-thunder.mp3",
+    "name": "sudden-rain-thunder",
+    "prompt": "Sudden loud thunderclap followed by heavy pouring rain",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "[softly] নিজের নরম মনটাকে পাথর করে দ্রুত পায়ে বাড়ির দিকে হাঁটা শুরু করলেন মিতা। কাঠের সাঁকো পার হয়ে কয়েক কদম এগোতেই, পেছন থেকে বাতাস চিরে ভেসে এলো এক করুণ, বুকফাটা ডাক।"
+  },
+  {
+    "file": "audio/sfx-heavy-monsoon-rain.mp3",
+    "name": "heavy-monsoon-rain",
+    "prompt": "Heavy monsoon downpour splashing over bamboo leaves",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 32,
+    "afterText": "[softly] নিজের নরম মনটাকে পাথর করে দ্রুত পায়ে বাড়ির দিকে হাঁটা শুরু করলেন মিতা। কাঠের সাঁকো পার হয়ে কয়েক কদম এগোতেই, পেছন থেকে বাতাস চিরে ভেসে এলো এক করুণ, বুকফাটা ডাক।"
+  },
+  {
+    "file": "audio/sfx-kitten-meow-sad.mp3",
+    "name": "kitten-meow-sad",
+    "prompt": "kitten-meow-sad",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 33,
+    "afterText": "[shocked] [sad] হায় ঈশ্বর... কী ঝড়-বৃষ্টি নামল রে! আকাশ ভেঙে পানি পড়ছে! ওই একরত্তি ছানাটা তো সাঁকোর কিনারায় বসে একদম ভিজে চুপসে যাচ্ছে! না মিতা, ফিরে তাকাব না... শক্ত হও, ফিরে তাকালে আর বাড়ি যেতে পারবে না..."
+  },
+  {
+    "file": "audio/sfx-footsteps-rain.mp3",
+    "name": "footsteps-rain",
+    "prompt": "footsteps-rain",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 34,
+    "afterText": "[crying] [softly] হায় ঈশ্বর... এ আমি কী করতে যাচ্ছি! ও তো অবুঝ শিশু! রিমির মতোই তো ও আমাকে মা ভেবে পিছু ডাকছে! ওই বড় বড় ছলছলে চোখে কী করুণ চাউনি... বৃষ্টিতে ভিজে থরথর করে কাঁপছে, তবুও এক পা-ও নড়ছে না! এই অন্ধকার রাতে ও কোথায় যাবে?!"
+  },
+  {
+    "file": "audio/sfx-gamcha-wipe.mp3",
+    "name": "gamcha-wipe",
+    "prompt": "Soft cotton towel gently rubbing and drying fur",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 36,
+    "afterText": "[tender] [joyful] এই যে আমার লক্ষ্মী সোনা, একদম ভয় পাবি না... গামছা দিয়ে সুন্দর করে মাথা-গা মুছিয়ে দিলাম। দ্যাখ তো, এখন কেমন তুলতুলে নরম আর সুন্দর হয়ে গেছিস!"
+  },
+  {
+    "file": "audio/sfx-cat-purr-happy.mp3",
+    "name": "cat-purr-happy",
+    "prompt": "Warm gentle happy kitten purring softly",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 39,
+    "afterText": "[excited] [joyful] মা! দেখো ও কেমন সুন্দর হয়ে গেছে! জানো, আজ থেকে আমি ওর নাম রেখেছি 'মিনি'! মিনি, এই দেখ তোর জন্য মা গরম দুধ এনেছে! কেমন লাগল নামটা, বল তো?"
+  },
+  {
+    "file": "audio/sfx-cat-purr-happy.mp3",
+    "name": "cat-purr-happy",
+    "prompt": "cat-purr-happy",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 40,
+    "afterText": "[warm] [chuckles] নামটা তো বেশ মিষ্টি হয়েছে মা! তবে মিনি সাহেব, আজ এখানে বসে একটা পাকা চুক্তি কিন্তু করতেই হবে—বাটি ভরে গরম দুধ খাও সবই মঞ্জুর... কিন্তু আমার সকালের খবরের কাগজটা যেন আর ছেঁড়া না হয়, কেমন?"
+  },
+  {
+    "file": "audio/sfx-betel-crunch.mp3",
+    "name": "betel-crunch",
+    "prompt": "betel-crunch",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 41,
+    "afterText": "[warm] [amused] আমি কি আর সাধে প্রথম দিন বলেছিলাম রে! দ্যাখ না, আমি পান খাওয়ার সময় কেমন কোলের পাশে বসে আমার পানের বাটা পাহারা দেয়! পুরো ঘর হাসিতে ভরিয়ে রেখেছে আমার নবাবজাদি!"
+  },
+  {
+    "file": "audio/sfx-rat-squeak.mp3",
+    "name": "rat-squeak",
+    "prompt": "Quick startled rat squeaking and scurrying across kitchen floor",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 43,
+    "afterText": "[warm] পরের কয়েক মাসে মিনি পুরো বাড়ির চোখের মণি হয়ে উঠলো—রিমির খেলার সাথী, ঠাম্মার পান খাওয়ার সঙ্গী। আর এক গভীর রাতে রান্নাঘরের অন্ধকারে ঘটল এক মজার কাণ্ড!"
+  },
+  {
+    "file": "audio/sfx-pot-lid-clatter.mp3",
+    "name": "pot-lid-clatter",
+    "prompt": "pot-lid-clatter",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 43,
+    "afterText": "[warm] পরের কয়েক মাসে মিনি পুরো বাড়ির চোখের মণি হয়ে উঠলো—রিমির খেলার সাথী, ঠাম্মার পান খাওয়ার সঙ্গী। আর এক গভীর রাতে রান্নাঘরের অন্ধকারে ঘটল এক মজার কাণ্ড!"
+  },
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Quiet twilight rural village brick lane crickets chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 44,
+    "afterText": "[joyful] [excited] বাপ রে বাপ, এত বড় একটা ইঁদুর ঢুকেছিল রান্নাঘরে! আর আমার মিনি এক নিমেষে ধাওয়া করে সেটিকে বাড়িছাড়া করে দিলো! বাহ আমার লক্ষ্মী মিনি! তুই তো দেখছি আমার রান্নাঘরের আসল পাহারাদার হয়ে গেছিস! নে, তোর জন্য আলাদা বাটিতে তাজা ভাজা মাছ!"
+  },
+  {
+    "file": "audio/sfx-dog-bark-fierce.mp3",
+    "name": "dog-bark-fierce",
+    "prompt": "dog-bark-fierce",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 45,
+    "afterText": "[dramatic] ছয় মাস পর। আবার ফিরে আসে দৃশ্য একের সেই গোধূলির নির্জন গলি। রিমি বিকেলে পাড়ার দোকান থেকে চকলেট কিনে বাড়ি ফিরছিল, আর বাড়ির গেট থেকে নিঃশব্দে, ছায়ার মতো মেয়েটার পিছু নিয়ে বেরিয়ে এসেছিল এখন অনেকটা বড় হয়ে ওঠা মিনি।"
+  },
+  {
+    "file": "audio/sfx-heavy-panting.mp3",
+    "name": "heavy-panting",
+    "prompt": "heavy-panting",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 45,
+    "afterText": "[panicking] [crying] মা গোওও—! বাবাআআ—! বাঁচাও! ওই ঝোপের আড়াল থেকে বিশাল পাগলা কালো কুকুরটা বেরিয়ে এসেছে! আমার পথ আটকাচ্ছে গো!"
+  },
+  {
+    "file": "audio/sfx-shock-sting.mp3",
+    "name": "shock-sting",
+    "prompt": "shock-sting",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 47,
+    "afterText": "[urgent] পায়ে হোঁচট খেয়ে ধপাস করে মাটিতে পড়ে গেল রিমি! হিংস্র কুকুরটা রিমির গলায় কামড় বসানোর ঠিক এক সেকেন্ড আগে—ছোট্ট মিনি বিদ্যুৎগতিতে শূন্যে লাফিয়ে কুকুরটির নাক ও চোখের ওপর তীক্ষ্ণ নখ বসিয়ে দিলো!"
+  },
+  {
+    "file": "audio/sfx-cat-hiss-fierce.mp3",
+    "name": "cat-hiss-fierce",
+    "prompt": "cat-hiss-fierce",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 47,
+    "afterText": "[urgent] পায়ে হোঁচট খেয়ে ধপাস করে মাটিতে পড়ে গেল রিমি! হিংস্র কুকুরটা রিমির গলায় কামড় বসানোর ঠিক এক সেকেন্ড আগে—ছোট্ট মিনি বিদ্যুৎগতিতে শূন্যে লাফিয়ে কুকুরটির নাক ও চোখের ওপর তীক্ষ্ণ নখ বসিয়ে দিলো!"
+  },
+  {
+    "file": "audio/sfx-cat-hiss-fierce.mp3",
+    "name": "cat-hiss-fierce",
+    "prompt": "cat-hiss-fierce",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 48,
+    "afterText": "[shocked] [crying] মিনি! মিনি সাবধান! ও তোমাকে কামড়ে দেবে গো! সরে যাও মিনি!"
+  },
+  {
+    "file": "audio/sfx-dog-bark-fierce.mp3",
+    "name": "dog-bark-fierce",
+    "prompt": "dog-bark-fierce",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 48,
+    "afterText": "[shocked] [crying] মিনি! মিনি সাবধান! ও তোমাকে কামড়ে দেবে গো! সরে যাও মিনি!"
+  },
+  {
+    "file": "audio/sfx-heavy-impact-thud.mp3",
+    "name": "heavy-impact-thud",
+    "prompt": "Heavy tense body slam thud on brick lane",
+    "durationSeconds": 1,
+    "loop": false,
+    "lineIndex": 48,
+    "afterText": "[shocked] [crying] মিনি! মিনি সাবধান! ও তোমাকে কামড়ে দেবে গো! সরে যাও মিনি!"
+  },
+  {
+    "file": "audio/sfx-cat-hiss-fierce.mp3",
+    "name": "cat-hiss-fierce",
+    "prompt": "cat-hiss-fierce",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 49,
+    "afterText": "[dramatic] কুকুরটি প্রচণ্ড ঝাঁকি দিয়ে মিনিকে মাটিতে আছাড় মারলো! মিনি ব্যথায় কুঁকড়ে গেলেও এক মুহূর্ত দেরি না করে আবার উঠে দাঁড়ালো এবং রিমির ঠিক সামনে বুক চিতিয়ে ঢাল হয়ে দাঁড়ালো! পিঠ থেকে হালকা রক্ত ঝরছে, তবুও সে এক পা-ও পিছু হটছে না! মিনির এই অদম্য সাহস আর জ্বলন্ত চোখ দেখে বিশাল কুকুরটি ভয় পেয়ে লেজ গুটিয়ে চিৎকার করতে করতে পালিয়ে গেল!"
+  },
+  {
+    "file": "audio/sfx-dog-yelp-flee.mp3",
+    "name": "dog-yelp-flee",
+    "prompt": "Scared large dog yelping in pain and whimpering as it runs away",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 49,
+    "afterText": "[dramatic] কুকুরটি প্রচণ্ড ঝাঁকি দিয়ে মিনিকে মাটিতে আছাড় মারলো! মিনি ব্যথায় কুঁকড়ে গেলেও এক মুহূর্ত দেরি না করে আবার উঠে দাঁড়ালো এবং রিমির ঠিক সামনে বুক চিতিয়ে ঢাল হয়ে দাঁড়ালো! পিঠ থেকে হালকা রক্ত ঝরছে, তবুও সে এক পা-ও পিছু হটছে না! মিনির এই অদম্য সাহস আর জ্বলন্ত চোখ দেখে বিশাল কুকুরটি ভয় পেয়ে লেজ গুটিয়ে চিৎকার করতে করতে পালিয়ে গেল!"
+  },
+  {
+    "file": "audio/sfx-dry-sal-leaves-steps.mp3",
+    "name": "dry-sal-leaves-steps",
+    "prompt": "dry-sal-leaves-steps",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 50,
+    "afterText": "[panicking] [urgent] রিমি! রিমি মা আমার! কোথায় তুই?! কী হয়েছে রতন কাকা, পাগলা কুকুরটা কোথায় গেল?!"
+  },
+  {
+    "file": "audio/sfx-crying-sob.mp3",
+    "name": "crying-sob",
+    "prompt": "Soft heartbroken sobbing at dusk",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "[crying] [tender] মিনি... ও আমার সোনা মিনি! তোমার পিঠে রক্ত পড়ছে গো! তুমি আমার জন্য ওই রাক্ষস কুকুরটার সামনে গেলে কেন?! আমার খুব ভয় করছিল মিনি..."
+  },
+  {
+    "file": "audio/sfx-morning-birds.mp3",
+    "name": "morning-birds",
+    "prompt": "Cheerful golden sunrise village birds chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 56,
+    "afterText": "[crying] [warm] অবলা প্রাণী যে একটুখানি ভালোবাসার দাম নিজের জীবন দিয়ে শোধ করে, তা আজ নিজের চোখে দেখলাম রে! আমার বুকটা গর্বে ভরে গেল!"
+  },
+  {
+    "file": "audio/sfx-bell-jingle.mp3",
+    "name": "bell-jingle",
+    "prompt": "Tiny golden collar bell jingling brightly",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 57,
+    "afterText": "[warm] দুই সপ্তাহ পর, ঝলমলে ছুটির দিনের সকাল। উঠানে সুন্দর চেয়ার পাতা হয়েছে পারিবারিক ছবি তোলার জন্য। মিনির পিঠের চোট পুরোপুরি সেরে গেছে, শরীর আগের চেয়েও উজ্জ্বল। গলায় বাঁধা একটি সুন্দর লাল রঙের রিবন আর ছোট্ট সোনালি ঘণ্টি!"
+  },
+  {
+    "file": "audio/sfx-bell-jingle.mp3",
+    "name": "bell-jingle",
+    "prompt": "bell-jingle",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 59,
+    "afterText": "[joyful] [tender] এই যে আসছে আমাদের হিরো! আজ মিনির জায়গা সবার ঠিক মাঝখানে—রিমির কোলের পাশের উঁচু আসনে!"
+  },
+  {
+    "file": "audio/sfx-cat-meow-proud.mp3",
+    "name": "cat-meow-proud",
+    "prompt": "Cheerful proud cute cat meowing once happily",
+    "durationSeconds": 1.4,
+    "loop": false,
+    "lineIndex": 60,
+    "afterText": "[joyful] [tender] এই যে আসছে আমাদের হিরো! আজ মিনির জায়গা সবার ঠিক মাঝখানে—রিমির কোলের পাশের উঁচু আসনে!"
+  },
+  {
+    "file": "audio/sfx-camera-shutter.mp3",
+    "name": "camera-shutter",
+    "prompt": "Vintage DSLR camera shutter click and flash pop",
+    "durationSeconds": 1.2,
+    "loop": false,
+    "lineIndex": 62,
+    "afterText": "[joyful] [excited] সবাই বলো—চিজ... মিনিইই!"
+  }
+]

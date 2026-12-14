@@ -1,0 +1,236 @@
+[
+  {
+    "file": "audio/sfx-construction-site-ambience.mp3",
+    "name": "construction-site-ambience",
+    "prompt": "Distant heavy construction site ambience with metallic clanks, crane hum, and hot dry wind",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-metal-drill-cut.mp3",
+    "name": "metal-drill-cut",
+    "prompt": "Harsh electric metal grinder and heavy concrete drill buzzing loudly at construction site",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-heavy-panting.mp3",
+    "name": "heavy-panting",
+    "prompt": "Exhausted young male construction worker panting heavily under scorching heat",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 1,
+    "afterText": "অচিন পরবাসের চড়া দুপুর। মাথার ওপর গনগনে সাদাটে সূর্য, বাতাসে ধুলোর ঘূর্ণি। কাঁচ ও স্টিলের পেল্লায় ভবনের সিঁড়ি বেয়ে লোহার ভারী খাঁচা কাঁধে তুলছে ছাব্বিশ বছরের সুমন—বুট জুতার তলা ক্ষইয়া গেছে, ঘামে ভেজা পিঠ রোদে পুইড়া তামাটে।"
+  },
+  {
+    "file": "audio/sfx-metal-clank-drop.mp3",
+    "name": "metal-clank-drop",
+    "prompt": "Heavy iron rebar bundle dropping onto dusty concrete floor with metallic rattle",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "ঝনঝন শব্দে রডের খাঁচা মাটিতে নামাইয়া স্ক্যাফোল্ডিংয়ের ছায়ায় ঢইলা পড়ল সুমন।"
+  },
+  {
+    "file": "audio/sfx-plastic-bottle-squeeze.mp3",
+    "name": "plastic-bottle-squeeze",
+    "prompt": "Crinkling thin plastic water bottle squeezed in dry dusty hands",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "ঝনঝন শব্দে রডের খাঁচা মাটিতে নামাইয়া স্ক্যাফোল্ডিংয়ের ছায়ায় ঢইলা পড়ল সুমন।"
+  },
+  {
+    "file": "audio/sfx-village-morning-birds.mp3",
+    "name": "village-morning-birds",
+    "prompt": "Peaceful Bangladeshi village morning birds chirping with gentle breeze in betel nut garden",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 13,
+    "afterText": "[groans] আরে ধুর মিয়া! দেশে বইসা সবাই ভাবে এইখানে গাছে টাকা ধরে! মন শক্ত কর, খা।"
+  },
+  {
+    "file": "audio/sfx-motorbike-rev.mp3",
+    "name": "motorbike-rev",
+    "prompt": "Loud sporty red motorcycle engine revving and roaring down rural dirt village road",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 14,
+    "afterText": "অথচ দেশে তখন মিষ্টি সকাল। সুমনের পাঠানো টাকায় উঠানে ঝকঝকে রঙিন পাকা দালান। সুপারি বাগানের ছায়ায় বারান্দার আরামকেদারায় চায়ে চুমুক দিতাছেন বাবা মতিউর রহমান।"
+  },
+  {
+    "file": "audio/sfx-pillar-kick-thud.mp3",
+    "name": "pillar-kick-thud",
+    "prompt": "Annoyed young man kicking concrete verandah pillar sharply",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 15,
+    "afterText": "হঠাৎ কাঁচা রাস্তায় ধুলা উড়াইয়া নতুন লাল মোটরবাইক হাঁকাইয়া গেল মেম্বারের ছেলে! মুখ কালো কইরা বারান্দার পিলারে লাথি মারল উনিশ বছরের শিমুল!"
+  },
+  {
+    "file": "audio/sfx-video-call-ringtone.mp3",
+    "name": "video-call-ringtone",
+    "prompt": "Generic bright digital smartphone video call incoming ringtone chiming repeatedly",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 23,
+    "afterText": "[calm] বাড়ি ছাড়বি ক্যান? আইজ ওর লগে ফয়সালা হইয়া যাইব!"
+  },
+  {
+    "file": "audio/sfx-room-fan-hum.mp3",
+    "name": "room-fan-hum",
+    "prompt": "Monotonous noisy old standing electric fan humming in cramped worker dorm room",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 24,
+    "afterText": "ঠিক তখনি ফোনে বেজে উঠল ভিডিও কলের সাধারণ রিংটোন! এক ঝটকায় কল ধইরা লাউডস্পিকার অন করল শিমুল।"
+  },
+  {
+    "file": "audio/sfx-call-disconnect-beep.mp3",
+    "name": "call-disconnect-beep",
+    "prompt": "Harsh abrupt mobile call disconnected triple beep tone",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 34,
+    "afterText": "[shouts] থোও তোমার মেসের কিচ্ছা! বিদেশে গেছস কামাই করতে, আরাম করতে না! কাইল সন্ধ্যার মধ্যে অ্যাকাউন্টে টাকা না ঢুকলে—এই বাপের মুখ আর জীবনেও দেখবি না!"
+  },
+  {
+    "file": "audio/sfx-sad-flute-drone.mp3",
+    "name": "sad-flute-drone",
+    "prompt": "Deep lonely melancholic bamboo flute emotional lament pad",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 34,
+    "afterText": "[shouts] থোও তোমার মেসের কিচ্ছা! বিদেশে গেছস কামাই করতে, আরাম করতে না! কাইল সন্ধ্যার মধ্যে অ্যাকাউন্টে টাকা না ঢুকলে—এই বাপের মুখ আর জীবনেও দেখবি না!"
+  },
+  {
+    "file": "audio/sfx-night-city-hum.mp3",
+    "name": "night-city-hum",
+    "prompt": "Quiet distant muffled urban night traffic hum outside barred dorm window",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 35,
+    "afterText": "খট কইরা কল কাইটা দেওয়া হইলো! কর্কশ ‘টুঁ-টুঁ-টুঁ’ শব্দের পর স্তব্ধ মেস রুম। সুমন পাথরের মতো বইসা রইল—তার চোখের এক ফোঁটা তপ্ত জল টপ কইরা পড়ল শুকনা ভাতের থালায়!"
+  },
+  {
+    "file": "audio/sfx-underground-drill-roar.mp3",
+    "name": "underground-drill-roar",
+    "prompt": "Deafening heavy underground concrete vibrator drill and metal sparks inside dark basement",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 44,
+    "afterText": "[chuckles] হ! তুই নিজেই তো ওদের চোখে মরীচিকার চশমা পরাইয়া দিছিস! [calm] এখন সময় আইছে সেই ভুল চশমা খোলাইয়া তোর নিজের চশমাটা ওদের চোখে পরানোর! কাইল সকালে তুই কিছু কবি না—আমি ক্যামেরায় ধরুম, ওরা স্বচক্ষে দেখুক এই টাকার আসল রূপ কী!"
+  },
+  {
+    "file": "audio/sfx-metal-sparks.mp3",
+    "name": "metal-sparks",
+    "prompt": "Sharp metallic angle grinder sparks crackling against iron pipe",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 44,
+    "afterText": "[chuckles] হ! তুই নিজেই তো ওদের চোখে মরীচিকার চশমা পরাইয়া দিছিস! [calm] এখন সময় আইছে সেই ভুল চশমা খোলাইয়া তোর নিজের চশমাটা ওদের চোখে পরানোর! কাইল সকালে তুই কিছু কবি না—আমি ক্যামেরায় ধরুম, ওরা স্বচক্ষে দেখুক এই টাকার আসল রূপ কী!"
+  },
+  {
+    "file": "audio/sfx-cup-shatter.mp3",
+    "name": "cup-shatter",
+    "prompt": "Ceramic teacup slipping from trembling hands and shattering on tiled floor",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 50,
+    "afterText": "স্ক্রিনে চোখ বড় বড় হইয়া গেল মতিউরের! সুফিয়ার কাঁপা হাত থিকা চায়ের কাপ মাটিতে পইড়া ঝনঝন কইরা ভেঙে গেল!"
+  },
+  {
+    "file": "audio/sfx-rock-crash-thud.mp3",
+    "name": "rock-crash-thud",
+    "prompt": "Heavy wet stone slab sliding and crashing loudly into muddy pit",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 53,
+    "afterText": "ঠিক তখনি পিছলাইয়া ভারী এক পাথর পড়তে গেল সুমনের পায়ের ওপর!"
+  },
+  {
+    "file": "audio/sfx-whistle-blow.mp3",
+    "name": "whistle-blow",
+    "prompt": "Sharp shrill construction supervisor metal whistle blast",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 54,
+    "afterText": "ছিটকে সরলেও হাঁটুতে চোট পাইয়া বসে পড়ল সুমন! তবু বাঁশি বাজতেই চোখের জল মুইছা আবার ধরল লোহার পাইপ!"
+  },
+  {
+    "file": "audio/sfx-sad-bamboo-flute.mp3",
+    "name": "sad-bamboo-flute",
+    "prompt": "Heartbreaking soulful Bengali bansuri bamboo flute lament",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 54,
+    "afterText": "ছিটকে সরলেও হাঁটুতে চোট পাইয়া বসে পড়ল সুমন! তবু বাঁশি বাজতেই চোখের জল মুইছা আবার ধরল লোহার পাইপ!"
+  },
+  {
+    "file": "audio/sfx-phone-drop-thud.mp3",
+    "name": "phone-drop-thud",
+    "prompt": "Smartphone slipping from trembling fingers and hitting tiled floor",
+    "durationSeconds": 1.4,
+    "loop": false,
+    "lineIndex": 57,
+    "afterText": "শিমুলের হাত থিকা ফোনটা খসে পাকা মেঝেতে পইড়া গেল! মাটিতে হাঁটু গেড়ে বইসা দুই হাতে মুখ ঢাইকা কান্নায় ভেঙে পড়ল শিমুল!"
+  },
+  {
+    "file": "audio/sfx-afternoon-village-breeze.mp3",
+    "name": "afternoon-village-breeze",
+    "prompt": "Calm quiet late afternoon rural breeze with soft distant birds",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 58,
+    "afterText": "[sad] ভাইয়া গো—! আমারে মাফ কইরা দাও ভাইয়া! আমি তোমারে চিনতে পারি নাই রে ভাইয়াআআ—!"
+  },
+  {
+    "file": "audio/sfx-rickshaw-bell.mp3",
+    "name": "rickshaw-bell",
+    "prompt": "Traditional village cycle van brass bell ringing twice upon arrival",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 59,
+    "afterText": "দুপুরের শেষ আলো। পাকা দালানের দেয়ালে সুপারি গাছের শান্ত ছায়া। উঠানে ভ্যান থামাইয়া মিষ্টির প্যাকেট হাতে হাসিমুখে ঢুকলেন গ্রামের মেম্বার।"
+  },
+  {
+    "file": "audio/sfx-ektara-flute-peace.mp3",
+    "name": "ektara-flute-peace",
+    "prompt": "Gentle emotional Bengali ektara and bansuri flute reconciliation melody",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 66,
+    "afterText": "মেম্বার অবাক হইয়া তাকাইয়া রইলেন! আর মতিউর রহমান শিমুলরে শক্ত কইরা বুকে জড়াইয়া ধইরা কান্নায় ভেঙে পড়লেন!"
+  },
+  {
+    "file": "audio/sfx-ocean-park-waves.mp3",
+    "name": "ocean-park-waves",
+    "prompt": "Peaceful gentle evening ocean waves lapping softly by a quiet coastal park",
+    "durationSeconds": 14,
+    "loop": true,
+    "lineIndex": 66,
+    "afterText": "মেম্বার অবাক হইয়া তাকাইয়া রইলেন! আর মতিউর রহমান শিমুলরে শক্ত কইরা বুকে জড়াইয়া ধইরা কান্নায় ভেঙে পড়লেন!"
+  },
+  {
+    "file": "audio/sfx-video-call-ringtone.mp3",
+    "name": "video-call-ringtone",
+    "prompt": "Gentle smartphone video call incoming ringtone chiming outdoors",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 67,
+    "afterText": "ছুটির দিনের শান্ত বিকেল। সমুদ্রের তীরে সবুজ ঘাসের খোলা পার্ক, দূরে শহরে নামছে সোনালী সূর্যাস্ত। পরিষ্কার সুতির শার্ট পইরা বইসা আছে সুমন, পাশে কাদের ভাই।"
+  },
+  {
+    "file": "audio/sfx-baul-ektara-flute-outro.mp3",
+    "name": "baul-ektara-flute-outro",
+    "prompt": "Uplifting soulful Bengali folk flute and ektara emotional story outro melody",
+    "durationSeconds": 9,
+    "loop": false,
+    "lineIndex": 79,
+    "afterText": "অন্যের অবস্থান থিকা তার কষ্টটা একবার অনুভব করতে পারলেই—দূরত্ব যতই হোক, হৃদয়ের সব দেয়াল ভেঙে যায়!"
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "file": "audio/sfx-village-morning-birds.mp3",
+    "name": "village-morning-birds",
+    "prompt": "Cheerful Bangladeshi village morning birds chirping over banyan tree tea stall",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-kettle-boil.mp3",
+    "name": "kettle-boil",
+    "prompt": "Simmering kerosene stove boiling tin tea kettle steadily at outdoor village stall",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-tea-cup-clink.mp3",
+    "name": "tea-cup-clink",
+    "prompt": "Ceramic teacups and metal spoon clinking briskly on wooden village tea stall counter",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 1,
+    "afterText": "চকবাজারের বটতলা। সকালের রোদে জমে উঠেছে চায়ের স্টল—কেরোসিনের চুলায় ফুটতাছে কেতলি, আর বাঁশের বেঞ্চে বিস্কুট ডুবাইতাছে টেক্কা ও কাদের।"
+  },
+  {
+    "file": "audio/sfx-bench-slap-thud.mp3",
+    "name": "bench-slap-thud",
+    "prompt": "Heavy colorful paper airmail envelope slapped proudly onto wooden bamboo bench",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "[shouts] এই মকবুল! সবারে স্পেশাল মালাই চা দে—পয়সা আমি দিমু! আইজ চকবাজারের হাওয়া বদলাইয়া যাইব রে!"
+  },
+  {
+    "file": "audio/sfx-comic-drum-hit.mp3",
+    "name": "comic-drum-hit",
+    "prompt": "Playful comic Bengali dhol rimshot and thud accent for exaggerated boast",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 9,
+    "afterText": "[excited] দেখ মিয়ারা, লন্ডনের চিঠি! জুলহাস নাম ভুইলা যা—এহন ডাকবি 'মিস্টার জে-জে'! দুপুরেই পাউন্ডের ব্রিফকেস লইয়া নামতাছে!"
+  },
+  {
+    "file": "audio/sfx-cup-splash.mp3",
+    "name": "cup-splash",
+    "prompt": "Soggy biscuit plopping into hot teacup with comical wet splash",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "[panicking] অ্যাঁ?! 'মিস্টার জে-জে'?! আরে বাপ রে বাপ, ইংরেজি নাম শুইনাই আমার বিস্কুট আটকাইয়া গেল রেএএ—!"
+  },
+  {
+    "file": "audio/sfx-noon-cicadas.mp3",
+    "name": "noon-cicadas",
+    "prompt": "Hot dry Bangladeshi village noon cicadas buzzing loudly under glaring sun",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 16,
+    "afterText": "[groans] আরে ধুর মিয়া! চা ঠান্ডা হইয়া গেল! দুপুরেই দেখা যাইব কত বড় রাজপুত্র আইছে!"
+  },
+  {
+    "file": "audio/sfx-cng-auto-arrive.mp3",
+    "name": "cng-auto-arrive",
+    "prompt": "Rattling yellow three-wheeler CNG auto-rickshaw sputtering down dusty village mud road and stopping",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 18,
+    "afterText": "মতির উঠানের মুখে গ্রামবাসীর ভিড়। আচমকা ধুলা উড়াইয়া ভটভট কইরা ছুইটা আইল এক হলুদ সিএনজি অটো!"
+  },
+  {
+    "file": "audio/sfx-comedy-horn-honk.mp3",
+    "name": "comedy-horn-honk",
+    "prompt": "Squeaky retro rubber bulb comedy horn honk-honk",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 18,
+    "afterText": "মতির উঠানের মুখে গ্রামবাসীর ভিড়। আচমকা ধুলা উড়াইয়া ভটভট কইরা ছুইটা আইল এক হলুদ সিএনজি অটো!"
+  },
+  {
+    "file": "audio/sfx-funny-trumpet-entry.mp3",
+    "name": "funny-trumpet-entry",
+    "prompt": "Pompous off-key comic brass trumpet fanfare entrance",
+    "durationSeconds": 2.6,
+    "loop": false,
+    "lineIndex": 19,
+    "afterText": "[shouts] ওই যে আইছে রেএএ—! এসি গাড়ি না হইলেও হলুদ রাজহাঁস আইসা পড়ছে! রাস্তা ছাড়!"
+  },
+  {
+    "file": "audio/sfx-afternoon-village-breeze.mp3",
+    "name": "afternoon-village-breeze",
+    "prompt": "Warm rural veranda afternoon breeze with palm leaves rustling and murmured chatter",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 31,
+    "afterText": "[sarcastic] ড্যাড, ড্রাইভারকে টিপস দাও—আই ওনলি ক্যারি ব্রিটিশ পাউন্ডস! ভেরি হট হিয়ার!"
+  },
+  {
+    "file": "audio/sfx-spit-spittoon.mp3",
+    "name": "spit-spittoon",
+    "prompt": "Elderly village woman spitting red betel juice sharply into yard",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 33,
+    "afterText": "চারপাশে গ্রামবাসীর ভিড়। কোণের খুঁটিতে বইসা পান চিবোইতেছেন ষাট বছরের জোহরা বুড়ি।"
+  },
+  {
+    "file": "audio/sfx-late-afternoon-grove.mp3",
+    "name": "late-afternoon-grove",
+    "prompt": "Quiet late afternoon village bamboo grove rustle with soft doves and crickets",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 49,
+    "afterText": "[hesitates] ওহ, ইয়েস! সুইমিং পুলে সাঁতার কাটতে গিয়া এমন হয় ম্যান!"
+  },
+  {
+    "file": "audio/sfx-toolbox-clink.mp3",
+    "name": "toolbox-clink",
+    "prompt": "Heavy steel mechanic wrench and screwdriver clinking inside iron toolbox",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 52,
+    "afterText": "[groans] ধুর মিয়া, কাদের ভাই! পুরা পাড়ারে বোকা বানাইল ভেলভেট কোটওয়ালা! মেম্বার সাবও নাকি সন্ধ্যায় পাউন্ড দেখতে যাইব!"
+  },
+  {
+    "file": "audio/sfx-comedy-tiptoe-sneak.mp3",
+    "name": "comedy-tiptoe-sneak",
+    "prompt": "Playful sneaky pizzicato tiptoe comedy music for secret village prank plan",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 61,
+    "afterText": "[excited] কিন্তু তালা কেমনে খুলবা? ভাঙতে গেলে তো সর্দার চাচা বাঁশ নিয়া দৌড়াইব!"
+  },
+  {
+    "file": "audio/sfx-evening-crickets.mp3",
+    "name": "evening-crickets",
+    "prompt": "Rural dusk crickets chirping warmly in courtyard after sunset",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 66,
+    "afterText": "[calm] চুপ! খড়ে যেন আসল আগুন না লাগে—খালি ধোঁয়া! যা, রেডি হ!"
+  },
+  {
+    "file": "audio/sfx-lantern-hiss.mp3",
+    "name": "lantern-hiss",
+    "prompt": "Faint glowing kerosene hurricane lantern gentle flame hiss",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 66,
+    "afterText": "[calm] চুপ! খড়ে যেন আসল আগুন না লাগে—খালি ধোঁয়া! যা, রেডি হ!"
+  },
+  {
+    "file": "audio/sfx-fire-roar.mp3",
+    "name": "fire-roar",
+    "prompt": "Crackling dry straw and leaves burning loudly with startled village panic shouts",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 73,
+    "afterText": "ঠিক তখনি খড়ের গাদার পেছন থিকা উঠল সাদা ধোঁয়া! আর ছুইটা আইল টেক্কা!"
+  },
+  {
+    "file": "audio/sfx-mud-splash.mp3",
+    "name": "mud-splash",
+    "prompt": "Heavy sloshing bucket of dirty muddy drain water splashing violently",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 78,
+    "afterText": "[shouts] সরেন সব! আগে লন্ডনি পাউন্ড বাঁচাই—বাক্সের ওপর ড্রেনের কাদাপানি ঢাইলা ঠান্ডা করি!"
+  },
+  {
+    "file": "audio/sfx-briefcase-pop-spill.mp3",
+    "name": "briefcase-pop-spill",
+    "prompt": "Cheap plastic briefcase latch popping open violently and assorted household items tumbling out onto dirt",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 80,
+    "afterText": "কাদেরকে থামাইতে ঝাঁপ দিতেই হাত ফসকাইয়া ছিটকে পড়ল ব্রিফকেস—ঠাস কইরা খুইলা গেল তালা!"
+  },
+  {
+    "file": "audio/sfx-comedy-fail-wah.mp3",
+    "name": "comedy-fail-wah",
+    "prompt": "Classic descending comedic wah-wah-wah-waaaah brass trombone fail sting",
+    "durationSeconds": 2.8,
+    "loop": false,
+    "lineIndex": 81,
+    "afterText": "হ্যারিকেনের আলোয় ছড়াইয়া পড়ল—চারটা তালি-মারা বার্মিজ লুঙ্গি, দুইটা সস্তা সাবান, এক প্যাকেট লবণ, খবরের কাগজ, আর ওপরে হলুদ বাসন-মাজা রাবারের গ্লাভস ও অ্যাপ্রন!"
+  },
+  {
+    "file": "audio/sfx-pin-drop-silence.mp3",
+    "name": "pin-drop-silence",
+    "prompt": "Sudden stunned village courtyard silence broken only by lone distant cricket",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 81,
+    "afterText": "হ্যারিকেনের আলোয় ছড়াইয়া পড়ল—চারটা তালি-মারা বার্মিজ লুঙ্গি, দুইটা সস্তা সাবান, এক প্যাকেট লবণ, খবরের কাগজ, আর ওপরে হলুদ বাসন-মাজা রাবারের গ্লাভস ও অ্যাপ্রন!"
+  },
+  {
+    "file": "audio/sfx-ektara-sad.mp3",
+    "name": "ektara-sad",
+    "prompt": "Plaintive emotional Bengali ektara string drone with soft sad flute in quiet night",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 82,
+    "afterText": "পিন-পতন নীরবতা! পাউন্ডের বদলে ধুলায় গড়াগড়ি খাইতাছে লুঙ্গি আর বাসন-মাজা গ্লাভস!"
+  },
+  {
+    "file": "audio/sfx-cane-tap.mp3",
+    "name": "cane-tap",
+    "prompt": "Authoritative wooden walking cane tapping firmly onto hard packed courtyard dirt",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 85,
+    "afterText": "রাগে কাঁপতে কাঁপতে লাঠি ঠুইকা চিৎকার কইরা উঠলেন মেম্বার সাব!"
+  },
+  {
+    "file": "audio/sfx-jacket-rip-toss.mp3",
+    "name": "jacket-rip-toss",
+    "prompt": "Sweaty heavy velvet suit jacket yanked off roughly and tossed onto courtyard dirt",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 88,
+    "afterText": "[sad] এ কী করলি জুলহাস... আমার সারা জীবনের মান-সম্মান ধুলায় মিশাইয়া দিলি রে বাবা!"
+  },
+  {
+    "file": "audio/sfx-village-morning-birds.mp3",
+    "name": "village-morning-birds",
+    "prompt": "Bright cheerful Bangladeshi village morning birds chirping with lively rural warmth",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 97,
+    "afterText": "[sad] উঠ বাজান... পা ছাড়! পাড়ার সামনে বড়াই করার খায়েশ আমারই ছিল—আমারে মাফ করিস বাবা!"
+  },
+  {
+    "file": "audio/sfx-tractor-engine-clink.mp3",
+    "name": "tractor-engine-clink",
+    "prompt": "Rural diesel tractor engine metallic wrench ratcheting and gentle steady idle chug",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 97,
+    "afterText": "[sad] উঠ বাজান... পা ছাড়! পাড়ার সামনে বড়াই করার খায়েশ আমারই ছিল—আমারে মাফ করিস বাবা!"
+  },
+  {
+    "file": "audio/sfx-hearty-laugh.mp3",
+    "name": "hearty-laugh",
+    "prompt": "Warm cheerful rural men laughing together heartily outside morning tea stall",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 107,
+    "afterText": "[excited] সৎ কামের ইজ্জত আলাদা! এই টেক্কা, জুলহাস ভাইয়ের লাইগা দুই কাপ স্পেশাল মালাই চা দে তো!"
+  },
+  {
+    "file": "audio/sfx-baul-ektara-dhol-outro.mp3",
+    "name": "baul-ektara-dhol-outro",
+    "prompt": "Uplifting joyful Bengali Baul ektara strings and lively rural dhol percussion outro",
+    "durationSeconds": 14,
+    "loop": false,
+    "lineIndex": 110,
+    "afterText": "[laughs] হা হা হা! ধন্যবাদ টেক্কা ভাই—এই দেশি চায়ের স্বাদ লন্ডনের কফির চেয়েও মিষ্টি!"
+  }
+]

@@ -18,8 +18,21 @@ export const BanglaSubtitle: React.FC<{
 
   const fadeIn = interpolate(
     timeSec,
-    [activeChunk.startSec - 0.08, activeChunk.startSec + 0.12],
+    [activeChunk.startSec - 0.08, activeChunk.startSec + 0.1],
     [0, 1],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+  );
+  const fadeOut = interpolate(
+    timeSec,
+    [Math.max(activeChunk.startSec + 0.1, activeChunk.endSec - 0.08), activeChunk.endSec],
+    [1, 0],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+  );
+  const opacity = Math.min(fadeIn, fadeOut);
+  const slideUpPx = interpolate(
+    timeSec,
+    [activeChunk.startSec - 0.08, activeChunk.startSec + 0.1],
+    [10, 0],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
 
@@ -38,7 +51,8 @@ export const BanglaSubtitle: React.FC<{
         alignItems: "center",
         justifyContent: "center",
         padding: "0 120px",
-        opacity: fadeIn,
+        opacity,
+        transform: `translateY(${slideUpPx.toFixed(1)}px)`,
         pointerEvents: "none",
         zIndex: 50,
       }}

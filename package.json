@@ -9,6 +9,7 @@
     "generate-voice": "tsx scripts/generate-voice.ts",
     "generate-sfx": "tsx scripts/generate-sfx.ts",
     "prepare-audio": "tsx scripts/prepare-audio.ts",
+    "review-story": "tsx scripts/review-story.ts",
     "render": "tsx scripts/render-video.ts",
     "render:draft": "tsx scripts/render-video.ts --draft"
   },

@@ -13,8 +13,20 @@ export interface ParsedSfxCue {
   afterText: string;
 }
 
+export interface ParsedBgmCue {
+  name: string;
+  filename: string;
+  prompt: string;
+  durationSeconds: number;
+  loop: boolean;
+  lineIndex: number;
+  afterText: string;
+}
+
 const SFX_TAG_REGEX = /\[sfx\s*:\s*([^\]]+)\]/gi;
+const BGM_TAG_REGEX = /\[bgm\s*:\s*([^\]]+)\]/gi;
 const PAUSE_TAG_REGEX = /\[pause\s*:\s*(\d+(?:\.\d+)?)\s*s?\s*\]/gi;
+const VISUAL_TAG_REGEX = /\[visual\s*:\s*[^\]]+\]/gi;
 
 export function readRawScriptLines(projectDir: string): string[] {
   if (!existsSync(projectDir)) {
@@ -28,7 +40,7 @@ export function readRawScriptLines(projectDir: string): string[] {
     return readFileSync(path.join(projectDir, txtFile), "utf-8")
       .split(/\r?\n/)
       .map((l) => l.trim())
-      .filter(Boolean);
+      .filter((l) => Boolean(l) && !l.startsWith("#"));
   }
 
   if (docxFile) {
@@ -52,7 +64,7 @@ for p in tree.findall(".//w:p", ns):
     return out
       .split(/\r?\n/)
       .map((l) => l.trim())
-      .filter(Boolean);
+      .filter((l) => Boolean(l) && !l.startsWith("#"));
   }
 
   throw new Error(`No .txt or .docx script found in ${projectDir}`);
@@ -60,6 +72,14 @@ for p in tree.findall(".//w:p", ns):
 
 export function stripInlineSfxTags(line: string): string {
   return line.replace(SFX_TAG_REGEX, "").replace(/\s{2,}/g, " ").trim();
+}
+
+export function stripInlineBgmTags(line: string): string {
+  return line.replace(BGM_TAG_REGEX, "").replace(/\s{2,}/g, " ").trim();
+}
+
+export function stripInlineVisualTags(line: string): string {
+  return line.replace(VISUAL_TAG_REGEX, "").replace(/\s{2,}/g, " ").trim();
 }
 
 export function extractPauseSeconds(line: string): number | undefined {
@@ -73,11 +93,105 @@ export function extractPauseSeconds(line: string): number | undefined {
   return maxPause;
 }
 
+const DELIVERY_TAG_WORDS = [
+  "whispers",
+  "sighs",
+  "laughs",
+  "chuckles",
+  "excited",
+  "calm",
+  "sad",
+  "hesitates",
+  "amused",
+  "groans",
+  "shouts",
+  "softly",
+  "sarcastic",
+  "panicking",
+  "scoffs",
+  "crying",
+  "angry",
+  "tender",
+  "fearful",
+  "joyful",
+  "shocked",
+  "weak",
+  "urgent",
+  "dramatic",
+  "warm",
+] as const;
+
+const DELIVERY_TAG_WORD_REGEX = new RegExp(
+  `\\[(${DELIVERY_TAG_WORDS.join("|")})\\]`,
+  "gi"
+);
+
+const CONTROL_META_TAG_REGEX =
+  /\[(?:stability|speed|style)\s*:\s*\d+(?:\.\d+)?\]|\[(?:tone|emotion)\s*:\s*[^\]]+\]/gi;
+
+export interface ParsedLineControls {
+  ttsText: string;
+  cleanText: string;
+  emotions: string[];
+  stabilityOverride?: number;
+  speedOverride?: number;
+  styleOverride?: number;
+}
+
 export function stripAudioDeliveryTags(text: string): string {
   return text
-    .replace(/\[(?:whispers|sighs|laughs|chuckles|excited|calm|sad|hesitates|amused|groans|shouts|softly|sarcastic|stability\s*:\s*\d+(?:\.\d+)?)\]/gi, "")
+    .replace(DELIVERY_TAG_WORD_REGEX, "")
+    .replace(CONTROL_META_TAG_REGEX, "")
     .replace(/\s{2,}/g, " ")
     .trim();
+}
+
+/**
+ * Parses `[stability: X]`, `[speed: X]`, `[style: X]`, `[tone: ...]`, `[emotion: ...]`,
+ * and ElevenLabs v4 delivery tags (`[panicking]`, `[whispers]`, `[sad]`, etc.).
+ * Keeps native v4 acting tags in `ttsText` while removing all tags from `cleanText`.
+ */
+export function parseLineAudioControls(rawBody: string): ParsedLineControls {
+  const stabMatch = rawBody.match(/\[stability\s*:\s*(\d+(?:\.\d+)?)\]/i);
+  const speedMatch = rawBody.match(/\[speed\s*:\s*(\d+(?:\.\d+)?)\]/i);
+  const styleMatch = rawBody.match(/\[style\s*:\s*(\d+(?:\.\d+)?)\]/i);
+
+  const emotions: string[] = [];
+  let m: RegExpExecArray | null;
+  DELIVERY_TAG_WORD_REGEX.lastIndex = 0;
+  while ((m = DELIVERY_TAG_WORD_REGEX.exec(rawBody)) !== null) {
+    const tag = m[1].toLowerCase();
+    if (!emotions.includes(tag)) emotions.push(tag);
+  }
+
+  const metaEmotionRegex = /\[(?:tone|emotion)\s*:\s*([^\]]+)\]/gi;
+  while ((m = metaEmotionRegex.exec(rawBody)) !== null) {
+    for (const part of m[1].split(/[,/|]+/)) {
+      const tok = part.trim().toLowerCase();
+      if (tok && !emotions.includes(tok)) emotions.push(tok);
+    }
+  }
+
+  const ttsText = rawBody
+    .replace(CONTROL_META_TAG_REGEX, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+  const cleanText = stripAudioDeliveryTags(rawBody);
+
+  return {
+    ttsText,
+    cleanText,
+    emotions,
+    stabilityOverride: stabMatch
+      ? Math.min(1, Math.max(0, parseFloat(stabMatch[1])))
+      : undefined,
+    speedOverride: speedMatch
+      ? Math.min(1.2, Math.max(0.7, parseFloat(speedMatch[1])))
+      : undefined,
+    styleOverride: styleMatch
+      ? Math.min(1, Math.max(0, parseFloat(styleMatch[1])))
+      : undefined,
+  };
 }
 
 export function stripInlinePauseTags(line: string): string {
@@ -168,8 +282,10 @@ export function extractScriptSfxCues(rawLines: string[]): ParsedSfxCue[] {
   for (const line of rawLines) {
     if (/^\[scene\b/i.test(line)) continue;
 
-    const spokenCandidate = stripInlinePauseTags(stripInlineSfxTags(line))
-      .replace(/^\[([a-zA-Z_-]+)\]\s*/, "")
+    const spokenCandidate = stripInlineVisualTags(
+      stripInlinePauseTags(stripInlineBgmTags(stripInlineSfxTags(line)))
+    )
+      .replace(/^\[([a-zA-Z0-9_-]+)\]\s*/, "")
       .trim();
 
     if (spokenCandidate) {
@@ -180,6 +296,49 @@ export function extractScriptSfxCues(rawLines: string[]): ParsedSfxCue[] {
     SFX_TAG_REGEX.lastIndex = 0;
     while ((match = SFX_TAG_REGEX.exec(line)) !== null) {
       cues.push(parseSfxTagBody(match[1], spokenIndex, lastSpokenText));
+    }
+
+    if (spokenCandidate) {
+      spokenIndex++;
+    }
+  }
+
+  return cues;
+}
+
+export function extractScriptBgmCues(rawLines: string[]): ParsedBgmCue[] {
+  const cues: ParsedBgmCue[] = [];
+  let spokenIndex = 0;
+  let lastSpokenText = "";
+
+  for (const line of rawLines) {
+    if (/^\[scene\b/i.test(line)) continue;
+
+    const spokenCandidate = stripInlineVisualTags(
+      stripInlinePauseTags(stripInlineBgmTags(stripInlineSfxTags(line)))
+    )
+      .replace(/^\[([a-zA-Z0-9_-]+)\]\s*/, "")
+      .trim();
+
+    if (spokenCandidate) {
+      lastSpokenText = spokenCandidate;
+    }
+
+    let match: RegExpExecArray | null;
+    BGM_TAG_REGEX.lastIndex = 0;
+    while ((match = BGM_TAG_REGEX.exec(line)) !== null) {
+      const parsed = parseSfxTagBody(match[1], spokenIndex, lastSpokenText);
+      const slug = parsed.name.replace(/^bgm-/, "");
+      const durationSeconds = Math.min(180, Math.max(10, parsed.durationSeconds === 3.5 ? 25 : parsed.durationSeconds));
+      cues.push({
+        name: slug,
+        filename: `bgm-${slug}.mp3`,
+        prompt: parsed.prompt,
+        durationSeconds,
+        loop: parsed.loop || true,
+        lineIndex: spokenIndex,
+        afterText: lastSpokenText,
+      });
     }
 
     if (spokenCandidate) {

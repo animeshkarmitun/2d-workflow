@@ -1,0 +1,200 @@
+[
+  {
+    "file": "audio/sfx-esraj-sitar-sorrow.mp3",
+    "name": "esraj-sitar-sorrow",
+    "prompt": "Mournful slow Bengali esraj and sitar emotional string melody in quiet morning room",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-paper-rustle.mp3",
+    "name": "paper-rustle",
+    "prompt": "Crisp legal documents and folder papers rustling sharply in annoyed hands",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "স্মৃতি সরতেই ফিরে এল নিস্তব্ধ বর্তমান। একগাদা আইনি কাগজ হাতে দ্রুত বৈঠকখানায় ঢুকল ছেলে আরিফ।"
+  },
+  {
+    "file": "audio/sfx-room-fan-hum.mp3",
+    "name": "room-fan-hum",
+    "prompt": "Quiet modern apartment overhead fan and faint kitchen ambience hum",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 14,
+    "afterText": "[sighs] আবেগ দিয়ে সংসার চলে না মা! টাকা না থাকলে কেউ দাম দেয় না। ফাইলগুলো গুছিয়ে রাখো, বিকেলে সই লাগবে।"
+  },
+  {
+    "file": "audio/sfx-dining-cutlery-clink.mp3",
+    "name": "dining-cutlery-clink",
+    "prompt": "Ceramic plates and stainless steel spoons clinking softly on glass dining table",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 15,
+    "afterText": "কয়েক মাস পরের দুপুর। আরিফের টাইলস বাঁধানো আধুনিক ফ্ল্যাটে এসে উঠেছেন রাবেয়া। মাঝখানে ঝকঝকে কাঁচের ডাইনিং টেবিল।"
+  },
+  {
+    "file": "audio/sfx-deep-sigh.mp3",
+    "name": "deep-sigh",
+    "prompt": "Trembling elderly woman letting out a heartbroken suppressed sigh in quiet room",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 25,
+    "afterText": "[groans] আঃ মা, খাবার সময় ঘ্যানঘ্যান কোরো না তো! শারমিন হিসাব করে চলতে বলছে। চুপচাপ খেয়ে ওঠো।"
+  },
+  {
+    "file": "audio/sfx-balcony-rain-gust.mp3",
+    "name": "balcony-rain-gust",
+    "prompt": "Cold wind gusts and steady rain tapping against cramped service balcony railing",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 26,
+    "afterText": "রাবেয়ার চোখ গড়িয়ে এক ফোঁটা জল পড়ল ভাঙা থালায়। নিঃশব্দে প্লেটটা ঠেলে দিয়ে উঠে দাঁড়ালেন তিনি।"
+  },
+  {
+    "file": "audio/sfx-asthma-cough-wheeze.mp3",
+    "name": "asthma-cough-wheeze",
+    "prompt": "Elderly woman coughing violently with heavy wheezing and breathless gasp",
+    "durationSeconds": 2.6,
+    "loop": false,
+    "lineIndex": 28,
+    "afterText": "পাশে ভাঙা ওয়াশিং মেশিন, পুরোনো কার্টন আর দেয়ালে মাকড়সার জাল। কোণে কাঠের চৌকিতে চাদর জড়িয়ে কাঁপছেন রাবেয়া।"
+  },
+  {
+    "file": "audio/sfx-glass-bottle-shatter.mp3",
+    "name": "glass-bottle-shatter",
+    "prompt": "Small glass medicine bottle slipping and shattering sharply on wet concrete floor",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 29,
+    "afterText": "ঠান্ডা ঝাপটা লাগতেই দমকা কাশি উঠল! কাশির তোড়ে কাঁপতে থাকা হাত থেকে পিছলে পড়ে গেল কাঁচের ওষুধের শিশি!"
+  },
+  {
+    "file": "audio/sfx-trunk-thud-wet.mp3",
+    "name": "trunk-thud-wet",
+    "prompt": "Old heavy metal tin trunk slamming loudly onto wet tiled balcony floor",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 36,
+    "afterText": "ভেতর থেকে রাবেয়ার পুরোনো ময়লা ট্রাঙ্ক আর দুটি ছেঁড়া সুতির শাড়ি এনে ভেজা মেঝেতে ছুঁড়ে মারল শারমিন!"
+  },
+  {
+    "file": "audio/sfx-heavy-monsoon-rain.mp3",
+    "name": "heavy-monsoon-rain",
+    "prompt": "Pouring torrential monsoon rain splashing heavily on urban asphalt road",
+    "durationSeconds": 16,
+    "loop": true,
+    "lineIndex": 38,
+    "afterText": "ছেলের পাথর মুখের দিকে শেষবার তাকালেন রাবেয়া। ভেজা মেঝে থেকে শাড়ি আর পোঁটলা তুলে নিয়ে নীরবে বেরিয়ে এলেন।"
+  },
+  {
+    "file": "audio/sfx-thunder-rumble-distant.mp3",
+    "name": "thunder-rumble-distant",
+    "prompt": "Deep ominous thunder rumbling across stormy night sky",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 38,
+    "afterText": "ছেলের পাথর মুখের দিকে শেষবার তাকালেন রাবেয়া। ভেজা মেঝে থেকে শাড়ি আর পোঁটলা তুলে নিয়ে নীরবে বেরিয়ে এলেন।"
+  },
+  {
+    "file": "audio/sfx-melancholic-rain-flute.mp3",
+    "name": "melancholic-rain-flute",
+    "prompt": "Heartbreaking lonely Bengali bamboo flute melody echoing in pouring rain",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 40,
+    "afterText": "ছাতা মাথায় মানুষ দ্রুত হেঁটে যাচ্ছে, কেউ তাকাচ্ছে না। ভেজা চটি পায়ে, কাপড়ের পোঁটলা বুকে জড়িয়ে কাঁপতে কাঁপতে বেঞ্চে বসলেন রাবেয়া।"
+  },
+  {
+    "file": "audio/sfx-asthma-cough-wheeze.mp3",
+    "name": "asthma-cough-wheeze",
+    "prompt": "Weak breathless cough and collapse onto wooden bench in rain",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 43,
+    "afterText": "শীত আর তীব্র কাশিতে দম বন্ধ হয়ে এল তাঁর। মাথা ঘুরে বেঞ্চের ওপরই লুটিয়ে পড়লেন রাবেয়া!"
+  },
+  {
+    "file": "audio/sfx-pajero-brake-screech.mp3",
+    "name": "pajero-brake-screech",
+    "prompt": "Heavy SUV tires screeching loudly on wet asphalt road to a sudden halt",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 44,
+    "afterText": "ঠিক তখনই বৃষ্টি চিরে ছুটে এল একটি কালো সরকারি পাজেরো গাড়ি! অচেতন বৃদ্ধাকে দেখেই চাকার তীব্র শব্দে ব্রেক কষল গাড়িটি!"
+  },
+  {
+    "file": "audio/sfx-circuit-house-quiet.mp3",
+    "name": "circuit-house-quiet",
+    "prompt": "Peaceful quiet indoor room ambience with faint steady medical nebulizer hum",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 47,
+    "afterText": "[hesitates] এ কী... ইনি তো রাবেয়া ম্যাডাম! আমাদের স্কুলের ম্যাডাম এই বৃষ্টিতে রাস্তায় অচেতন হয়ে পড়ে আছেন?! জলদি গাড়িতে তোলো—সার্কিট হাউজে চলো!"
+  },
+  {
+    "file": "audio/sfx-tanpura-cello-climax.mp3",
+    "name": "tanpura-cello-climax",
+    "prompt": "Deep warm emotional Indian tanpura and cello melodic swell",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 53,
+    "afterText": "আবেগে আর শ্রদ্ধায় বিছানার পায়ের কাছে হাঁটু গেড়ে বসে পড়লেন তানভীর।"
+  },
+  {
+    "file": "audio/sfx-police-boot-steps.mp3",
+    "name": "police-boot-steps",
+    "prompt": "Heavy authoritative leather boot footsteps marching into apartment living room",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 60,
+    "afterText": "[calm] না তানভীর, খবরদার ও কাজ করিস না! প্রতিশোধ নিয়ে কোনো মা কি শান্তি পায়? আমার কোনো ক্ষোভ নেই—ওরা সুখে থাক, আমাকে আর ওখানে ফিরিয়ে নিস না।"
+  },
+  {
+    "file": "audio/sfx-wireless-radio-beep.mp3",
+    "name": "wireless-radio-beep",
+    "prompt": "Crisp police walkie-talkie wireless radio static and confirmation beep",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 60,
+    "afterText": "[calm] না তানভীর, খবরদার ও কাজ করিস না! প্রতিশোধ নিয়ে কোনো মা কি শান্তি পায়? আমার কোনো ক্ষোভ নেই—ওরা সুখে থাক, আমাকে আর ওখানে ফিরিয়ে নিস না।"
+  },
+  {
+    "file": "audio/sfx-table-knock-firm.mp3",
+    "name": "table-knock-firm",
+    "prompt": "Sharp authoritative knuckle knock and fist thud on glass living room table",
+    "durationSeconds": 1.6,
+    "loop": false,
+    "lineIndex": 63,
+    "afterText": "[hesitates] স্যার... আপনি ভুল বুঝেছেন। মা আসলে বয়সের কারণে অভিমান করে কাল নিজেই বেরিয়ে গেছেন... আমরা তো সারা রাত খুঁজেছি!"
+  },
+  {
+    "file": "audio/sfx-paper-rustle.mp3",
+    "name": "paper-rustle",
+    "prompt": "Official government folder and stamped legal papers placed firmly on table",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 66,
+    "afterText": "দুই হাত জোড় করে ক্ষমা ভিক্ষা করতে লাগল আরিফ। তানভীর পকেট থেকে সরকারি আজীবন সম্মাননা ও বিশেষ আবাসনের ডকুমেন্ট বের করে দেখালেন।"
+  },
+  {
+    "file": "audio/sfx-children-school-laughter.mp3",
+    "name": "children-school-laughter",
+    "prompt": "Joyful cheerful schoolchildren laughing and chattering happily in sunny courtyard",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 71,
+    "afterText": "আর দেওয়ালে ঠেস দিয়ে পাথরের মতো ফ্যাকাসে হয়ে দাঁড়িয়ে রইল শারমিন—চোখে তার পরাজয়ের তীব্র গ্লানি।"
+  },
+  {
+    "file": "audio/sfx-sunset-flute-baul-climax.mp3",
+    "name": "sunset-flute-baul-climax",
+    "prompt": "Uplifting warm golden sunset Bengali bansuri flute and soulful acoustic baul outro melody",
+    "durationSeconds": 14,
+    "loop": false,
+    "lineIndex": 80,
+    "afterText": "[chuckles] আর আপনার এই ঠিকানা সারা জেলার মানুষের কাছে শ্রদ্ধার জায়গা হয়ে থাকবে ম্যাডাম। আপনি শুধু আমাদের অক্ষর শেখাননি, মাথা উঁচু করে মানুষ হতে শিখিয়েছেন!"
+  }
+]

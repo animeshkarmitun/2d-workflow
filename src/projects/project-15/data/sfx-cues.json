@@ -1,0 +1,245 @@
+[
+  {
+    "file": "audio/sfx-dawn-fog-breeze.mp3",
+    "name": "dawn-fog-breeze",
+    "prompt": "Eerie pre-dawn winter mist breeze over a quiet rural railway platform",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-train-idle-night.mp3",
+    "name": "train-idle-night",
+    "prompt": "Quiet diesel local train engine idling softly at a misty rural station at night",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-train-siren-jerk.mp3",
+    "name": "train-siren-jerk",
+    "prompt": "Loud sharp rural train horn blast followed by heavy iron coupling jerk and steam hiss",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "[stability: 0.38] মেয়েটা এগিয়ে এল পাদানীর কাছে। শুভ্র প্রবল আবেগে হাত বাড়াল তার হাত ছোঁয়ার জন্য।"
+  },
+  {
+    "file": "audio/sfx-train-clack-moving.mp3",
+    "name": "train-clack-moving",
+    "prompt": "Rhythmic gentle steel wheels clacking on rural railway tracks inside wooden train coach",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 14,
+    "afterText": "[stability: 0.38] [sighs] ট্রেন গতি নিল শালবনের অন্ধকারে—আর পেছনে সাদা কুয়াশায় ধীরে ধীরে মিলিয়ে গেল মেয়েটা।"
+  },
+  {
+    "file": "audio/sfx-room-fan-hum.mp3",
+    "name": "room-fan-hum",
+    "prompt": "Slow creaking old iron ceiling fan humming gently inside train compartment",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 14,
+    "afterText": "[stability: 0.38] [sighs] ট্রেন গতি নিল শালবনের অন্ধকারে—আর পেছনে সাদা কুয়াশায় ধীরে ধীরে মিলিয়ে গেল মেয়েটা।"
+  },
+  {
+    "file": "audio/sfx-shutter-rattle-open.mp3",
+    "name": "shutter-rattle-open",
+    "prompt": "Heavy old wooden train window shutter sliding upward with metallic clatter",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 25,
+    "afterText": "[calm] বাহ, কী শান্ত জায়গা! একটু জানালাটা খুলে দেখি তো।"
+  },
+  {
+    "file": "audio/sfx-village-morning-birds.mp3",
+    "name": "village-morning-birds",
+    "prompt": "Soft morning birds chirping in quiet rural forest railway clearing",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 26,
+    "afterText": "[stability: 0.38] কাঠের ভারী শাটার ঠেলে তুলতেই কামরার ভেতর ঝাপটা দিল ভেজা শালপাতা আর ভোরের মিষ্টি বাতাস।"
+  },
+  {
+    "file": "audio/sfx-bansuri-flute-warm.mp3",
+    "name": "bansuri-flute-warm",
+    "prompt": "Soft romantic rural Bengali bamboo flute melody in morning sunshine",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 34,
+    "afterText": "[stability: 0.38] জীবন মাঝে মাঝে কোনো ঘোষণা না দিয়েই এমন এক মুহূর্ত এনে দাঁড় করায়—যেখান থেকে মানুষ আর ফিরে আসতে পারে না।"
+  },
+  {
+    "file": "audio/sfx-barefoot-steps.mp3",
+    "name": "barefoot-steps",
+    "prompt": "Gentle footsteps stepping down from train iron footboard onto gravel platform",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 41,
+    "afterText": "[stability: 0.38] কী ভেবে শুভ্র আর জানালার ওপাশে বসে থাকতে পারল না।"
+  },
+  {
+    "file": "audio/sfx-guard-whistle-flag.mp3",
+    "name": "guard-whistle-flag",
+    "prompt": "Shrill train guard whistle blowing twice on rural station platform",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 48,
+    "afterText": "[stability: 0.38] শুভ্র লক্ষ করল, কাজলের কথার ভেতর কোনো অভিযোগ নেই—আছে কেবল ধুলোমাখা শান্ত এক সংগ্রাম।"
+  },
+  {
+    "file": "audio/sfx-train-depart-mist.mp3",
+    "name": "train-depart-mist",
+    "prompt": "Local train horn and rhythmic wheels pulling away from rural station into forest",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 55,
+    "afterText": "[calm] কথা দিলাম। ভালো থেকো!"
+  },
+  {
+    "file": "audio/sfx-afternoon-village-breeze.mp3",
+    "name": "afternoon-village-breeze",
+    "prompt": "Quiet morning rural courtyard breeze with soft rustling leaves and distant doves",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 57,
+    "afterText": "[stability: 0.38] প্ল্যাটফর্মে দাঁড়িয়ে বুকের কাছে দশ টাকার নোটটা চেপে ধরে অপলক তাকিয়ে রইল কাজল—যতক্ষণ না ট্রেন মিলিয়ে গেল।"
+  },
+  {
+    "file": "audio/sfx-ektara-flute-peace.mp3",
+    "name": "ektara-flute-peace",
+    "prompt": "Gentle contemplative Bengali ektara and flute background motif",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 57,
+    "afterText": "[stability: 0.38] প্ল্যাটফর্মে দাঁড়িয়ে বুকের কাছে দশ টাকার নোটটা চেপে ধরে অপলক তাকিয়ে রইল কাজল—যতক্ষণ না ট্রেন মিলিয়ে গেল।"
+  },
+  {
+    "file": "audio/sfx-tea-cup-clink.mp3",
+    "name": "tea-cup-clink",
+    "prompt": "Two ceramic tea cups clinking lightly on small tray in courtyard",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 61,
+    "afterText": "[stability: 0.38] নকশার প্রতিটি রেখায় যেন লেগে আছে শালবনের লাল মাটির গন্ধ।"
+  },
+  {
+    "file": "audio/sfx-night-crickets.mp3",
+    "name": "night-crickets",
+    "prompt": "Dense midnight rural crickets chirping in thick cold mist",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 74,
+    "afterText": "[stability: 0.38] মানুষের মন যখন কাউকে একবার সত্যি খুঁজে পেতে চায়, তখন পৃথিবীর সব দীর্ঘ ছুটিও বড় অসহ্য মনে হয়।"
+  },
+  {
+    "file": "audio/sfx-wheel-screech-brake.mp3",
+    "name": "wheel-screech-brake",
+    "prompt": "Heavy train iron brakes screeching to a halt at misty station at night",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 74,
+    "afterText": "[stability: 0.38] মানুষের মন যখন কাউকে একবার সত্যি খুঁজে পেতে চায়, তখন পৃথিবীর সব দীর্ঘ ছুটিও বড় অসহ্য মনে হয়।"
+  },
+  {
+    "file": "audio/sfx-goat-short.mp3",
+    "name": "goat-short",
+    "prompt": "Lone sleepy village goat bleating softly in foggy dark station corner",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 80,
+    "afterText": "[stability: 0.38] কুয়াশার দেয়ালে ধাক্কা খেয়ে ফিরে এল ওর নিজেরই গলার স্বর। চারদিকে নিস্তব্ধ।"
+  },
+  {
+    "file": "audio/sfx-glass-window-knock.mp3",
+    "name": "glass-window-knock",
+    "prompt": "Urgent tapping knuckles on misty glass window pane of wooden cabin",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 82,
+    "afterText": "[stability: 0.38] বুকটা ধড়াস করে উঠল শুভ্রর। সে দৌড়ে গেল স্টেশন মাস্টার রমজান মিয়ার ছোট্ট কাঠের কেবিনের দিকে।"
+  },
+  {
+    "file": "audio/sfx-esraj-sitar-sorrow.mp3",
+    "name": "esraj-sitar-sorrow",
+    "prompt": "Deep mournful slow Bengali esraj and bowed string sorrow motif",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 86,
+    "afterText": "[hesitates] চাচা, একটা মেয়ের খোঁজ নেব—কাজল! মৃৎপাড়ায় বাড়ি, এখানে মাটির পুতুল আর নকশি হাঁড়ি বেচত। আজ আসেনি কেন?"
+  },
+  {
+    "file": "audio/sfx-train-siren-jerk.mp3",
+    "name": "train-siren-jerk",
+    "prompt": "Final warning train whistle echoing through dense night mist",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 91,
+    "afterText": "[stability: 0.36] [sad] বজ্রাহতের মতো শূন্য প্ল্যাটফর্মে পাথর হয়ে দাঁড়িয়ে রইল শুভ্র। পায়ের তলা থেকে যেন সরে গেল মাটি।"
+  },
+  {
+    "file": "audio/sfx-train-clack-moving.mp3",
+    "name": "train-clack-moving",
+    "prompt": "Steady nostalgic evening train rhythm over steel joints",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 94,
+    "afterText": "[stability: 0.38] [sad] কাঁধ ঝুলে পড়া ভারী পায়ে ধীরে ধীরে সে আবার উঠে দাঁড়াল চলন্ত ট্রেনের পাদানীতে—ডুবে গেল কালো রাতের ভেতর।"
+  },
+  {
+    "file": "audio/sfx-sad-bamboo-flute.mp3",
+    "name": "sad-bamboo-flute",
+    "prompt": "Deeply nostalgic lonely bamboo flute melody in golden dusk",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 94,
+    "afterText": "[stability: 0.38] [sad] কাঁধ ঝুলে পড়া ভারী পায়ে ধীরে ধীরে সে আবার উঠে দাঁড়াল চলন্ত ট্রেনের পাদানীতে—ডুবে গেল কালো রাতের ভেতর।"
+  },
+  {
+    "file": "audio/sfx-paper-rustle.mp3",
+    "name": "paper-rustle",
+    "prompt": "Old leather diary pages turning softly in quiet train coach",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 97,
+    "afterText": "[stability: 0.4] গায়ে গরম চাদর, চোখে পুরু চশমা। কোলের ওপর খোলা পুরনো চামড়ার মলাটের একটা ডায়েরি।"
+  },
+  {
+    "file": "audio/sfx-sunset-flute-baul-climax.mp3",
+    "name": "sunset-flute-baul-climax",
+    "prompt": "Emotional soaring Bengali sunset flute and soft acoustic strings climax",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 106,
+    "afterText": "[stability: 0.4] আজ আর কোনো ট্রেন ধরার তাড়া নেই... আজ শুধু একবার শেষবারের মতো দেখা।"
+  },
+  {
+    "file": "audio/sfx-dry-sal-leaves-steps.mp3",
+    "name": "dry-sal-leaves-steps",
+    "prompt": "Dry golden sal leaves swirling and rustling gently across quiet platform",
+    "durationSeconds": 2.4,
+    "loop": false,
+    "lineIndex": 106,
+    "afterText": "[stability: 0.4] আজ আর কোনো ট্রেন ধরার তাড়া নেই... আজ শুধু একবার শেষবারের মতো দেখা।"
+  },
+  {
+    "file": "audio/sfx-train-depart-mist.mp3",
+    "name": "train-depart-mist",
+    "prompt": "Gentle nostalgic distant train whistle fading softly into evening forest",
+    "durationSeconds": 3.2,
+    "loop": false,
+    "lineIndex": 116,
+    "afterText": "[stability: 0.4] বিকেলের হালকা হাওয়ায় সোনালি রোদের কণার মতোই ধীরে ধীরে মিলিয়ে গেল সেই মায়াবী ছায়া।"
+  },
+  {
+    "file": "audio/sfx-outro-flute-ektara-guitar.mp3",
+    "name": "outro-flute-ektara-guitar",
+    "prompt": "Warm reflective acoustic guitar and soft Bengali flute outro melody",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 117,
+    "afterText": "[stability: 0.4] মৃদু বাঁশি বাজিয়ে আবার সামনে এগোল ট্রেন—কিন্তু আজ আর মনে কোনো হাহাকার নেই।"
+  }
+]

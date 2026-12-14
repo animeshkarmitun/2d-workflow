@@ -1,0 +1,63 @@
+{
+  "rimi": {
+    "gender": "female",
+    "ageGroup": "child",
+    "voicePreset": "deshi_girl_young",
+    "pitchFactor": 1.11,
+    "formantFactor": 1.07,
+    "speed": 1.04,
+    "eqProfile": "bright",
+    "stability": 0.24
+  },
+  "mita": {
+    "gender": "female",
+    "ageGroup": "middle",
+    "voicePreset": "female",
+    "pitchFactor": 0.98,
+    "formantFactor": 0.99,
+    "speed": 0.98,
+    "eqProfile": "warm",
+    "stability": 0.30
+  },
+  "thamma": {
+    "gender": "female",
+    "ageGroup": "elder",
+    "voicePreset": "elder_female",
+    "pitchFactor": 0.94,
+    "speed": 0.90,
+    "eqProfile": "elder",
+    "stability": 0.32
+  },
+  "anirban": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "jalil",
+    "pitchFactor": 0.97,
+    "eqProfile": "warm",
+    "stability": 0.32
+  },
+  "narrator": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "deep",
+    "pitchFactor": 0.98,
+    "eqProfile": "warm",
+    "stability": 0.36
+  },
+  "photographer": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "barek",
+    "pitchFactor": 1.02,
+    "eqProfile": "bright",
+    "stability": 0.26
+  },
+  "ratan": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "guard",
+    "pitchFactor": 0.98,
+    "eqProfile": "warm",
+    "stability": 0.28
+  }
+}

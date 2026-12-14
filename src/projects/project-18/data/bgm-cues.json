@@ -1,0 +1,83 @@
+[
+  {
+    "file": "audio/bgm-tense-confrontation.mp3",
+    "name": "tense-confrontation",
+    "prompt": "Dark urgent emotional cello and heartbeat pulse underscore",
+    "durationSeconds": 25,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/bgm-nostalgic-90s-dhaka.mp3",
+    "name": "nostalgic-90s-dhaka",
+    "prompt": "Warm nostalgic 1990s Bengali acoustic guitar and mellow flute melody",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 4,
+    "afterText": "[dramatic] [softly] চল্লিশ লাখ টাকার ঝকঝকে গাড়িটায় বসেই সেদিন অয়ন বুঝেছিল—টাকা দিয়ে শহরের সবচেয়ে বড় বিলাসিতা কেনা যায়, কিন্তু আটকে থাকা সময়ের কাছ থেকে বাবার দশটা মিনিট কেনা যায় না।"
+  },
+  {
+    "file": "audio/bgm-warm-family.mp3",
+    "name": "warm-family",
+    "prompt": "Gentle heartfelt Bengali acoustic bansuri flute and soft plucked strings",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 9,
+    "afterText": "[warm] ১৯৯৬ সালের পুরান ঢাকা। গলির ভেতর তখনও কংক্রিটের জঙ্গল ওঠেনি, আর ছোট্ট অয়নের পৃথিবীটা ছিল বাবার সেই কালো ফিনিক্স সাইকেলের হাতলের ভেতরেই সীমাবদ্ধ।"
+  },
+  {
+    "file": "audio/bgm-regret-shehnai.mp3",
+    "name": "regret-shehnai",
+    "prompt": "Heartrending soft Bengali flute and slow strings sacrifice underscore",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 23,
+    "afterText": "[tender] পরের বার অবশ্যই আনবো খোকা! এখন এই ডিমভাজিটা শেষ কর, নইলে ঠান্ডা হয়ে শক্ত হয়ে যাবে। আর খাতাটা... নিচের স্টেশনারি দোকানে রেখে আসতে বলেছি, তুই পেট ভরে খেয়ে বাড়ির গলিতে দৌড়ে যা, আমি বিকেলে খাতা নিয়ে ফিরছি।"
+  },
+  {
+    "file": "audio/bgm-tense-confrontation.mp3",
+    "name": "tense-confrontation",
+    "prompt": "Low brooding strings and subtle rain tension underscore",
+    "durationSeconds": 25,
+    "loop": true,
+    "lineIndex": 37,
+    "afterText": "[calm] তখনও শহরের রাতগুলোতে এত তাড়া ছিল না। লোডশেডিংয়ের অন্ধকারেও একটা হারিকেন আর একটা ল্যান্ডফোনের রিংয়ে মানুষগুলোর মন ভরে যেত।"
+  },
+  {
+    "file": "audio/bgm-soft-night-piano.mp3",
+    "name": "soft-night-piano",
+    "prompt": "Melancholic solo piano and gentle cello passage of time underscore",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 46,
+    "afterText": "[sad] সেদিন বাবার বুক ভেঙে গিয়েছিল, অথচ তিনি মুখ ফুটে একটি কথাও বললেন না। কেবল নীরবে মুছে দিয়েছিলেন বৃষ্টির জলে ভেজা সেই পুরোনো সাইকেলের বেলটা।"
+  },
+  {
+    "file": "audio/bgm-grief-ektara.mp3",
+    "name": "grief-ektara",
+    "prompt": "Deep emotional piano and sorrowful bansuri realization underscore",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 53,
+    "afterText": "[whispers] [sad] ঠিকই তো বলেছে অয়ন... নতুন জায়গায় পুরোনো ভাঙা জিনিসের আর কী কাজ! আমরাও তো পুরোনো হয়ে গেছি রে..."
+  },
+  {
+    "file": "audio/bgm-tense-confrontation.mp3",
+    "name": "tense-confrontation",
+    "prompt": "High-stakes urgent dramatic strings and pulse",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 60,
+    "afterText": "[sad] [softly] আচ্ছা খোকা... তুই বড় কাজ কর। শুক্রবারেই না হয় দশটা মিনিট দিস..."
+  },
+  {
+    "file": "audio/bgm-hopeful-dawn.mp3",
+    "name": "hopeful-dawn",
+    "prompt": "Warm uplifting Bengali bamboo flute, acoustic guitar and golden sunrise melody",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 66,
+    "afterText": "[sad] জরুরি বিভাগের লাল আলোর নিচে সেদিন শহরের সফলতম মানুষটি টের পেয়েছিল—বাবার সেই মরিচা পড়া সাইকেলের বেলের চেয়ে দামি তার জীবনের আর কিছুই ছিল না।"
+  }
+]

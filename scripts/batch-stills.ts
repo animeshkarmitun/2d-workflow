@@ -29,9 +29,13 @@ async function renderSheet(opts: {
   mkdirSync(path.dirname(outSheet), { recursive: true });
 
   console.log(`Rendering ${frames.length} ${label} stills...`);
+  const clampedFrames: number[] = [];
+  const stillPaths: string[] = [];
   for (let i = 0; i < frames.length; i++) {
     const f = Math.max(0, Math.min(composition.durationInFrames - 1, frames[i]));
+    clampedFrames.push(f);
     const outFile = path.join(tmpDir, `still-${String(i).padStart(2, "0")}.jpg`);
+    stillPaths.push(outFile);
     await renderStill({
       composition,
       serveUrl,
@@ -47,14 +51,37 @@ async function renderSheet(opts: {
   const ffmpeg = getFfmpegPath();
   const cols = 4;
   const rows = Math.ceil(frames.length / cols);
+  const tileScale = composition.width < composition.height ? "270:480" : "480:270";
+  const fontArg = "public/fonts/HindSiliguri-Bold.ttf";
+
+  const inputArgs: string[] = [];
+  const filterParts: string[] = [];
+  const concatInputs: string[] = [];
+
+  for (let i = 0; i < clampedFrames.length; i++) {
+    const f = clampedFrames[i];
+    const totalSec = Math.floor(f / composition.fps);
+    const mm = String(Math.floor(totalSec / 60)).padStart(2, "0");
+    const ss = String(totalSec % 60).padStart(2, "0");
+    const stamp = `F\\:${f} | ${mm}\\:${ss}`;
+    inputArgs.push("-i", stillPaths[i]);
+    filterParts.push(
+      `[${i}:v]scale=${tileScale},drawtext=fontfile='${fontArg}':text='${stamp}':x=8:y=8:fontsize=16:fontcolor=white:box=1:boxcolor=black@0.72:boxborderw=4[v${i}]`
+    );
+    concatInputs.push(`[v${i}]`);
+  }
+
+  const filterComplex = `${filterParts.join(";")};${concatInputs.join("")}concat=n=${clampedFrames.length}:v=1:a=0,tile=${cols}x${rows}[out]`;
+
   execFileSync(
     ffmpeg,
     [
       "-y",
-      "-i",
-      path.join(tmpDir, "still-%02d.jpg"),
-      "-vf",
-      `scale=480:270,tile=${cols}x${rows}`,
+      ...inputArgs,
+      "-filter_complex",
+      filterComplex,
+      "-map",
+      "[out]",
       "-frames:v",
       "1",
       "-update",
@@ -120,8 +147,9 @@ async function main() {
       label: "overview",
     });
 
-    // 2. Automatic action-verb physical-contact QA sheet (if voice-segments.json exists)
-    const actionBeats = findActionBeats(projectId, composition.fps);
+    // 2. Automatic action-verb physical-contact QA sheet (for full 16:9 story compositions)
+    const isShort = composition.width < composition.height;
+    const actionBeats = isShort ? [] : findActionBeats(projectId, composition.fps);
     if (actionBeats.length > 0) {
       // Sample up to 12 evenly distributed action beats (prioritizing hand-hold / hug / head / bottle)
       const step = Math.max(1, actionBeats.length / 12);

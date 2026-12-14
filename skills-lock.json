@@ -1,6 +1,12 @@
 {
   "version": 1,
   "skills": {
+    "caption-animation": {
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github",
+      "skillPath": "skills/caption-animation/SKILL.md",
+      "computedHash": "1bcfe2026d1b2a81ff7257d7149f4a555d6d28e238be909050c308bec85ea513"
+    },
     "music": {
       "source": "elevenlabs/skills",
       "sourceType": "github",
@@ -31,6 +37,12 @@
       "skillPath": "skills/remotion-render/SKILL.md",
       "computedHash": "02d2e3245278f34d13465fc562cd730bd2d6efb443417e068800788ee44e2b87"
     },
+    "short-form-video": {
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github",
+      "skillPath": "skills/short-form-video/SKILL.md",
+      "computedHash": "f2cb1610f64f2f3013ff20ef6acc4094bcd8de2c578098643f110926c7ef4df2"
+    },
     "sound-effects": {
       "source": "elevenlabs/skills",
       "sourceType": "github",
@@ -48,6 +60,12 @@
       "sourceType": "github",
       "skillPath": "text-to-speech/SKILL.md",
       "computedHash": "8c3d7e7a98cb7d0f5da1df85d62b0c2f6523559a2cd987ff9ef3ec1dd8df81d1"
+    },
+    "yt-shorts": {
+      "source": "jakeschincariol/youtube-agent-skill",
+      "sourceType": "github",
+      "skillPath": "skills/yt-shorts/SKILL.md",
+      "computedHash": "2fbb81d9bde586be60bb8f10446e38a2488e9903cb9243772f132ebda0f79b04"
     }
   }
 }
