@@ -1,0 +1,64 @@
+{
+  "narrator": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "narrator",
+    "eqProfile": "warm",
+    "stability": 0.36
+  },
+  "mahmud": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "deshi_man_01",
+    "eqProfile": "warm",
+    "pitchFactor": 0.96
+  },
+  "rupa": {
+    "gender": "female",
+    "ageGroup": "young",
+    "voicePreset": "shapla",
+    "eqProfile": "bright",
+    "speed": 1.05,
+    "stability": 0.26,
+    "style": 0.18
+  },
+  "amena": {
+    "gender": "female",
+    "ageGroup": "elder",
+    "voicePreset": "deshi_dadi_elder",
+    "eqProfile": "elder",
+    "pitchFactor": 0.91,
+    "speed": 0.92
+  },
+  "jorina": {
+    "gender": "female",
+    "ageGroup": "middle",
+    "voicePreset": "morjina",
+    "pitchFactor": 1.01,
+    "style": 0.22,
+    "stability": 0.28
+  },
+  "jabbar": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "gafur",
+    "eqProfile": "elder",
+    "pitchFactor": 0.92,
+    "stability": 0.26
+  },
+  "kader": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "tomiz",
+    "eqProfile": "bright",
+    "pitchFactor": 1.04,
+    "speed": 1.03
+  },
+  "customer": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "nuru",
+    "eqProfile": "warm",
+    "pitchFactor": 0.95
+  }
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "file": "audio/sfx-dhaka-morning-alley.mp3",
+    "name": "dhaka-morning-alley",
+    "prompt": "Busy Dhaka city morning narrow alley ambience with distant rickshaw bells and faint traffic",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-kettle-boil.mp3",
+    "name": "kettle-boil",
+    "prompt": "Simmering tea kettle at street stall",
+    "durationSeconds": 12,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-motorcycle-rev.mp3",
+    "name": "motorcycle-rev",
+    "prompt": "Old commuter motorcycle engine revving and braking sharply in narrow street",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 5,
+    "afterText": "ঠিক তখনই গলির মোড়ে শোনা গেল পুরনো একটা মোটরসাইকেলের আওয়াজ।"
+  },
+  {
+    "file": "audio/sfx-dog-bark-fierce.mp3",
+    "name": "dog-bark-fierce",
+    "prompt": "Scrawny stray dog barking aggressively chasing motorcycle wheel",
+    "durationSeconds": 2.6,
+    "loop": false,
+    "lineIndex": 7,
+    "afterText": "গলির ময়লার স্তূপের পাশ দিয়ে যেতেই বিপত্তি ঘটল। আচমকা ছুটে এল রোগাপটকা, লালচে-বাদামী রঙের একটা রাস্তার কুকুর।"
+  },
+  {
+    "file": "audio/sfx-lonely-piano.mp3",
+    "name": "lonely-piano",
+    "prompt": "Soft melancholic solo piano melody expressing urban loneliness and empathy",
+    "durationSeconds": 18,
+    "loop": true,
+    "lineIndex": 14,
+    "afterText": "[sighs] উফ, প্রতিদিন সকালে এই এক যন্ত্রণা! শহরের কারো মেজাজেই শান্তি নেই।"
+  },
+  {
+    "file": "audio/sfx-dog-sniff-gulp.mp3",
+    "name": "dog-sniff-gulp",
+    "prompt": "Stray dog sniffing food cautiously on pavement then eating quickly",
+    "durationSeconds": 2.2,
+    "loop": false,
+    "lineIndex": 22,
+    "afterText": "ব্যাগ থেকে ছোট প্লাস্টিকের টিফিন বক্স বের করল আকাশ। ভেতরে দুটো টাটকা বনরুটি আর একটা সেদ্ধ ডিম। সে একটা বনরুটির টুকরো ছিঁড়ে আলতো করে ছুড়ে দিল।"
+  },
+  {
+    "file": "audio/sfx-dog-happy-whine.mp3",
+    "name": "dog-happy-whine",
+    "prompt": "Gentle affectionate dog whine and soft panting",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 25,
+    "afterText": "তারপর নিজে হাঁটু গেড়ে পাশে বসে আলতো করে হাত বুলিয়ে দিল কুকুরটার মাথায়।"
+  },
+  {
+    "file": "audio/sfx-city-dusk-ambience.mp3",
+    "name": "city-dusk-ambience",
+    "prompt": "Quiet Dhaka evening street dusk ambience with soft distant traffic hum and crickets",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 27,
+    "afterText": "ভালু ভেজা নাকটা আকাশের হাতের তালুতে ঘষে দিয়ে বিশ্বস্ততায় তাকিয়ে রইল। সেদিন সকালে শহরের বুকে দুটো একলা প্রাণের অদৃশ্য এক বন্ধন তৈরি হয়ে গেল।"
+  },
+  {
+    "file": "audio/sfx-dog-joy-pant.mp3",
+    "name": "dog-joy-pant",
+    "prompt": "Excited happy dog panting, soft joyful whimpers and tail wagging",
+    "durationSeconds": 2.8,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "টাই ঢিলা করে, কাঁধে ব্যাগ নিয়ে আকাশ অফিস থেকে বেরোতেই দূর থেকে তাকে দেখে আনন্দে ছুটে এল ভালু।"
+  },
+  {
+    "file": "audio/sfx-biscuit-crunch.mp3",
+    "name": "biscuit-crunch",
+    "prompt": "Crisp biscuit wrapper crinkle and gentle crunching",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 34,
+    "afterText": "আকাশ হেসে কানের পেছনে চুলকে দিয়ে পকেট থেকে বিস্কুটের প্যাকেট বের করল।"
+  },
+  {
+    "file": "audio/sfx-sorrow-cello.mp3",
+    "name": "sorrow-cello",
+    "prompt": "Deep mournful solo cello melody building emotional heartbreak",
+    "durationSeconds": 18,
+    "loop": true,
+    "lineIndex": 41,
+    "afterText": "আকাশের চোখে ছিল এক বুক স্বপ্ন। ভালু আলতো করে জিভ দিয়ে আকাশের হাতটা চেটে দিল, যেন মূক ভাষায় জানিয়ে দিল সে সবসময় পাশে আছে।"
+  },
+  {
+    "file": "audio/sfx-thunder-distant.mp3",
+    "name": "thunder-distant",
+    "prompt": "Low ominous distant thunder rumble before storm",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 42,
+    "afterText": "কয়েকদিন পরের বিষণ্ণ বিকেল। ধানমন্ডি লেকের পাড়ে জমেছে ভারী কালো মেঘ। ধূসর আকাশের নিচে পানিতে দুলছে ঢেউ, পাথরের বেঞ্চের পাশে উড়ছে শুকনো পাতা।"
+  },
+  {
+    "file": "audio/sfx-rose-drop-wind.mp3",
+    "name": "rose-drop-wind",
+    "prompt": "Gust of wind and dry leaves rustling as flower drops on stone path",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 48,
+    "afterText": "আকাশ পাথরের মতো জমে গেল। তার কাঁপা হাত থেকে লাল গোলাপটা ফসকে মাটিতে পড়ে গেল।"
+  },
+  {
+    "file": "audio/sfx-sudden-rain-thunder.mp3",
+    "name": "sudden-rain-thunder",
+    "prompt": "Sharp crack of thunder and sudden heavy monsoon downpour hitting pavement",
+    "durationSeconds": 4,
+    "loop": false,
+    "lineIndex": 55,
+    "afterText": "নিলুফার কাঁধে ব্যাগ তুলে নিয়ে একবারও পেছনে না তাকিয়ে দ্রুত পায়ে হেঁটে চলে গেল। আকাশ পাথরের মূর্তির মতো একা দাঁড়িয়ে রইল লেকের পাড়ে।"
+  },
+  {
+    "file": "audio/sfx-heavy-rain-flyover.mp3",
+    "name": "heavy-rain-flyover",
+    "prompt": "Heavy monsoon rain pouring over concrete city flyover and dripping puddles",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 56,
+    "afterText": "ঠিক তখনই আকাশের গালে এসে পড়ল প্রথম বৃষ্টির ফোঁটা। চোখের নোনা জলের সঙ্গে মিশে গেল শীতল জল। পরক্ষণেই প্রবল বজ্রপাতে আকাশ কেঁপে উঠে নামল মুষলধারে বৃষ্টি।"
+  },
+  {
+    "file": "audio/sfx-emotional-pad-dark.mp3",
+    "name": "emotional-pad-dark",
+    "prompt": "Dark brooding emotional ambient drone for despair",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 56,
+    "afterText": "ঠিক তখনই আকাশের গালে এসে পড়ল প্রথম বৃষ্টির ফোঁটা। চোখের নোনা জলের সঙ্গে মিশে গেল শীতল জল। পরক্ষণেই প্রবল বজ্রপাতে আকাশ কেঁপে উঠে নামল মুষলধারে বৃষ্টি।"
+  },
+  {
+    "file": "audio/sfx-car-horn-rush.mp3",
+    "name": "car-horn-rush",
+    "prompt": "Loud echoing car horn and fast vehicles rushing past wet road",
+    "durationSeconds": 2.6,
+    "loop": false,
+    "lineIndex": 62,
+    "afterText": "সব আশা নিভে যাচ্ছিল তার। চোখ দুটো শক্ত করে বুজে, কাঁপা হাতে সে হাত বাড়াল ফ্লাইওভারের নিচের রাস্তার ডিভাইডার আর রেলিংয়ের দিকে, যেখান দিয়ে ঝড়ের বেগে ছুটে যাচ্ছে গাড়ি।"
+  },
+  {
+    "file": "audio/sfx-drizzle-night-soft.mp3",
+    "name": "drizzle-night-soft",
+    "prompt": "Gentle night rain drizzle with soft wet drips under streetlamp",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 69,
+    "afterText": "আকাশের ডাকে কোনো সাড়া এল না। নিমিষেই অন্ধকারে হারিয়ে গেল ভালু। ভেঙে পড়া আকাশ আবারও একা পড়ে রইল ফুটপাতে।"
+  },
+  {
+    "file": "audio/sfx-bread-thud.mp3",
+    "name": "bread-thud",
+    "prompt": "Soft thud of packaged bread loaf placed gently onto lap",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 72,
+    "afterText": "প্লাস্টিকের এক কোণা ছিঁড়ে গেছে—হয়তো পাশের কোনো বন্ধ বেকারির বাইরের র‍্যাক থেকে ছিনিয়ে নিয়ে এসেছে, নিজের ক্ষুধার্ত মানুষটার জন্য!"
+  },
+  {
+    "file": "audio/sfx-bansuri-flute-warm.mp3",
+    "name": "bansuri-flute-warm",
+    "prompt": "Soulful tender Bengali bamboo flute bansuri melody of unconditional love",
+    "durationSeconds": 18,
+    "loop": true,
+    "lineIndex": 73,
+    "afterText": "মৃদু শব্দে পাউরুটিটা আকাশের হাঁটুর ওপর নামিয়ে রাখল ভালু। তারপর ভেজা মাথাটা আকাশের বুকে গুঁজে দিয়ে আলতো ধাক্কা দিতে লাগল।"
+  },
+  {
+    "file": "audio/sfx-outro-flute-ektara-guitar.mp3",
+    "name": "outro-flute-ektara-guitar",
+    "prompt": "Uplifting soulful Bengali flute, ektara, and warm acoustic guitar cinematic outro",
+    "durationSeconds": 20,
+    "loop": true,
+    "lineIndex": 80,
+    "afterText": "এরপর আকাশ পাউরুটির প্যাকেট ছিঁড়ে নিজে এক টুকরো মুখে দিল, আর বড় অর্ধেকটা ভেঙে পরম ভালোবাসায় খাইয়ে দিতে লাগল ভালুকে। বৃষ্টিভেজা ফুটপাতে দুজনে ভাগ করে খেল পৃথিবীর সবচেয়ে দামি খাবার।"
+  }
+]

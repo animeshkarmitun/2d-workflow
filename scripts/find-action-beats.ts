@@ -17,10 +17,27 @@ export interface ActionBeat {
 
 const ACTION_PATTERNS = [
   /হাত\s*ধরে/,
+  /হাত\s*বাড়াল/,
+  /হাত\s*জোড়/,
   /মাথায়\s*হাত/,
+  /পিঠ\s*চাপড়ে/,
+  /পিঠে\s*হাত/,
   /জড়িয়ে\s*ধরে/,
+  /পা\s*জড়িয়ে/,
   /মাথা\s*নিচু/,
+  /মাথা\s*চাপড়ে/,
   /পায়ের\s*কাছে/,
+  /মুখ\s*চেপে/,
+  /কপাল\s*টিপে/,
+  /কপালে\s*হাত/,
+  /চোখ\s*মুছে/,
+  /ঠোঁট\s*কামড়ে/,
+  /বসে\s*(?:পড়ে|আছে|রইল)/,
+  /চেয়ারে|সোফায়|খাটে|পাটি/,
+  /লুটিয়ে\s*পড়ে/,
+  /তালা|শাটার/,
+  /পর্দার\s*আড়ালে/,
+  /ট্রে|বাক্স|কাগজ|কলম|টিফিন|বাটি|মিষ্টি|সই|ছিঁড়ে\s*ফেলে/,
   /তুলে\s*দিল/,
   /হাতে\s*নিয়ে/,
   /পড়ে\s*গেল/,
@@ -28,18 +45,28 @@ const ACTION_PATTERNS = [
   /দরজা/,
   /দৌড়/,
   /hold(s|ing)?\s+hand/i,
+  /folded\s+hands/i,
   /hug(s|ging)?/i,
+  /pat(s|ting)?/i,
   /kneel(s|ing)?/i,
+  /sit(s|ting)?|seated/i,
   /pick(s|ed)?\s+up/i,
   /drop(s|ped)?/i,
   /bow(s|ed)?\s+head/i,
+  /cover(s|ing)?\s+mouth/i,
+  /shutter|padlock|lock/i,
+  /tray|box|paper|tear(s|ing)?/i,
 ];
 
 export function compToProjectId(compId: string): string {
-  const m = compId.match(/^Project(\d+)$/i);
+  const m = compId.match(/^Project(\d+)/i);
   if (m) return `project-${m[1]}`;
   if (/^MainStory$/i.test(compId)) return "project-1";
   return compId.toLowerCase();
+}
+
+export function isShortComp(compId: string): boolean {
+  return /short\d*$/i.test(compId);
 }
 
 export function findActionBeats(project: string, fps: number): ActionBeat[] {

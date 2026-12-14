@@ -30,7 +30,7 @@ export function buildCaptionChunks(
 
     if (
       SENTENCE_BREAK_PUNCTUATION.test(cleanText) ||
-      (cleanText.endsWith(",") && current.length >= 4)
+      ((cleanText.endsWith(",") || cleanText.endsWith("—")) && current.length >= 4)
     ) {
       clauses.push(current);
       current = [];

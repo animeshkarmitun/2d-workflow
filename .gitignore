@@ -11,6 +11,8 @@ output/
 # Duplicate generated TTS & temp chunks (canonical audio lives in public/audio/)
 app-data/*/voiceover.mp3
 app-data/*/.tts-tmp/
+app-data/*/voices/
+app-data/voice-library/
 
 # OS & logs
 .DS_Store

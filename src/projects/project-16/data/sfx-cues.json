@@ -1,0 +1,173 @@
+[
+  {
+    "file": "audio/sfx-shutter-slam.mp3",
+    "name": "shutter-slam",
+    "prompt": "Heavy metal corrugated shop shutter slamming down loudly",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-iron-lock-click.mp3",
+    "name": "iron-lock-click",
+    "prompt": "Heavy iron padlock snapping shut with metallic clank",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-crowd-murmur.mp3",
+    "name": "crowd-murmur",
+    "prompt": "Rural market crowd murmuring in shock",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-village-birds.mp3",
+    "name": "village-birds",
+    "prompt": "Warm daytime rural Bangladesh courtyard birds chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 7,
+    "afterText": "[calm] [sighs] আমাদের দশ বছরের তিল তিল করে গড়া সংসার আর এই দোকান এক নিমিষে ধুলোয় মিশে গেল... অথচ গল্পটা শুরু হয়েছিল মাত্র ছয় মাস আগে, ভীষণ সাধারণ একটা দুপুরের চায়ের আড্ডায়।"
+  },
+  {
+    "file": "audio/sfx-bangle-jingle.mp3",
+    "name": "bangle-jingle",
+    "prompt": "Glass bangles jingling rapidly as a woman gestures excitedly",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 10,
+    "afterText": "[excited] [speed: 1.08] আরে ধুর খালাআআ! বিশ বিঘা জমি কই থিকা আইবো! ওই সবই তো কবেই নদীর পেটে চইলা গেছে! খালি খালি মানুষে যে কী বাড়ায়া কয়!"
+  },
+  {
+    "file": "audio/sfx-night-crickets.mp3",
+    "name": "night-crickets",
+    "prompt": "Quiet rural village night crickets chirping softly",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 18,
+    "afterText": "[dramatic] জরিনা খালার ঠোঁটের কোণের বাঁকা হাসিটা কেউ খেয়াল করলো না—না রূপা, না আমেনা। অথচ এই একটা হাসির ঝড়ই পরদিন থেকে পুরো গঞ্জে আগুনের মতো ছড়িয়ে পড়তে যাচ্ছিল!"
+  },
+  {
+    "file": "audio/sfx-bazaar-hum.mp3",
+    "name": "bazaar-hum",
+    "prompt": "Bustling rural Bangladeshi market daytime crowd chatter",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 26,
+    "afterText": "[scoffs] [sarcastic] থাক থাক, এত বইয়ের বুলি আমারে শুনাইতে হইবো না! যার গায়ে লাগে সে সইরা থাকবো, আমি কারও মন জুগাইয়া মিছা মিছা কথা কইতে পারুম না বাবা! ঘুমাও তো এখন!"
+  },
+  {
+    "file": "audio/sfx-shop-fan.mp3",
+    "name": "shop-fan",
+    "prompt": "Old ceiling fan whirring steadily indoors",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 26,
+    "afterText": "[scoffs] [sarcastic] থাক থাক, এত বইয়ের বুলি আমারে শুনাইতে হইবো না! যার গায়ে লাগে সে সইরা থাকবো, আমি কারও মন জুগাইয়া মিছা মিছা কথা কইতে পারুম না বাবা! ঘুমাও তো এখন!"
+  },
+  {
+    "file": "audio/sfx-heartbeat-thump.mp3",
+    "name": "heartbeat-thump",
+    "prompt": "Slow heavy dramatic heartbeat pulse in silence",
+    "durationSeconds": 2.5,
+    "loop": false,
+    "lineIndex": 32,
+    "afterText": "[amused] [chuckles] আরে মিয়া, রাগ করো না যেন! তা তোমার বউয়ের মুখ থিকাই তো শুনলাম, রাত হইলে নাকি ট্রাক্টরের মতো নাক ডাকো! হা হা হা! সেই নাক ডাকার আওয়াজেই বুঝি পাড়ার কুকুর-বেড়ালের ঘুম ভাঙে? যাই গা ভাই, পরে আইমুনে..."
+  },
+  {
+    "file": "audio/sfx-tiffin-rattle.mp3",
+    "name": "tiffin-rattle",
+    "prompt": "Metal tiffin carrier clinking gently from trembling hands",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 34,
+    "afterText": "[crying] [whispers] হায় আল্লাহ্‌... মানুষটা আমার জন্য এত অপমান সহ্য করছে! রোজ বাজারে এইভাবে মুখ বুইঝা হাসতে হাসতে অপমানের বিষ গিলছে! আর আমি কিনা ঘরের কথা বাইরে ছড়াইয়া গর্ব করতাম... হায় রে আমার পোড়া কপাল!"
+  },
+  {
+    "file": "audio/sfx-room-fan-hum.mp3",
+    "name": "room-fan-hum",
+    "prompt": "room-fan-hum",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 36,
+    "afterText": "[dramatic] সেদিন রূপার হাতের টিফিন ক্যারিয়ারটা আর দোকানের টেবিলে পৌঁছালো না। তবে তখনো সে জানতো না, তার পুরোনো বলা কথার বিষ... সবচেয়ে বড় আঘাতটা করতে চলেছে ঠিক পরের সপ্তাহেই!"
+  },
+  {
+    "file": "audio/sfx-pen-scratch.mp3",
+    "name": "pen-scratch",
+    "prompt": "Fountain pen signing briskly on paper",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 38,
+    "afterText": "[laughs] [warm] আরে মাহমুদ, তুমি হইলা এই তল্লাটের সবচেয়ে সৎ আর পরিশ্রমী ব্যবসায়ী! তোমার মুখের কথাই তো দলিল। কলমটা দাও দেখি, কথা বাড়ায়া লাভ নাই, এখনই সইটা কইরা দেই।"
+  },
+  {
+    "file": "audio/sfx-tray-clink.mp3",
+    "name": "tray-clink",
+    "prompt": "Porcelain tea cups and sweet plates clinking on serving tray",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 39,
+    "afterText": "[joyful] আসসালামু আলাইকুম ভাইজান! আমার নিজের হাতে বানানো একটু ঘন দুধের সেমাই আর গরম চা আনলাম। আপনি এত বড় মনের মানুষ, আপনার মতো দিলদরিয়া ব্যাপারী এই গঞ্জে আর একটাও নাই!"
+  },
+  {
+    "file": "audio/sfx-record-scratch.mp3",
+    "name": "record-scratch",
+    "prompt": "Sharp vinyl record scratch freeze sound effect",
+    "durationSeconds": 1.4,
+    "loop": false,
+    "lineIndex": 42,
+    "afterText": "[excited] [speed: 1.07] আরে আর বলবেন না ভাইজান! ভালো আর কই! এই ছয় মাস ধইরা তো খালি লোকসানের ওপর লোকসান! ব্যাংকের কিস্তিটা পর্যন্ত বাকি পইড়া আছে! গত মাসে তো কারেন্টের বিল দেওয়ার মতো টাকাও ছিল না হাতে—শেষমেশ আমার বিয়ের গলার হারটা বন্ধক রাইখা কোনোমতে মান বাঁচাইছি!"
+  },
+  {
+    "file": "audio/sfx-glass-shatter.mp3",
+    "name": "glass-shatter",
+    "prompt": "Dramatic sharp glass shattering crash",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 42,
+    "afterText": "[excited] [speed: 1.07] আরে আর বলবেন না ভাইজান! ভালো আর কই! এই ছয় মাস ধইরা তো খালি লোকসানের ওপর লোকসান! ব্যাংকের কিস্তিটা পর্যন্ত বাকি পইড়া আছে! গত মাসে তো কারেন্টের বিল দেওয়ার মতো টাকাও ছিল না হাতে—শেষমেশ আমার বিয়ের গলার হারটা বন্ধক রাইখা কোনোমতে মান বাঁচাইছি!"
+  },
+  {
+    "file": "audio/sfx-paper-rip.mp3",
+    "name": "paper-rip",
+    "prompt": "Crisp loud tearing of thick legal paper",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 44,
+    "afterText": "[shouts] [angry] চুপ কর বাটপাড়! আমার পনেরো লাখ টাকা জলে ফালানোর ধান্দা করছিলি?! যে ঘরে বউই সাক্ষী দেয় পয়সা নাই, সেখানে কোন ভরসায় আমি এত টাকার মাল দিমু!"
+  },
+  {
+    "file": "audio/sfx-crying-sob.mp3",
+    "name": "crying-sob",
+    "prompt": "Soft heartbroken sobbing at dusk",
+    "durationSeconds": 3,
+    "loop": false,
+    "lineIndex": 49,
+    "afterText": "[crying] ওগোওও... আমারে মারো গো! আমার এই সর্বনাশা জিহ্বাটা তুমি কাইটা ফালাও! আমি নিজ হাতে তোমার সাজানো সংসার আর মান-ইজ্জত আগুনে পোড়াইয়া দিলাম!"
+  },
+  {
+    "file": "audio/sfx-box-latch.mp3",
+    "name": "box-latch",
+    "prompt": "Old wooden jewelry box lid creaking and latch opening",
+    "durationSeconds": 1.8,
+    "loop": false,
+    "lineIndex": 51,
+    "afterText": "[warm] [softly] বাবা মাহমুদ... পুরুষ মানুষ হইয়া এইভাবে কাঁদিস না রে বাপ। এই নে, তোর বাবার রেখে যাওয়া সোনার মোহর আর আমার হাতের বালাগুলো... এগুলা বেইচা কালই জব্বারের টাকাটা মুখের ওপর শোধ কইরা দিবি।"
+  },
+  {
+    "file": "audio/sfx-morning-birds.mp3",
+    "name": "morning-birds",
+    "prompt": "Cheerful golden sunrise village birds chirping",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 55,
+    "afterText": "[crying] [whispers] আম্মা... আমারে ক্ষমা কইরেন না, তবু আজ এই মায়ের পবিত্র স্মৃতি ছুঁইয়া কথা দিলাম—মরণের আগে আর কোনোদিন এই মুখ দিয়া কারও মনে কষ্ট দিমু না, ঘরের কথা বাইরে আনুম না..."
+  }
+]

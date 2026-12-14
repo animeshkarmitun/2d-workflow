@@ -1,0 +1,56 @@
+[
+  {
+    "file": "audio/bgm-comedy-folk.mp3",
+    "name": "comedy-folk",
+    "prompt": "Playful lighthearted Bengali folk plucked dotara and bamboo flute comedy instrumental",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 7,
+    "afterText": "[calm] [sighs] আমাদের দশ বছরের তিল তিল করে গড়া সংসার আর এই দোকান এক নিমিষে ধুলোয় মিশে গেল... অথচ গল্পটা শুরু হয়েছিল মাত্র ছয় মাস আগে, ভীষণ সাধারণ একটা দুপুরের চায়ের আড্ডায়।"
+  },
+  {
+    "file": "audio/bgm-soft-night-piano.mp3",
+    "name": "soft-night-piano",
+    "prompt": "Gentle melancholic acoustic piano and soft bansuri flute night drama underscore",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 18,
+    "afterText": "[dramatic] জরিনা খালার ঠোঁটের কোণের বাঁকা হাসিটা কেউ খেয়াল করলো না—না রূপা, না আমেনা। অথচ এই একটা হাসির ঝড়ই পরদিন থেকে পুরো গঞ্জে আগুনের মতো ছড়িয়ে পড়তে যাচ্ছিল!"
+  },
+  {
+    "file": "audio/bgm-regret-shehnai.mp3",
+    "name": "regret-shehnai",
+    "prompt": "Emotional Bengali sorrowful flute and soft strings realization underscore",
+    "durationSeconds": 28,
+    "loop": true,
+    "lineIndex": 32,
+    "afterText": "[amused] [chuckles] আরে মিয়া, রাগ করো না যেন! তা তোমার বউয়ের মুখ থিকাই তো শুনলাম, রাত হইলে নাকি ট্রাক্টরের মতো নাক ডাকো! হা হা হা! সেই নাক ডাকার আওয়াজেই বুঝি পাড়ার কুকুর-বেড়ালের ঘুম ভাঙে? যাই গা ভাই, পরে আইমুনে..."
+  },
+  {
+    "file": "audio/bgm-tense-confrontation.mp3",
+    "name": "tense-confrontation",
+    "prompt": "Dark dramatic low cello and tabla tension underscore",
+    "durationSeconds": 25,
+    "loop": true,
+    "lineIndex": 42,
+    "afterText": "[excited] [speed: 1.07] আরে আর বলবেন না ভাইজান! ভালো আর কই! এই ছয় মাস ধইরা তো খালি লোকসানের ওপর লোকসান! ব্যাংকের কিস্তিটা পর্যন্ত বাকি পইড়া আছে! গত মাসে তো কারেন্টের বিল দেওয়ার মতো টাকাও ছিল না হাতে—শেষমেশ আমার বিয়ের গলার হারটা বন্ধক রাইখা কোনোমতে মান বাঁচাইছি!"
+  },
+  {
+    "file": "audio/bgm-grief-ektara.mp3",
+    "name": "grief-ektara",
+    "prompt": "Deep heartbreaking Bengali folk ektara and sorrowful bamboo flute",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 47,
+    "afterText": "[angry] কোনো সুযোগ নাই! কাল সূর্য ডোবার আগেই আমার আগের পাওনা পাঁচ লাখ টাকা নগদ রেডি রাখবি! নইলে তোর ওই দোকান বাজারের সবার সামনে তালা মাইরা সিলগালা কইরা দিমু!"
+  },
+  {
+    "file": "audio/bgm-hopeful-dawn.mp3",
+    "name": "hopeful-dawn",
+    "prompt": "Warm uplifting Bengali bamboo flute, dotara and gentle sunrise melody",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 55,
+    "afterText": "[crying] [whispers] আম্মা... আমারে ক্ষমা কইরেন না, তবু আজ এই মায়ের পবিত্র স্মৃতি ছুঁইয়া কথা দিলাম—মরণের আগে আর কোনোদিন এই মুখ দিয়া কারও মনে কষ্ট দিমু না, ঘরের কথা বাইরে আনুম না..."
+  }
+]

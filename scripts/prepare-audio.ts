@@ -121,6 +121,7 @@ async function main() {
 
   const projectName = resolveProjectName();
   const forceVoice = process.argv.includes("--force-voice");
+  const voiceStage = parseArg("--stage"); // optional: "cast" | "assemble" | "all"
   const rawLang = parseArg("--lang") ?? "bn";
   const ttsLang = rawLang === "ben" ? "bn" : rawLang === "eng" ? "en" : rawLang;
   const sttLang = rawLang === "bn" ? "ben" : rawLang === "en" ? "eng" : rawLang;
@@ -132,14 +133,51 @@ async function main() {
   mkdirSync(projectAudioDir, { recursive: true });
   mkdirSync(projectDataDir, { recursive: true });
 
-  let sourceAudio = findSourceAudio(projectDir);
-  if (!sourceAudio) {
-    console.log(`No audio found in app-data/${projectName}. Generating TTS voiceover from script...`);
-    const gen = spawnSync(
-      "npx",
-      ["tsx", "scripts/generate-voice.ts", "--project", projectName, "--lang", ttsLang],
-      { stdio: "inherit", shell: process.platform === "win32" }
+  if (voiceStage === "cast") {
+    console.log(`Stage 1: Generating per-character voiceover stems for ${projectName}...`);
+    const genArgs = [
+      "tsx",
+      "scripts/generate-voice.ts",
+      "--project",
+      projectName,
+      "--lang",
+      ttsLang,
+      "--stage",
+      "cast",
+      ...(forceVoice ? ["--force"] : []),
+    ];
+    const gen = spawnSync("npx", genArgs, {
+      stdio: "inherit",
+      shell: process.platform === "win32",
+    });
+    if (gen.status !== 0) process.exit(gen.status ?? 1);
+    console.log(
+      `Stage 1 complete. Review per-character reels in app-data/${projectName}/voices/<speaker>-all.mp3, then run with --stage assemble (or without --stage) to finalize.`
     );
+    return;
+  }
+
+  let sourceAudio = findSourceAudio(projectDir);
+  if (!sourceAudio || voiceStage === "assemble" || (forceVoice && existsSync(path.join(projectDir, "script.txt")))) {
+    console.log(
+      voiceStage === "assemble"
+        ? `Stage 2: Assembling full cinematic voiceover for ${projectName}...`
+        : `Generating TTS voiceover for ${projectName} from script...`
+    );
+    const genArgs = [
+      "tsx",
+      "scripts/generate-voice.ts",
+      "--project",
+      projectName,
+      "--lang",
+      ttsLang,
+      ...(voiceStage ? ["--stage", voiceStage] : []),
+      ...(forceVoice ? ["--force"] : []),
+    ];
+    const gen = spawnSync("npx", genArgs, {
+      stdio: "inherit",
+      shell: process.platform === "win32",
+    });
     if (gen.status !== 0) {
       process.exit(gen.status ?? 1);
     }
@@ -220,6 +258,16 @@ async function main() {
   );
   if (sfxScan.status !== 0) {
     process.exit(sfxScan.status ?? 1);
+  }
+
+  // Generate any storyline-specific [bgm: ...] instrumental score beds found in the script
+  const bgmScan = spawnSync(
+    "npx",
+    ["tsx", "scripts/generate-music.ts", "--project", projectName],
+    { stdio: "inherit", shell: process.platform === "win32" }
+  );
+  if (bgmScan.status !== 0) {
+    process.exit(bgmScan.status ?? 1);
   }
 
   console.log(`All audio assets, envelope & timestamps ready for ${projectName}.`);

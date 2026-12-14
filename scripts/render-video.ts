@@ -2,7 +2,7 @@ import { closeSync, existsSync, mkdirSync, openSync, readdirSync, statSync } fro
 import { execFileSync, spawnSync } from "child_process";
 import path from "path";
 import { getFfmpegPath } from "./lib/ffmpeg";
-import { compToProjectId, findActionBeats } from "./find-action-beats";
+import { compToProjectId, findActionBeats, isShortComp } from "./find-action-beats";
 
 function parseArg(flag: string): string | undefined {
   const idx = process.argv.indexOf(flag);
@@ -56,7 +56,7 @@ function generateContactSheet(ffmpeg: string, videoPath: string): string {
       "-i",
       videoPath,
       "-vf",
-      `fps=${fpsFilter},scale=480:270,tile=4x3`,
+      `fps=${fpsFilter},scale='if(gt(iw,ih),480,270)':'if(gt(iw,ih),270,480)',tile=4x3`,
       "-frames:v",
       "1",
       "-update",
@@ -80,6 +80,28 @@ function getLatestMtimeMs(dirPath: string): number {
 
 function ensureActionBeatsQa(composition: string): void {
   const projectId = compToProjectId(composition);
+  if (isShortComp(composition)) {
+    const shortSheet = path.join("output", `${composition.toLowerCase()}-pre-qa-sheet.png`);
+    const qaSheet = path.join("output", `${composition.toLowerCase()}-qa-sheet.png`);
+    const shortsDir = path.join(process.cwd(), "src", "projects", projectId, "shorts");
+    const sheetMtime = Math.max(
+      existsSync(shortSheet) ? statSync(shortSheet).mtimeMs : 0,
+      existsSync(qaSheet) ? statSync(qaSheet).mtimeMs : 0
+    );
+    const shortsMtime = getLatestMtimeMs(shortsDir);
+    if (sheetMtime === 0 || shortsMtime > sheetMtime) {
+      console.log(`Shorts QA sheet missing or stale for ${composition}. Running batch-stills pre-QA...`);
+      const qa = spawnSync("npx", ["tsx", "scripts/batch-stills.ts", "--comp", composition], {
+        stdio: "inherit",
+        shell: process.platform === "win32",
+      });
+      if (qa.status !== 0) {
+        process.exit(qa.status ?? 1);
+      }
+    }
+    return;
+  }
+
   const beats = findActionBeats(projectId, 24);
   if (beats.length === 0) return;
 

@@ -1,0 +1,96 @@
+{
+  "narrator": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "sabbir_narrator",
+    "pitchFactor": 0.96,
+    "eqProfile": "warm",
+    "stability": 0.36,
+    "speed": 0.98
+  },
+  "oyan_big": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "habib",
+    "pitchFactor": 0.98,
+    "eqProfile": "warm",
+    "stability": 0.30,
+    "style": 0.18
+  },
+  "arun": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "rohim",
+    "pitchFactor": 0.96,
+    "eqProfile": "warm",
+    "stability": 0.30,
+    "speed": 0.96,
+    "style": 0.16
+  },
+  "mita": {
+    "gender": "female",
+    "ageGroup": "middle",
+    "voicePreset": "rokeya",
+    "pitchFactor": 0.97,
+    "eqProfile": "warm",
+    "stability": 0.31,
+    "speed": 0.97,
+    "style": 0.16
+  },
+  "oyan_small": {
+    "gender": "male",
+    "ageGroup": "child",
+    "voicePreset": "bablu",
+    "pitchFactor": 1.07,
+    "formantFactor": 1.04,
+    "eqProfile": "bright",
+    "stability": 0.24,
+    "speed": 1.04
+  },
+  "rahat": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "ratan",
+    "pitchFactor": 1.02,
+    "eqProfile": "bright",
+    "stability": 0.25,
+    "speed": 1.03,
+    "style": 0.18
+  },
+  "darowan": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "male",
+    "pitchFactor": 0.95,
+    "eqProfile": "warm",
+    "stability": 0.28,
+    "speed": 0.98
+  },
+  "watchmaker": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "malek",
+    "pitchFactor": 0.93,
+    "eqProfile": "elder",
+    "stability": 0.32,
+    "speed": 0.94
+  },
+  "doctor": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "dokandar",
+    "pitchFactor": 0.97,
+    "eqProfile": "crisp",
+    "stability": 0.34,
+    "speed": 0.98
+  },
+  "nandini": {
+    "gender": "female",
+    "ageGroup": "young",
+    "voicePreset": "young_female",
+    "pitchFactor": 1.03,
+    "eqProfile": "bright",
+    "stability": 0.27,
+    "speed": 1.02
+  }
+}

@@ -1,5 +1,49 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
+import {
+  buildFrontTorsoPath,
+  CHARACTER_PROPORTION_PRESETS,
+  getBodyBuildMetrics,
+  getFaceContour,
+  type CharacterAgeLook,
+  type CharacterBeardStyle,
+  type CharacterBodyBuild,
+  type CharacterFaceShape,
+  type CharacterGlassesStyle,
+  type CharacterNoseStyle,
+  type CharacterProportionPreset,
+} from "./characterGeometry";
+import {
+  AgeMarkers,
+  BeardFeature,
+  CHARACTER_OUTLINE,
+  GlassesOverlay,
+  HairBack,
+  HairTop,
+  HeadExtras,
+  NoseFeature,
+  TorsoDetails,
+  type CharacterCollarStyle,
+  type CharacterHairStyle,
+  type CharacterHatStyle,
+  type CharacterOutfitStyle,
+  type CharacterPartAppearance,
+} from "./characterParts";
+
+export {
+  CHARACTER_PROPORTION_PRESETS,
+  type CharacterAgeLook,
+  type CharacterBeardStyle,
+  type CharacterBodyBuild,
+  type CharacterCollarStyle,
+  type CharacterFaceShape,
+  type CharacterGlassesStyle,
+  type CharacterHairStyle,
+  type CharacterHatStyle,
+  type CharacterNoseStyle,
+  type CharacterOutfitStyle,
+  type CharacterProportionPreset,
+};
 
 export type CharacterExpression =
   | "neutral"
@@ -32,41 +76,12 @@ export type CharacterGesture =
   | "hugRight"
   | "hugLeft";
 
-export interface CharacterAppearance {
-  outfit?: "shirt" | "kurta" | "saree";
-  outfitColor?: string;
-  outfitAccent?: string;
-  sleeveColor?: string;
-  pantsColor?: string;
-  skinTone?: string;
-  skinShadow?: string;
-  hairStyle?: "short" | "receding" | "long" | "messyGhost" | "child";
-  hairColor?: string;
-  glasses?: boolean;
-  mustache?: boolean;
-  eyeGlowColor?: string;
-  fangs?: boolean;
-  collarStyle?:
-    | "plain"
-    | "buttonShirt"
-    | "collarTie"
-    | "embroideredKurta"
-    | "borderedSaree"
-    | "turnout";
-  vest?: boolean;
-  vestColor?: string;
-  belt?: boolean;
-  beltColor?: string;
-  badge?: boolean;
-  badgeColor?: string;
-  watch?: boolean;
-  shawl?: boolean;
-  shawlColor?: string;
-  schoolBackpack?: boolean;
-  bindi?: boolean;
-  earrings?: boolean;
-  hat?: "none" | "cap" | "tupi" | "helmet";
-  hatColor?: string;
+export interface CharacterAppearance extends CharacterPartAppearance {
+  faceShape?: CharacterFaceShape;
+  bodyBuild?: CharacterBodyBuild;
+  proportionPreset?: CharacterProportionPreset;
+  /** Optional custom head scale multiplier (overrides proportionPreset.headScale) */
+  headScale?: number;
 }
 
 export type CharacterArchetype =
@@ -79,7 +94,13 @@ export type CharacterArchetype =
   | "elderWorker"
   | "worker"
   | "firefighter"
-  | "modernYouth";
+  | "modernYouth"
+  | "elderWoman"
+  | "villageGirl"
+  | "chubbyUncle"
+  | "lankyYouth"
+  | "beardedElder"
+  | "ruralFarmer";
 
 export const CHARACTER_ARCHETYPES: Record<CharacterArchetype, CharacterAppearance> = {
   richBusinessman: {
@@ -239,6 +260,108 @@ export const CHARACTER_ARCHETYPES: Record<CharacterArchetype, CharacterAppearanc
     hairStyle: "short",
     hairColor: "#1e293b",
   },
+  elderWoman: {
+    outfit: "saree",
+    outfitColor: "#f1f5f9",
+    outfitAccent: "#64748b",
+    collarStyle: "borderedSaree",
+    shawl: true,
+    shawlColor: "#cbd5e1",
+    pantsColor: "#e2e8f0",
+    skinTone: "#cfa07c",
+    skinShadow: "#b88763",
+    hairStyle: "widowBun",
+    hairColor: "#cbd5e1",
+    faceShape: "oval",
+    proportionPreset: "elderStooped",
+    ageLook: "elder",
+    noseStyle: "pointed",
+    glasses: true,
+    glassesStyle: "halfMoon",
+  },
+  villageGirl: {
+    outfit: "salwarKurta",
+    outfitColor: "#0d9488",
+    outfitAccent: "#f59e0b",
+    pantsColor: "#fef3c7",
+    skinTone: "#dfb08b",
+    skinShadow: "#c8956e",
+    hairStyle: "beni",
+    hairColor: "#0f172a",
+    faceShape: "oval",
+    proportionPreset: "petiteYouth",
+    eyelashes: true,
+    kajal: true,
+    bindi: true,
+    earrings: true,
+    noseStyle: "button",
+  },
+  chubbyUncle: {
+    outfit: "lungiKurta",
+    outfitColor: "#fef3c7",
+    outfitAccent: "#b45309",
+    collarStyle: "embroideredKurta",
+    pantsColor: "#0f766e",
+    skinTone: "#dba379",
+    skinShadow: "#c2895f",
+    hairStyle: "curly",
+    hairColor: "#334155",
+    mustache: true,
+    proportionPreset: "shortStout",
+    noseStyle: "button",
+    ageLook: "middle",
+  },
+  lankyYouth: {
+    outfit: "shirt",
+    outfitColor: "#2563eb",
+    outfitAccent: "#1d4ed8",
+    sleeveColor: "#3b82f6",
+    collarStyle: "buttonShirt",
+    belt: true,
+    beltColor: "#1e293b",
+    pantsColor: "#334155",
+    skinTone: "#dca379",
+    skinShadow: "#c68b61",
+    hairStyle: "spiky",
+    hairColor: "#0f172a",
+    proportionPreset: "tallLanky",
+    noseStyle: "pointed",
+  },
+  beardedElder: {
+    outfit: "kurta",
+    outfitColor: "#f8fafc",
+    outfitAccent: "#94a3b8",
+    collarStyle: "embroideredKurta",
+    shawl: true,
+    shawlColor: "#78716c",
+    hat: "tupi",
+    hatColor: "#f8fafc",
+    pantsColor: "#e2e8f0",
+    skinTone: "#d29970",
+    skinShadow: "#b97f56",
+    hairStyle: "receding",
+    hairColor: "#e2e8f0",
+    mustache: true,
+    beard: "longWhite",
+    proportionPreset: "elderStooped",
+    noseStyle: "hooked",
+  },
+  ruralFarmer: {
+    outfit: "lungiKurta",
+    outfitColor: "#e2e8f0",
+    outfitAccent: "#92400e",
+    hat: "gamchaWrap",
+    hatColor: "#dc2626",
+    pantsColor: "#991b1b",
+    skinTone: "#c98b60",
+    skinShadow: "#b07249",
+    hairStyle: "short",
+    hairColor: "#1e293b",
+    beard: "stubble",
+    faceShape: "squareJaw",
+    bodyBuild: "broad",
+    noseStyle: "broad",
+  },
 };
 
 export function resolveCharacterAppearance(
@@ -275,10 +398,11 @@ export interface CharacterProps {
   lookX?: number;
   lookY?: number;
   blinkOffset?: number;
+  proportionPreset?: CharacterProportionPreset;
   appearance?: CharacterAppearance;
 }
 
-const OUTLINE = "#0f172a";
+const OUTLINE = CHARACTER_OUTLINE;
 
 function useBlink(offset = 0): boolean {
   const frame = useCurrentFrame();
@@ -290,18 +414,28 @@ const Eyes: React.FC<{
   expression: CharacterExpression;
   isBlinking: boolean;
   hasGlasses?: boolean;
+  glassesStyle?: CharacterGlassesStyle;
   eyeColor?: string;
   eyeGlowColor?: string;
+  eyelashes?: boolean;
+  kajal?: boolean;
+  ageLook?: CharacterAgeLook;
   lookX?: number;
   lookY?: number;
+  side?: boolean;
 }> = ({
   expression,
   isBlinking,
   hasGlasses = false,
+  glassesStyle = "round",
   eyeColor = "#0f172a",
   eyeGlowColor,
+  eyelashes = false,
+  kajal = false,
+  ageLook = "adult",
   lookX = 0,
   lookY = 0,
+  side = false,
 }) => {
   const browTilt =
     expression === "angry" || expression === "creepy"
@@ -336,9 +470,12 @@ const Eyes: React.FC<{
           ? 1.15
           : 1;
   const effectiveLookY = expression === "ashamed" ? Math.max(lookY, 4) : lookY;
-  const pupilRadius = expression === "shocked" || expression === "scared" ? 4.2 : 5.6;
+  const basePupil = ageLook === "child" ? 6.5 : 5.6;
+  const pupilRadius =
+    expression === "shocked" || expression === "scared" ? 4.2 : basePupil;
   const scleraColor = eyeGlowColor ? "#1e1b2e" : "#ffffff";
   const effectiveIris = eyeGlowColor ?? eyeColor;
+  const browWidth = eyelashes ? 3.6 : 4.5;
 
   return (
     <g>
@@ -346,14 +483,14 @@ const Eyes: React.FC<{
         d={`M -34 ${-18 + browLift} Q -22 ${-24 + browLift + browTilt * 0.4} -10 ${-18 + browLift + browTilt * 0.55}`}
         fill="none"
         stroke={OUTLINE}
-        strokeWidth={4.5}
+        strokeWidth={browWidth}
         strokeLinecap="round"
       />
       <path
         d={`M 10 ${-18 + browLift + browTilt * 0.55} Q 22 ${-24 + browLift + browTilt * 0.4} 34 ${-18 + browLift}`}
         fill="none"
         stroke={OUTLINE}
-        strokeWidth={4.5}
+        strokeWidth={browWidth}
         strokeLinecap="round"
       />
 
@@ -369,26 +506,35 @@ const Eyes: React.FC<{
             ry={13}
             fill={scleraColor}
             stroke={OUTLINE}
-            strokeWidth={3.5}
+            strokeWidth={kajal ? 4.2 : 3.5}
           />
+          {ageLook === "elder" && !isBlinking && (
+            <path
+              d="M -10 -7 Q 0 -13 10 -7"
+              fill="none"
+              stroke="rgba(15, 23, 42, 0.35)"
+              strokeWidth={1.8}
+            />
+          )}
+          {eyelashes && !isBlinking && (
+            <g stroke={OUTLINE} strokeWidth={2.3} strokeLinecap="round">
+              <line x1={i === 0 ? -10 : 10} y1={-6} x2={i === 0 ? -15 : 15} y2={-11} />
+              <line x1={i === 0 ? -7 : 7} y1={-10} x2={i === 0 ? -10 : 10} y2={-15} />
+            </g>
+          )}
           {!isBlinking && (
             <>
               <circle cx={lookX} cy={1 + effectiveLookY} r={pupilRadius} fill={effectiveIris} />
               <circle cx={lookX + 2.2} cy={effectiveLookY - 1.8} r={2} fill="#ffffff" />
+              {ageLook === "child" && (
+                <circle cx={lookX - 2} cy={effectiveLookY + 2} r={1.1} fill="#ffffff" />
+              )}
             </>
           )}
         </g>
       ))}
 
-      {hasGlasses && (
-        <g stroke="#475569" strokeWidth={3.2} fill="rgba(226, 232, 240, 0.18)">
-          <circle cx={-22} cy={-2} r={16.5} />
-          <circle cx={22} cy={-2} r={16.5} />
-          <line x1={-5.5} y1={-2} x2={5.5} y2={-2} />
-          <line x1={-46} y1={-5} x2={-38.5} y2={-2} />
-          <line x1={38.5} y1={-2} x2={46} y2={-5} />
-        </g>
-      )}
+      {hasGlasses && <GlassesOverlay style={glassesStyle} side={side} />}
     </g>
   );
 };
@@ -510,245 +656,6 @@ const Mouth: React.FC<{
   return <line x1={-10} y1={27} x2={10} y2={27} stroke={OUTLINE} strokeWidth={3.8} strokeLinecap="round" />;
 };
 
-const HairBack: React.FC<{ style?: CharacterAppearance["hairStyle"]; color: string }> = ({
-  style,
-  color,
-}) => {
-  if (style === "long") {
-    return (
-      <path
-        d="M -52 -10 C -58 30, -56 85, -46 112 L 46 112 C 56 85, 58 30, 52 -10 Z"
-        fill={color}
-        stroke={OUTLINE}
-        strokeWidth={4}
-      />
-    );
-  }
-  if (style === "messyGhost") {
-    return (
-      <path
-        d="M -52 -10 C -66 25, -58 80, -68 118 L -34 102 L 0 120 L 34 102 L 68 118 C 58 80, 66 25, 52 -10 Z"
-        fill={color}
-        stroke={OUTLINE}
-        strokeWidth={4}
-      />
-    );
-  }
-  return null;
-};
-
-const HairTop: React.FC<{ style?: CharacterAppearance["hairStyle"]; color: string }> = ({
-  style,
-  color,
-}) => {
-  if (style === "receding") {
-    return (
-      <path
-        d="M -46 -6 C -48 -44, -18 -54, 0 -52 C 20 -54, 48 -44, 46 -6 C 36 -24, 18 -30, 0 -30 C -18 -30, -36 -24, -46 -6 Z"
-        fill={color}
-        stroke={OUTLINE}
-        strokeWidth={3.8}
-      />
-    );
-  }
-  if (style === "long" || style === "messyGhost") {
-    return (
-      <path
-        d="M -48 -4 C -48 -48, -14 -58, 0 -52 C 14 -58, 48 -48, 48 -4 C 30 -24, 12 -28, 0 -18 C -12 -28, -30 -24, -48 -4 Z"
-        fill={color}
-        stroke={OUTLINE}
-        strokeWidth={4}
-      />
-    );
-  }
-  return (
-    <path
-      d="M -48 -8 C -50 -48, -16 -64, 4 -58 C 28 -62, 52 -42, 48 -8 C 36 -28, 12 -32, -8 -28 C -26 -24, -40 -18, -48 -8 Z"
-      fill={color}
-      stroke={OUTLINE}
-      strokeWidth={4}
-    />
-  );
-};
-
-const TorsoDetails: React.FC<{
-  appearance: CharacterAppearance;
-  bodyHeight: number;
-  side?: boolean;
-}> = ({ appearance, bodyHeight, side = false }) => {
-  const {
-    outfit = "shirt",
-    outfitAccent = "#134e4a",
-    collarStyle = "plain",
-    vest = false,
-    vestColor = "#1e1b4b",
-    belt = false,
-    beltColor = "#451a03",
-    badge = false,
-    badgeColor = "#facc15",
-    shawl = false,
-    shawlColor = "#cbd5e1",
-    schoolBackpack = false,
-  } = appearance;
-
-  if (side) {
-    return (
-      <g>
-        {vest && (
-          <path d="M -24 -18 L 26 -18 L 30 78 L -28 78 Z" fill={vestColor} stroke={OUTLINE} strokeWidth={3.5} opacity={0.92} />
-        )}
-        {collarStyle === "turnout" && (
-          <>
-            <rect x={-28} y={32} width={58} height={12} fill="#facc15" />
-            <rect x={-30} y={76} width={62} height={12} fill="#facc15" />
-          </>
-        )}
-        {schoolBackpack && (
-          <rect x={-34} y={-8} width={22} height={68} rx={7} fill="#1e3a8a" stroke={OUTLINE} strokeWidth={3.5} />
-        )}
-        {belt && (
-          <rect x={-31} y={84} width={63} height={11} rx={2} fill={beltColor} stroke={OUTLINE} strokeWidth={2.5} />
-        )}
-      </g>
-    );
-  }
-
-  return (
-    <g>
-      {/* Waistcoat / Vest */}
-      {vest && (
-        <g>
-          <path
-            d={`M -38 -18 L -14 -18 L 0 18 L 14 -18 L 38 -18 L 43 ${Math.min(bodyHeight, 92)} L 6 ${Math.min(bodyHeight, 92)} L 6 18 L -6 18 L -6 ${Math.min(bodyHeight, 92)} L -43 ${Math.min(bodyHeight, 92)} Z`}
-            fill={vestColor}
-            stroke={OUTLINE}
-            strokeWidth={3.5}
-          />
-          {[32, 54, 74].map((by) => (
-            <circle key={by} cx={0} cy={by} r={2.8} fill={outfitAccent} />
-          ))}
-        </g>
-      )}
-
-      {/* Collar & Shirt/Kurta/Saree Details */}
-      {collarStyle === "buttonShirt" && (
-        <g>
-          <line x1={0} y1={-6} x2={0} y2={bodyHeight - 4} stroke={OUTLINE} strokeWidth={2.5} opacity={0.55} />
-          {[10, 32, 54, 74].map((by) => (
-            <circle key={by} cx={0} cy={by} r={2.5} fill="#f8fafc" stroke={OUTLINE} strokeWidth={1.4} />
-          ))}
-          <rect x={12} y={14} width={18} height={20} rx={3} fill={outfitAccent} stroke={OUTLINE} strokeWidth={2.2} opacity={0.85} />
-        </g>
-      )}
-
-      {collarStyle === "collarTie" && (
-        <g>
-          <polygon points="-14,-22 0,-4 14,-22" fill="#ffffff" stroke={OUTLINE} strokeWidth={2.8} />
-          <polygon points="-5,-6 5,-6 8,44 0,58 -8,44" fill={outfitAccent} stroke={OUTLINE} strokeWidth={2.5} />
-        </g>
-      )}
-
-      {collarStyle === "embroideredKurta" && (
-        <g>
-          <rect x={-7} y={-20} width={14} height={46} rx={3} fill={outfitAccent} stroke={OUTLINE} strokeWidth={2.5} />
-          {[ -4, 10, 22 ].map((by) => (
-            <circle key={by} cx={0} cy={by} r={2.2} fill="#ffffff" />
-          ))}
-          <line x1={-44} y1={bodyHeight - 8} x2={44} y2={bodyHeight - 8} stroke={outfitAccent} strokeWidth={5} />
-        </g>
-      )}
-
-      {collarStyle === "borderedSaree" && outfit === "saree" && (
-        <g>
-          <line x1={-44} y1={bodyHeight - 10} x2={44} y2={bodyHeight - 10} stroke={outfitAccent} strokeWidth={8} />
-          <line x1={-44} y1={bodyHeight - 16} x2={44} y2={bodyHeight - 16} stroke="#fde68a" strokeWidth={2.5} />
-        </g>
-      )}
-
-      {collarStyle === "turnout" && (
-        <g>
-          <rect x={-42} y={24} width={84} height={13} fill="#facc15" stroke={OUTLINE} strokeWidth={2} />
-          <rect x={-45} y={64} width={90} height={13} fill="#facc15" stroke={OUTLINE} strokeWidth={2} />
-        </g>
-      )}
-
-      {/* Shawl / Dupatta drape */}
-      {shawl && (
-        <path
-          d="M -39 -18 C -42 18, -32 58, -14 78 L -28 84 C -46 62, -48 22, -44 -14 Z"
-          fill={shawlColor}
-          stroke={OUTLINE}
-          strokeWidth={3}
-          opacity={0.92}
-        />
-      )}
-
-      {/* School Backpack Straps */}
-      {schoolBackpack && (
-        <g>
-          <rect x={-32} y={-22} width={10} height={82} rx={4} fill="#1e3a8a" stroke={OUTLINE} strokeWidth={2.5} />
-          <rect x={22} y={-22} width={10} height={82} rx={4} fill="#1e3a8a" stroke={OUTLINE} strokeWidth={2.5} />
-        </g>
-      )}
-
-      {/* Badge / Crest */}
-      {badge && (
-        <circle cx={-20} cy={14} r={7.5} fill={badgeColor} stroke={OUTLINE} strokeWidth={2.2} />
-      )}
-
-      {/* Belt & Buckle */}
-      {belt && (
-        <g transform={`translate(0, ${Math.min(bodyHeight, 88) - 4})`}>
-          <rect x={-44} y={0} width={88} height={12} rx={3} fill={beltColor} stroke={OUTLINE} strokeWidth={2.8} />
-          <rect x={-9} y={-1} width={18} height={14} rx={2} fill="#fbbf24" stroke={OUTLINE} strokeWidth={2.4} />
-        </g>
-      )}
-    </g>
-  );
-};
-
-const HeadExtras: React.FC<{
-  appearance: CharacterAppearance;
-  side?: boolean;
-}> = ({ appearance, side = false }) => {
-  const { hat = "none", hatColor = "#78350f", bindi = false, earrings = false } = appearance;
-  return (
-    <g>
-      {!side && bindi && <circle cx={0} cy={-24} r={3.6} fill="#dc2626" />}
-      {!side && earrings && (
-        <>
-          <circle cx={-48} cy={16} r={4.2} fill="#fbbf24" stroke={OUTLINE} strokeWidth={1.8} />
-          <circle cx={48} cy={16} r={4.2} fill="#fbbf24" stroke={OUTLINE} strokeWidth={1.8} />
-        </>
-      )}
-      {hat === "cap" && (
-        <g transform="translate(0, -34)">
-          <path d="M -46 6 C -42 -28, 42 -28, 46 6 Z" fill={hatColor} stroke={OUTLINE} strokeWidth={3.8} />
-          <path
-            d={side ? "M -10 6 L 62 12 L 54 20 L -10 14 Z" : "M -48 6 Q 0 18 48 6 L 42 14 Q 0 22 -42 14 Z"}
-            fill="#1e293b"
-            stroke={OUTLINE}
-            strokeWidth={3}
-          />
-          <circle cx={0} cy={-8} r={6} fill="#facc15" stroke={OUTLINE} strokeWidth={2} />
-        </g>
-      )}
-      {hat === "tupi" && (
-        <g transform="translate(0, -34)">
-          <path d="M -40 8 C -36 -22, 36 -22, 40 8 Z" fill={hatColor} stroke={OUTLINE} strokeWidth={3.6} />
-          <line x1={-36} y1={2} x2={36} y2={2} stroke="#cbd5e1" strokeWidth={3} />
-        </g>
-      )}
-      {hat === "helmet" && (
-        <g transform="translate(0, -28)">
-          <path d="M -52 10 C -50 -36, 50 -36, 52 10 L 62 18 L -62 18 Z" fill={hatColor} stroke={OUTLINE} strokeWidth={4} />
-          <rect x={-14} y={-20} width={28} height={18} rx={4} fill="#dc2626" stroke={OUTLINE} strokeWidth={2.5} />
-        </g>
-      )}
-    </g>
-  );
-};
-
 const OldBag: React.FC<{ x?: number; y?: number }> = ({ x = 0, y = 0 }) => (
   <g transform={`translate(${x}, ${y})`}>
     <path d="M -12 0 Q 0 -14 12 0" fill="none" stroke="#451a03" strokeWidth={4} />
@@ -771,13 +678,26 @@ const ArticulatedArm: React.FC<{
   handY: number;
   color: string;
   skinShadow: string;
-}> = ({ shoulderX, shoulderY, elbowX, elbowY, handX, handY, color, skinShadow }) => (
+  armStroke?: number;
+  armOutline?: number;
+}> = ({
+  shoulderX,
+  shoulderY,
+  elbowX,
+  elbowY,
+  handX,
+  handY,
+  color,
+  skinShadow,
+  armStroke = 16,
+  armOutline = 24,
+}) => (
   <g>
     <path
       d={`M ${shoulderX} ${shoulderY} L ${elbowX} ${elbowY} L ${handX} ${handY}`}
       fill="none"
       stroke={OUTLINE}
-      strokeWidth={24}
+      strokeWidth={armOutline}
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -785,7 +705,7 @@ const ArticulatedArm: React.FC<{
       d={`M ${shoulderX} ${shoulderY} L ${elbowX} ${elbowY} L ${handX} ${handY}`}
       fill="none"
       stroke={color}
-      strokeWidth={16}
+      strokeWidth={armStroke}
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -793,9 +713,394 @@ const ArticulatedArm: React.FC<{
   </g>
 );
 
+interface CharacterHeadProps {
+  appearance: CharacterAppearance;
+  expression: CharacterExpression;
+  isBlinking: boolean;
+  lookX: number;
+  lookY: number;
+  mouthOpen: number;
+  tears?: boolean;
+  sweatDrop?: boolean;
+  hairLag?: number;
+  rimLightColor?: string;
+  rimLightOpacity?: number;
+  side?: boolean;
+}
+
+const CharacterHead: React.FC<CharacterHeadProps> = ({
+  appearance,
+  expression,
+  isBlinking,
+  lookX,
+  lookY,
+  mouthOpen,
+  tears = false,
+  sweatDrop = false,
+  hairLag = 0,
+  rimLightColor,
+  rimLightOpacity = 0.55,
+  side = false,
+}) => {
+  const {
+    skinTone = "#e0a97f",
+    skinShadow = "#d99b72",
+    hairStyle = "short",
+    hairColor = "#1e293b",
+    outfitColor = "#0f766e",
+    outfitAccent = "#134e4a",
+    shawlColor,
+    glasses = false,
+    glassesStyle = "round",
+    mustache = false,
+    beard = "none",
+    beardColor,
+    noseStyle = "none",
+    eyelashes = false,
+    kajal = false,
+    cheekBlush = false,
+    ageLook = "adult",
+    eyeGlowColor,
+    fangs = false,
+    faceShape = "round",
+  } = appearance;
+
+  const contour = getFaceContour(faceShape);
+  const ghomtaColor = shawlColor ?? outfitColor;
+  const effectiveBeardColor = beardColor ?? hairColor;
+  const earOffsetX = side ? -(contour.earX - 4) : contour.earX;
+
+  return (
+    <g>
+      <g transform={side ? undefined : `rotate(${hairLag})`}>
+        <HairBack
+          style={hairStyle}
+          color={hairColor}
+          ghomtaColor={ghomtaColor}
+          ghomtaAccent={outfitAccent}
+          side={side}
+        />
+      </g>
+      {hairStyle !== "ghomta" && (side ? (
+        <circle cx={earOffsetX} cy={4} r={9} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
+      ) : (
+        <>
+          <circle cx={-contour.earX} cy={4} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
+          <circle cx={contour.earX} cy={4} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
+        </>
+      ))}
+      <path
+        d={side ? contour.sidePath : contour.path}
+        fill={skinTone}
+        stroke={OUTLINE}
+        strokeWidth={4.5}
+      />
+      {!side && (
+        <>
+          <path d={contour.shadePath} fill="rgba(15, 23, 42, 0.11)" />
+          {rimLightColor && (
+            <>
+              <path
+                d={contour.rimPath}
+                fill={rimLightColor}
+                opacity={rimLightOpacity * 0.58}
+              />
+              <path
+                d={contour.rimStrokePath}
+                fill="none"
+                stroke={rimLightColor}
+                strokeWidth={4.5}
+                strokeLinecap="round"
+                opacity={rimLightOpacity * 0.9}
+              />
+            </>
+          )}
+          <ellipse cx={-16} cy={-16} rx={12} ry={6} fill="rgba(255, 255, 255, 0.14)" />
+        </>
+      )}
+      <HairTop
+        style={hairStyle}
+        color={hairColor}
+        ghomtaColor={ghomtaColor}
+        ghomtaAccent={outfitAccent}
+      />
+      <HeadExtras appearance={appearance} side={side} />
+
+      <g transform={side ? "translate(10, 2)" : undefined}>
+        <AgeMarkers ageLook={ageLook} cheekBlush={cheekBlush} />
+        <BeardFeature style={beard} color={effectiveBeardColor} />
+        {mustache && (
+          <path
+            d={
+              side
+                ? "M -16 18 Q -7 10 0 16 Q 7 10 16 18 Q 8 23 0 20 Q -8 23 -16 18 Z"
+                : "M -18 18 Q -8 10 0 16 Q 8 10 18 18 Q 10 23 0 20 Q -10 23 -18 18 Z"
+            }
+            fill={beard !== "none" ? effectiveBeardColor : "#f8fafc"}
+            stroke={OUTLINE}
+            strokeWidth={2.8}
+          />
+        )}
+        <NoseFeature style={noseStyle} skinShadow={skinShadow} />
+        <Eyes
+          expression={expression}
+          isBlinking={isBlinking}
+          hasGlasses={glasses}
+          glassesStyle={glassesStyle}
+          eyeGlowColor={eyeGlowColor}
+          eyelashes={eyelashes}
+          kajal={kajal}
+          ageLook={ageLook}
+          lookX={lookX}
+          lookY={lookY}
+          side={side}
+        />
+        <Mouth expression={expression} mouthOpen={mouthOpen} fangs={fangs} />
+      </g>
+
+      {!side && expression === "angry" && (
+        <path d="M 28 -34 L 34 -26 M 34 -34 L 28 -26" stroke="#ef4444" strokeWidth={3} strokeLinecap="round" />
+      )}
+      {!side && sweatDrop && (
+        <g transform="translate(-38, -8)">
+          <path
+            d="M 0 -16 Q -9 0 0 10 Q 9 0 0 -16 Z"
+            fill="#38bdf8"
+            stroke={OUTLINE}
+            strokeWidth={2.5}
+          />
+          <circle cx={-2} cy={2} r={2} fill="#ffffff" />
+        </g>
+      )}
+      {tears && (
+        <g fill="#7dd3fc" opacity={0.88}>
+          <path d={side ? "M -8 12 Q -14 28 -8 38 Q -2 28 -8 12 Z" : "M -24 12 Q -30 28 -24 38 Q -18 28 -24 12 Z"} />
+          <path d={side ? "M 30 12 Q 24 28 30 38 Q 36 28 30 12 Z" : "M 24 12 Q 18 28 24 38 Q 30 28 24 12 Z"} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+export interface CharacterRigTransforms {
+  rootTransform: string;
+  bodyTransform: string;
+  headTransform: string;
+  leftWrist: { x: number; y: number };
+  rightWrist: { x: number; y: number };
+  isSide: boolean;
+  isKneel: boolean;
+  legSwing: number;
+  shoulderHalfW: number;
+}
+
 /**
- * Universal configurable 2D character rig supporting male/female/elder/child/ghost styles
- * and front, sideWalk, sideRun, and kneel poses.
+ * Shared rig transform hook for custom Cast wrappers so accessories/props stay pixel-locked
+ * to `proportionPreset`, `bodyBuild`, `bodyLean`, `headTilt`, `squashX/Y`, `walkPhase`, and `gesture`.
+ */
+export function useCharacterRigTransforms(
+  props: CharacterProps,
+  effectiveScale?: number,
+  blinkOffset = 12
+): CharacterRigTransforms {
+  const rawFrame = useCurrentFrame();
+  const {
+    x = 0,
+    y = 0,
+    scale = 1,
+    flipX = false,
+    expression = "neutral",
+    pose = "front",
+    gesture = "idle",
+    mouthOpen = 0,
+    walkPhase = 0,
+    pointingRight = false,
+    tremble = false,
+    headTilt = 0,
+    bodyLean = 0,
+    squashX = 1,
+    squashY = 1,
+    followThroughLag = 0,
+    animateOnTwos = false,
+    proportionPreset,
+    appearance = {},
+  } = props;
+
+  const resolvedScale = effectiveScale ?? scale;
+  const presetKey = proportionPreset ?? appearance.proportionPreset ?? "standard";
+  const propCfg = CHARACTER_PROPORTION_PRESETS[presetKey];
+  const bodyBuild = appearance.bodyBuild ?? propCfg.defaultBodyBuild ?? "regular";
+  const metrics = getBodyBuildMetrics(bodyBuild);
+  const headScale = appearance.headScale ?? propCfg.headScale;
+  const combScaleX = Number((propCfg.scaleX * squashX).toFixed(4));
+  const combScaleY = Number((propCfg.scaleY * squashY).toFixed(4));
+
+  const frame = animateOnTwos ? Math.floor(rawFrame / 2) * 2 : rawFrame;
+  const shakeX = tremble ? Math.sin(frame * 1.9) * 3 : 0;
+  const shakeY = tremble ? Math.cos(frame * 2.3) * 1.5 : 0;
+  const breathY = Math.sin(frame * 0.09 + blinkOffset) * 1.6;
+  const talkBobY = -mouthOpen * 3.2;
+  const effectiveHeadTilt =
+    headTilt +
+    (expression === "ashamed" && headTilt === 0 ? 10 : 0) +
+    mouthOpen * 2.2 +
+    followThroughLag * 0.55;
+  const sx = flipX ? -resolvedScale : resolvedScale;
+  const shoulderX = metrics.shoulderHalfW + 1;
+
+  if (pose === "sideWalk" || pose === "sideRun") {
+    const isRun = pose === "sideRun";
+    const stride = Math.sin(walkPhase) * (isRun ? 36 : 26);
+    const bounce = Math.abs(Math.cos(walkPhase)) * (isRun ? 7 : 4);
+    const lean = (isRun ? 14 : 6) + (bodyBuild === "elderHunched" ? 7 : metrics.torsoExtraLean);
+    const armSwing = stride * (isRun ? 0.95 : 0.65);
+    const backSwing = walkPhase === 0 ? 11 : -armSwing;
+    const frontSwing = walkPhase === 0 ? -11 : armSwing;
+    const footAnchorY = 183 + bounce;
+    const toRad = (deg: number) => (deg * Math.PI) / 180;
+    const frontRad = toRad(frontSwing);
+    const backRad = toRad(backSwing);
+
+    return {
+      rootTransform: `translate(${x}, ${y - bounce}) scale(${sx}, ${resolvedScale}) translate(0, ${footAnchorY}) scale(${combScaleX}, ${combScaleY}) translate(0, ${-footAnchorY})`,
+      bodyTransform: `rotate(${lean})`,
+      headTransform: `translate(${8 + metrics.headOffsetX * 0.6}, ${-74 + metrics.headOffsetY}) scale(${headScale})`,
+      leftWrist: {
+        x: -8 - Math.sin(backRad) * 72,
+        y: -5 + Math.cos(backRad) * 72,
+      },
+      rightWrist: {
+        x: 10 - Math.sin(frontRad) * 74,
+        y: -5 + Math.cos(frontRad) * 74,
+      },
+      isSide: true,
+      isKneel: false,
+      legSwing: stride,
+      shoulderHalfW: metrics.shoulderHalfW,
+    };
+  }
+
+  if (pose === "kneel") {
+    const sobBob = Math.sin(frame * 0.25) * 2.5 + breathY * 0.6;
+    const handY = gesture === "plead" ? 28 : 44;
+    return {
+      rootTransform: `translate(${x + shakeX}, ${y + 38 + shakeY}) scale(${sx}, ${resolvedScale}) translate(0, 144) scale(${combScaleX}, ${combScaleY}) translate(0, -144)`,
+      bodyTransform: `translate(0, ${sobBob}) rotate(${8 + bodyLean + metrics.torsoExtraLean})`,
+      headTransform: `translate(${4 + metrics.headOffsetX}, ${-70 + talkBobY + metrics.headOffsetY}) rotate(${effectiveHeadTilt}) scale(${headScale})`,
+      leftWrist:
+        gesture === "handsOnHead"
+          ? { x: -26, y: -96 }
+          : gesture === "armsOutPanic"
+            ? { x: -84, y: -56 }
+            : gesture === "coverFace"
+              ? { x: -16, y: -62 }
+              : gesture === "hugLeft"
+                ? { x: -88, y: -12 }
+                : gesture === "reachLeft"
+                  ? { x: -82, y: -34 }
+                  : gesture === "holdHandLeft"
+                    ? { x: -76, y: 18 }
+                    : { x: -18, y: handY },
+      rightWrist:
+        gesture === "handsOnHead"
+          ? { x: 26, y: -96 }
+          : gesture === "armsOutPanic"
+            ? { x: 84, y: -56 }
+            : gesture === "waveOff"
+              ? { x: 84, y: -28 }
+              : gesture === "coverFace"
+                ? { x: 16, y: -62 }
+                : gesture === "comfortReach"
+                  ? { x: 82, y: -34 }
+                  : gesture === "hugRight"
+                    ? { x: 88, y: -12 }
+                    : gesture === "holdHandRight"
+                      ? { x: 76, y: 18 }
+                      : gesture === "handOnHeart"
+                        ? { x: 14, y: 10 }
+                        : { x: 18, y: handY },
+      isSide: false,
+      isKneel: true,
+      legSwing: 0,
+      shoulderHalfW: metrics.shoulderHalfW,
+    };
+  }
+
+  const legSwing = walkPhase !== 0 ? Math.sin(walkPhase) * 20 : 0;
+  const gestureBob = Math.sin(frame * 0.16) * 3;
+  const pointShake = pointingRight ? Math.sin(frame * 0.5) * 4 : 0;
+  let leftArmRot = walkPhase !== 0 ? -legSwing * 0.75 : 12;
+  let rightArmRot = walkPhase !== 0 ? legSwing * 0.75 : -12;
+  if (gesture === "comfortReach") {
+    leftArmRot = 12;
+    rightArmRot = -68 + gestureBob * 0.5;
+  } else if (gesture === "reachLeft") {
+    leftArmRot = 68 - gestureBob * 0.5;
+    rightArmRot = -12;
+  } else if (gesture === "waveOff") {
+    leftArmRot = 14;
+    rightArmRot = -102 + Math.sin(frame * 0.35) * 14;
+  } else if (gesture === "armsOutPanic") {
+    leftArmRot = 52 + gestureBob * 0.8;
+    rightArmRot = -52 - gestureBob * 0.8;
+  } else if (gesture === "hugRight") {
+    leftArmRot = 16;
+    rightArmRot = -76;
+  } else if (gesture === "hugLeft") {
+    leftArmRot = 76;
+    rightArmRot = -16;
+  }
+
+  const toRad = (deg: number) => (deg * Math.PI) / 180;
+  const lRad = toRad(leftArmRot);
+  const rRad = toRad(pointingRight ? -78 + pointShake : rightArmRot);
+
+  let leftWrist = {
+    x: -shoulderX - Math.sin(lRad) * 77,
+    y: -10 + Math.cos(lRad) * 77,
+  };
+  let rightWrist = {
+    x: shoulderX - Math.sin(rRad) * (pointingRight ? 79 : 77),
+    y: (pointingRight ? -6 : -10) + Math.cos(rRad) * (pointingRight ? 79 : 77),
+  };
+
+  if (!pointingRight) {
+    if (gesture === "plead") {
+      leftWrist = { x: -22, y: 18 + gestureBob * 0.5 };
+      rightWrist = { x: 22, y: 18 + gestureBob * 0.5 };
+    } else if (gesture === "handOnHeart") {
+      rightWrist = { x: 14, y: 14 };
+    } else if (gesture === "holdHandLeft") {
+      leftWrist = { x: -76, y: 48 };
+    } else if (gesture === "holdHandRight") {
+      rightWrist = { x: 76, y: 48 };
+    } else if (gesture === "coverFace") {
+      leftWrist = { x: -20, y: -64 + gestureBob * 0.3 };
+      rightWrist = { x: 20, y: -64 + gestureBob * 0.3 };
+    } else if (gesture === "handsOnHead") {
+      leftWrist = { x: -32, y: -112 + gestureBob * 0.3 };
+      rightWrist = { x: 32, y: -112 + gestureBob * 0.3 };
+    } else if (gesture === "cough") {
+      rightWrist = { x: 16, y: -46 + Math.sin(frame * 0.6) * 3 };
+    }
+  }
+
+  return {
+    rootTransform: `translate(${x + shakeX}, ${y + shakeY}) scale(${sx}, ${resolvedScale}) translate(0, 182) scale(${combScaleX}, ${combScaleY}) translate(0, -182)`,
+    bodyTransform: `translate(0, ${breathY}) rotate(${bodyLean + metrics.torsoExtraLean})`,
+    headTransform: `translate(${metrics.headOffsetX}, ${-74 + talkBobY + metrics.headOffsetY}) rotate(${effectiveHeadTilt}) scale(${headScale})`,
+    leftWrist,
+    rightWrist,
+    isSide: false,
+    isKneel: false,
+    legSwing,
+    shoulderHalfW: metrics.shoulderHalfW,
+  };
+}
+
+/**
+ * Universal configurable 2D character rig supporting male/female/elder/child/ghost styles,
+ * diverse face shapes, body builds, proportion presets, and front/sideWalk/sideRun/kneel poses.
  */
 export const CharacterRig: React.FC<CharacterProps> = ({
   x = 0,
@@ -823,11 +1128,21 @@ export const CharacterRig: React.FC<CharacterProps> = ({
   lookX = 0,
   lookY = 0,
   blinkOffset = 12,
+  proportionPreset,
   appearance = {},
 }) => {
   const rawFrame = useCurrentFrame();
   const frame = animateOnTwos ? Math.floor(rawFrame / 2) * 2 : rawFrame;
   const isBlinking = useBlink(blinkOffset);
+
+  const presetKey = proportionPreset ?? appearance.proportionPreset ?? "standard";
+  const propCfg = CHARACTER_PROPORTION_PRESETS[presetKey];
+  const resolvedAppearance: CharacterAppearance = {
+    faceShape: propCfg.defaultFaceShape,
+    bodyBuild: propCfg.defaultBodyBuild,
+    ageLook: propCfg.defaultAgeLook,
+    ...appearance,
+  };
 
   const {
     outfit = "shirt",
@@ -835,16 +1150,16 @@ export const CharacterRig: React.FC<CharacterProps> = ({
     outfitAccent = "#134e4a",
     sleeveColor,
     pantsColor = "#1e293b",
-    skinTone = "#e0a97f",
     skinShadow = "#d99b72",
-    hairStyle = "short",
-    hairColor = "#1e293b",
-    glasses = false,
-    mustache = false,
-    eyeGlowColor,
-    fangs = false,
     watch = false,
-  } = appearance;
+    bodyBuild = "regular",
+    headScale: customHeadScale,
+  } = resolvedAppearance;
+
+  const metrics = getBodyBuildMetrics(bodyBuild);
+  const headScale = customHeadScale ?? propCfg.headScale;
+  const combScaleX = Number((propCfg.scaleX * squashX).toFixed(4));
+  const combScaleY = Number((propCfg.scaleY * squashY).toFixed(4));
 
   const armColor = sleeveColor ?? outfitColor;
   const shakeX = tremble ? Math.sin(frame * 1.9) * 3 : 0;
@@ -859,25 +1174,40 @@ export const CharacterRig: React.FC<CharacterProps> = ({
     mouthOpen * 2.2 +
     followThroughLag * 0.55;
 
+  const sw = metrics.shoulderHalfW;
+  const hw = metrics.hipHalfW;
+  const shoulderX = sw + 1;
+
   if (pose === "sideWalk" || pose === "sideRun") {
     const isRun = pose === "sideRun";
     const stride = Math.sin(walkPhase) * (isRun ? 36 : 26);
     const bounce = Math.abs(Math.cos(walkPhase)) * (isRun ? 7 : 4);
-    const lean = isRun ? 14 : 6;
+    const lean = (isRun ? 14 : 6) + (bodyBuild === "elderHunched" ? 7 : metrics.torsoExtraLean);
     const armSwing = stride * (isRun ? 0.95 : 0.65);
     const backSwing = walkPhase === 0 ? 11 : -armSwing;
     const frontSwing = walkPhase === 0 ? -11 : armSwing;
     const footAnchorY = 183 + bounce;
+    const sx = metrics.sideTorsoExtraW;
+    const isLongSkirt = outfit === "saree" || outfit === "lungiKurta";
 
     return (
       <g
-        transform={`translate(${x}, ${y - bounce}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, ${footAnchorY}) scale(${squashX}, ${squashY}) translate(0, ${-footAnchorY})`}
+        transform={`translate(${x}, ${y - bounce}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, ${footAnchorY}) scale(${combScaleX}, ${combScaleY}) translate(0, ${-footAnchorY})`}
       >
         <ellipse cx={0} cy={183 + bounce} rx={60} ry={14} fill="rgba(2, 6, 23, 0.25)" />
         <ellipse cx={0} cy={183 + bounce} rx={44} ry={9.5} fill="rgba(2, 6, 23, 0.52)" />
         <g transform={`rotate(${lean})`}>
           <g transform={`translate(-8, -5) rotate(${backSwing})`}>
-            <rect x={-8} y={0} width={16} height={68} rx={8} fill={outfitAccent} stroke={OUTLINE} strokeWidth={4} />
+            <rect
+              x={-metrics.armWidth * 0.48}
+              y={0}
+              width={metrics.armWidth * 0.94}
+              height={68}
+              rx={metrics.armWidth * 0.47}
+              fill={outfitAccent}
+              stroke={OUTLINE}
+              strokeWidth={4}
+            />
             <circle cx={0} cy={72} r={9} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
           </g>
           <g transform={`translate(-7, 86) rotate(${-stride})`}>
@@ -888,55 +1218,69 @@ export const CharacterRig: React.FC<CharacterProps> = ({
             <rect x={-9.5} y={0} width={19} height={80} rx={9} fill={pantsColor} stroke={OUTLINE} strokeWidth={4} />
             <ellipse cx={7} cy={82} rx={17} ry={7.5} fill="#0f172a" />
           </g>
+          {outfit === "lungiKurta" && (
+            <path
+              d={`M ${-28 - sx * 0.3} 82 L ${32 + sx * 0.4} 82 L ${38 + sx * 0.4} 156 L ${-34 - sx * 0.3} 156 Z`}
+              fill={pantsColor}
+              stroke={OUTLINE}
+              strokeWidth={4}
+            />
+          )}
           <path
             d={
               outfit === "saree"
-                ? "M -28 -18 C -30 -24, 28 -24, 30 -16 L 38 148 C 38 156, -36 156, -36 148 Z"
-                : "M -26 -18 C -28 -24, 26 -24, 28 -18 L 34 102 C 34 110, -32 110, -32 102 Z"
+                ? `M ${-28 - sx * 0.4} -18 C ${-30 - sx * 0.4} -24, ${28 + sx} -24, ${30 + sx} -16 L ${38 + sx} 148 C ${38 + sx} 156, ${-36 - sx * 0.4} 156, ${-36 - sx * 0.4} 148 Z`
+                : outfit === "salwarKurta"
+                  ? `M ${-26 - sx * 0.4} -18 C ${-28 - sx * 0.4} -24, ${26 + sx} -24, ${28 + sx} -18 L ${35 + sx} 122 C ${35 + sx} 128, ${-33 - sx * 0.4} 128, ${-33 - sx * 0.4} 122 Z`
+                  : `M ${-26 - sx * 0.4} -18 C ${-28 - sx * 0.4} -24, ${26 + sx} -24, ${28 + sx} -18 Q ${36 + sx * 1.3} 42 ${34 + sx} 102 C ${34 + sx} 110, ${-32 - sx * 0.4} 110, ${-32 - sx * 0.4} 102 Z`
             }
             fill={outfitColor}
             stroke={OUTLINE}
             strokeWidth={4.5}
           />
-          <TorsoDetails appearance={appearance} bodyHeight={102} side={true} />
-          <g transform={`translate(10, -5) rotate(${frontSwing})`}>
-            <rect x={-8} y={0} width={16} height={70} rx={8} fill={armColor} stroke={OUTLINE} strokeWidth={4} />
+          <TorsoDetails
+            appearance={resolvedAppearance}
+            bodyHeight={isLongSkirt ? 120 : 102}
+            metrics={metrics}
+            side={true}
+          />
+          <g transform={`translate(${10 + sx * 0.3}, -5) rotate(${frontSwing})`}>
+            <rect
+              x={-metrics.armWidth * 0.48}
+              y={0}
+              width={metrics.armWidth * 0.94}
+              height={70}
+              rx={metrics.armWidth * 0.47}
+              fill={armColor}
+              stroke={OUTLINE}
+              strokeWidth={4}
+            />
             {watch && <rect x={-8.5} y={56} width={17} height={6} rx={2} fill="#fbbf24" stroke={OUTLINE} strokeWidth={1.8} />}
             <circle cx={0} cy={74} r={9.5} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
             {holdingBag && <OldBag x={4} y={80} />}
           </g>
-          <rect x={-9} y={-39} width={20} height={24} rx={6} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
-          <g transform="translate(8, -74)">
-            <HairBack style={hairStyle} color={hairColor} />
-            <circle cx={-41} cy={4} r={9} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
-            <circle cx={0} cy={0} r={45} fill={skinTone} stroke={OUTLINE} strokeWidth={4.5} />
-            <HairTop style={hairStyle} color={hairColor} />
-            <HeadExtras appearance={appearance} side={true} />
-            <g transform="translate(10, 2)">
-              {mustache && (
-                <path
-                  d="M -16 18 Q -7 10 0 16 Q 7 10 16 18 Q 8 23 0 20 Q -8 23 -16 18 Z"
-                  fill="#f8fafc"
-                  stroke={OUTLINE}
-                  strokeWidth={2.8}
-                />
-              )}
-              <Eyes
-                expression={expression}
-                isBlinking={isBlinking}
-                hasGlasses={glasses}
-                eyeGlowColor={eyeGlowColor}
-                lookX={isRun ? lookX : 2}
-                lookY={isRun ? lookY : 1}
-              />
-              <Mouth expression={expression} mouthOpen={mouthOpen} fangs={fangs} />
-            </g>
-            {tears && (
-              <g fill="#7dd3fc" opacity={0.88}>
-                <path d="M -8 12 Q -14 28 -8 38 Q -2 28 -8 12 Z" />
-                <path d="M 30 12 Q 24 28 30 38 Q 36 28 30 12 Z" />
-              </g>
-            )}
+          <rect
+            x={-9 + metrics.headOffsetX * 0.4}
+            y={-39 + metrics.headOffsetY * 0.5}
+            width={20}
+            height={24}
+            rx={6}
+            fill={skinShadow}
+            stroke={OUTLINE}
+            strokeWidth={3.8}
+            transform={metrics.neckTilt ? `rotate(${metrics.neckTilt}, 0, -20)` : undefined}
+          />
+          <g transform={`translate(${8 + metrics.headOffsetX * 0.6}, ${-74 + metrics.headOffsetY}) scale(${headScale})`}>
+            <CharacterHead
+              appearance={resolvedAppearance}
+              expression={expression}
+              isBlinking={isBlinking}
+              lookX={isRun ? lookX : 2}
+              lookY={isRun ? lookY : 1}
+              mouthOpen={mouthOpen}
+              tears={tears}
+              side={true}
+            />
           </g>
         </g>
       </g>
@@ -949,127 +1293,186 @@ export const CharacterRig: React.FC<CharacterProps> = ({
     const kneelLeftElbow =
       gesture === "handsOnHead"
         ? { x: -58, y: -38 }
-        : gesture === "coverFace"
-          ? { x: -50, y: -12 }
-          : gesture === "hugLeft" || gesture === "reachLeft"
-            ? { x: -58, y: -6 }
-            : gesture === "holdHandLeft"
-              ? { x: -56, y: 10 }
-              : { x: -54, y: 24 };
+        : gesture === "armsOutPanic"
+          ? { x: -64, y: -10 }
+          : gesture === "coverFace"
+            ? { x: -50, y: -12 }
+            : gesture === "hugLeft" || gesture === "reachLeft"
+              ? { x: -58, y: -6 }
+              : gesture === "holdHandLeft"
+                ? { x: -56, y: 10 }
+                : { x: -54, y: 24 };
     const kneelLeftHand =
       gesture === "handsOnHead"
-        ? { x: -26, y: -82 }
-        : gesture === "coverFace"
-          ? { x: -16, y: -50 }
-          : gesture === "hugLeft"
-            ? { x: -88, y: -12 }
-            : gesture === "reachLeft"
-              ? { x: -82, y: -34 }
-              : gesture === "holdHandLeft"
-                ? { x: -76, y: 18 }
-                : { x: -18, y: handY };
+        ? { x: -26, y: -96 }
+        : gesture === "armsOutPanic"
+          ? { x: -84, y: -56 }
+          : gesture === "coverFace"
+            ? { x: -16, y: -62 }
+            : gesture === "hugLeft"
+              ? { x: -88, y: -12 }
+              : gesture === "reachLeft"
+                ? { x: -82, y: -34 }
+                : gesture === "holdHandLeft"
+                  ? { x: -76, y: 18 }
+                  : { x: -18, y: handY };
     const kneelRightElbow =
       gesture === "handsOnHead"
         ? { x: 58, y: -38 }
-        : gesture === "coverFace"
-          ? { x: 50, y: -12 }
-          : gesture === "comfortReach"
-            ? { x: 58, y: -22 }
-            : gesture === "hugRight"
-              ? { x: 58, y: -6 }
-              : gesture === "holdHandRight"
-                ? { x: 56, y: 10 }
-                : gesture === "handOnHeart"
-                  ? { x: 52, y: 16 }
-                  : { x: 54, y: 24 };
+        : gesture === "armsOutPanic"
+          ? { x: 64, y: -10 }
+          : gesture === "waveOff"
+            ? { x: 62, y: -8 }
+            : gesture === "coverFace"
+              ? { x: 50, y: -12 }
+              : gesture === "comfortReach"
+                ? { x: 58, y: -22 }
+                : gesture === "hugRight"
+                  ? { x: 58, y: -6 }
+                  : gesture === "holdHandRight"
+                    ? { x: 56, y: 10 }
+                    : gesture === "handOnHeart"
+                      ? { x: 52, y: 16 }
+                      : { x: 54, y: 24 };
     const kneelRightHand =
       gesture === "handsOnHead"
-        ? { x: 26, y: -82 }
-        : gesture === "coverFace"
-          ? { x: 16, y: -50 }
-          : gesture === "comfortReach"
-            ? { x: 82, y: -34 }
-            : gesture === "hugRight"
-              ? { x: 88, y: -12 }
-              : gesture === "holdHandRight"
-                ? { x: 76, y: 18 }
-                : gesture === "handOnHeart"
-                  ? { x: 14, y: 10 }
-                  : { x: 18, y: handY };
+        ? { x: 26, y: -96 }
+        : gesture === "armsOutPanic"
+          ? { x: 84, y: -56 }
+          : gesture === "waveOff"
+            ? { x: 84, y: -28 }
+            : gesture === "coverFace"
+              ? { x: 16, y: -62 }
+              : gesture === "comfortReach"
+                ? { x: 82, y: -34 }
+                : gesture === "hugRight"
+                  ? { x: 88, y: -12 }
+                  : gesture === "holdHandRight"
+                    ? { x: 76, y: 18 }
+                    : gesture === "handOnHeart"
+                      ? { x: 14, y: 10 }
+                      : { x: 18, y: handY };
+
+    const kneelShoulderX = Math.max(32, sw - 2);
 
     return (
       <g
-        transform={`translate(${x + shakeX}, ${y + 38 + shakeY}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, 144) scale(${squashX}, ${squashY}) translate(0, -144)`}
+        transform={`translate(${x + shakeX}, ${y + 38 + shakeY}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, 144) scale(${combScaleX}, ${combScaleY}) translate(0, -144)`}
       >
         <ellipse cx={0} cy={144} rx={76} ry={16} fill="rgba(2, 6, 23, 0.28)" />
         <ellipse cx={0} cy={144} rx={54} ry={10} fill="rgba(2, 6, 23, 0.55)" />
         <rect x={-42} y={118} width={62} height={22} rx={10} fill="#0f172a" stroke={OUTLINE} strokeWidth={4} />
         <rect x={-26} y={76} width={28} height={58} rx={10} fill={pantsColor} stroke={OUTLINE} strokeWidth={4} />
         <rect x={4} y={76} width={28} height={58} rx={10} fill={pantsColor} stroke={OUTLINE} strokeWidth={4} />
-        <g transform={`translate(0, ${sobBob}) rotate(${8 + bodyLean})`}>
+        <g transform={`translate(0, ${sobBob}) rotate(${8 + bodyLean + metrics.torsoExtraLean})`}>
           <path
-            d="M -38 -16 C -42 -24, 42 -24, 38 -16 L 42 86 C 42 94, -42 94, -42 86 Z"
+            d={buildFrontTorsoPath(metrics, 86)}
             fill={outfitColor}
             stroke={OUTLINE}
             strokeWidth={4.5}
           />
-          {outfit === "kurta" && (
+          {(outfit === "kurta" || outfit === "lungiKurta") && (
             <line x1={0} y1={-18} x2={0} y2={24} stroke={outfitAccent} strokeWidth={4} />
           )}
-          <TorsoDetails appearance={appearance} bodyHeight={86} />
-          {/* Two clearly separated articulated arms in kneel pose */}
-          <ArticulatedArm
-            shoulderX={-36}
-            shoulderY={-6}
-            elbowX={kneelLeftElbow.x}
-            elbowY={kneelLeftElbow.y}
-            handX={kneelLeftHand.x}
-            handY={kneelLeftHand.y}
-            color={armColor}
-            skinShadow={skinShadow}
-          />
-          <ArticulatedArm
-            shoulderX={36}
-            shoulderY={-6}
-            elbowX={kneelRightElbow.x}
-            elbowY={kneelRightElbow.y}
-            handX={kneelRightHand.x}
-            handY={kneelRightHand.y}
-            color={armColor}
-            skinShadow={skinShadow}
-          />
-          <rect x={-12} y={-36} width={24} height={24} rx={6} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
-          <g transform={`translate(4, ${-70 + talkBobY}) rotate(${effectiveHeadTilt})`}>
-            <HairBack style={hairStyle} color={hairColor} />
-            <circle cx={-48} cy={4} r={10} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
-            <circle cx={48} cy={4} r={10} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
-            <circle cx={0} cy={0} r={48} fill={skinTone} stroke={OUTLINE} strokeWidth={4.5} />
-            <HairTop style={hairStyle} color={hairColor} />
-            <HeadExtras appearance={appearance} />
-            {mustache && (
-              <path
-                d="M -18 18 Q -8 10 0 16 Q 8 10 18 18 Q 10 23 0 20 Q -10 23 -18 18 Z"
-                fill="#f8fafc"
-                stroke={OUTLINE}
-                strokeWidth={2.8}
+          <TorsoDetails appearance={resolvedAppearance} bodyHeight={86} metrics={metrics} />
+          {/* Two clearly separated articulated arms in kneel pose (foreground face gestures render after head) */}
+          {gesture !== "coverFace" && gesture !== "handsOnHead" && (
+            <>
+              <ArticulatedArm
+                shoulderX={-kneelShoulderX}
+                shoulderY={-6}
+                elbowX={kneelLeftElbow.x}
+                elbowY={kneelLeftElbow.y}
+                handX={kneelLeftHand.x}
+                handY={kneelLeftHand.y}
+                color={armColor}
+                skinShadow={skinShadow}
+                armStroke={metrics.armStroke}
+                armOutline={metrics.armOutline}
               />
-            )}
-            <Eyes expression={expression} isBlinking={isBlinking} hasGlasses={glasses} lookX={lookX} lookY={lookY} />
-            <Mouth expression={expression} mouthOpen={mouthOpen} fangs={fangs} />
-            {tears && (
-              <g fill="#7dd3fc" opacity={0.9}>
-                <path d="M -24 12 Q -30 28 -24 42 Q -18 28 -24 12 Z" />
-                <path d="M 24 12 Q 18 28 24 42 Q 30 28 24 12 Z" />
-              </g>
-            )}
+              <ArticulatedArm
+                shoulderX={kneelShoulderX}
+                shoulderY={-6}
+                elbowX={kneelRightElbow.x}
+                elbowY={kneelRightElbow.y}
+                handX={kneelRightHand.x}
+                handY={kneelRightHand.y}
+                color={armColor}
+                skinShadow={skinShadow}
+                armStroke={metrics.armStroke}
+                armOutline={metrics.armOutline}
+              />
+            </>
+          )}
+          <rect
+            x={-12 + metrics.headOffsetX * 0.4}
+            y={-36 + metrics.headOffsetY * 0.5}
+            width={24}
+            height={24}
+            rx={6}
+            fill={skinShadow}
+            stroke={OUTLINE}
+            strokeWidth={3.8}
+          />
+          <g
+            transform={`translate(${4 + metrics.headOffsetX}, ${-70 + talkBobY + metrics.headOffsetY}) rotate(${effectiveHeadTilt}) scale(${headScale})`}
+          >
+            <CharacterHead
+              appearance={resolvedAppearance}
+              expression={expression}
+              isBlinking={isBlinking}
+              lookX={lookX}
+              lookY={lookY}
+              mouthOpen={mouthOpen}
+              tears={tears}
+              sweatDrop={sweatDrop}
+              hairLag={hairLag}
+              rimLightColor={rimLightColor}
+              rimLightOpacity={rimLightOpacity}
+            />
           </g>
+          {(gesture === "coverFace" || gesture === "handsOnHead") && (
+            <>
+              <ArticulatedArm
+                shoulderX={-kneelShoulderX}
+                shoulderY={-6}
+                elbowX={kneelLeftElbow.x}
+                elbowY={kneelLeftElbow.y}
+                handX={kneelLeftHand.x}
+                handY={kneelLeftHand.y}
+                color={armColor}
+                skinShadow={skinShadow}
+                armStroke={metrics.armStroke}
+                armOutline={metrics.armOutline}
+              />
+              <ArticulatedArm
+                shoulderX={kneelShoulderX}
+                shoulderY={-6}
+                elbowX={kneelRightElbow.x}
+                elbowY={kneelRightElbow.y}
+                handX={kneelRightHand.x}
+                handY={kneelRightHand.y}
+                color={armColor}
+                skinShadow={skinShadow}
+                armStroke={metrics.armStroke}
+                armOutline={metrics.armOutline}
+              />
+            </>
+          )}
         </g>
       </g>
     );
   }
 
   const legSwing = walkPhase !== 0 ? Math.sin(walkPhase) * 20 : 0;
-  const bodyHeight = outfit === "saree" ? 148 : outfit === "kurta" ? 108 : 90;
+  const bodyHeight =
+    outfit === "saree"
+      ? 148
+      : outfit === "salwarKurta"
+        ? 122
+        : outfit === "kurta" || outfit === "lungiKurta"
+          ? 108
+          : 90;
 
   // Expressive arm angles & articulated gestures (always preserving 2 distinct arms)
   const gestureBob = Math.sin(frame * 0.16) * 3;
@@ -1112,39 +1515,74 @@ export const CharacterRig: React.FC<CharacterProps> = ({
       gesture === "cough" ||
       gesture === "holdHandRight");
 
+  const legHalfW = metrics.legWidth / 2;
+
   return (
     <g
-      transform={`translate(${x + shakeX}, ${y + shakeY}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, 182) scale(${squashX}, ${squashY}) translate(0, -182)`}
+      transform={`translate(${x + shakeX}, ${y + shakeY}) scale(${flipX ? -scale : scale}, ${scale}) translate(0, 182) scale(${combScaleX}, ${combScaleY}) translate(0, -182)`}
     >
       <ellipse cx={0} cy={182} rx={60} ry={14} fill="rgba(2, 6, 23, 0.26)" />
       <ellipse cx={0} cy={182} rx={42} ry={9.5} fill="rgba(2, 6, 23, 0.54)" />
 
       {/* Legs */}
-      <g transform={`translate(-15, 92) rotate(${legSwing})`}>
-        <rect x={-10.5} y={0} width={21} height={80} rx={10} fill={pantsColor} stroke={OUTLINE} strokeWidth={4} />
+      <g transform={`translate(${-metrics.legSpread}, 92) rotate(${legSwing})`}>
+        <rect
+          x={-legHalfW}
+          y={0}
+          width={metrics.legWidth}
+          height={80}
+          rx={legHalfW}
+          fill={pantsColor}
+          stroke={OUTLINE}
+          strokeWidth={4}
+        />
         <ellipse cx={2} cy={82} rx={16.5} ry={7.5} fill="#0f172a" />
       </g>
-      <g transform={`translate(15, 92) rotate(${-legSwing})`}>
-        <rect x={-10.5} y={0} width={21} height={80} rx={10} fill={pantsColor} stroke={OUTLINE} strokeWidth={4} />
+      <g transform={`translate(${metrics.legSpread}, 92) rotate(${-legSwing})`}>
+        <rect
+          x={-legHalfW}
+          y={0}
+          width={metrics.legWidth}
+          height={80}
+          rx={legHalfW}
+          fill={pantsColor}
+          stroke={OUTLINE}
+          strokeWidth={4}
+        />
         <ellipse cx={2} cy={82} rx={16.5} ry={7.5} fill="#0f172a" />
       </g>
 
-      <g transform={`translate(0, ${breathY}) rotate(${bodyLean})`}>
+      {/* Lungi Wrap Overlay (traditional Bangladeshi checkered/striped waist wrap) */}
+      {outfit === "lungiKurta" && (
+        <g>
+          <path
+            d={`M ${-(hw - 4)} 82 L ${hw - 4} 82 L ${hw + 4} 160 C ${hw + 4} 166, ${-(hw + 4)} 166, ${-(hw + 4)} 160 Z`}
+            fill={pantsColor}
+            stroke={OUTLINE}
+            strokeWidth={4.2}
+          />
+          <line x1={-(hw - 2)} y1={108} x2={hw - 2} y2={108} stroke="rgba(255,255,255,0.24)" strokeWidth={3} />
+          <line x1={-(hw - 1)} y1={134} x2={hw - 1} y2={134} stroke="rgba(255,255,255,0.24)" strokeWidth={3} />
+          <line x1={0} y1={84} x2={0} y2={162} stroke="rgba(15,23,42,0.25)" strokeWidth={3} />
+        </g>
+      )}
+
+      <g transform={`translate(0, ${breathY}) rotate(${bodyLean + metrics.torsoExtraLean})`}>
         {/* Torso */}
         <path
-          d={`M -38 -18 C -42 -26, 42 -26, 38 -18 L 46 ${bodyHeight} C 46 ${bodyHeight + 8}, -46 ${bodyHeight + 8}, -46 ${bodyHeight} Z`}
+          d={buildFrontTorsoPath(metrics, bodyHeight)}
           fill={outfitColor}
           stroke={OUTLINE}
           strokeWidth={4.5}
         />
         {/* Subtle cel-shade depth along right edge of torso */}
         <path
-          d={`M 22 -20 L 38 -18 L 46 ${bodyHeight} L 28 ${bodyHeight + 2} Z`}
+          d={`M ${Math.round(sw * 0.58)} -20 L ${sw} -18 L ${hw} ${bodyHeight} L ${Math.round(hw * 0.6)} ${bodyHeight + 2} Z`}
           fill="rgba(15, 23, 42, 0.14)"
         />
         {rimLightColor && (
           <path
-            d={`M -38 -18 C -41 -24, -4 -24, 2 -20 L -18 ${bodyHeight} L -45 ${bodyHeight} Z`}
+            d={`M ${-sw} -18 C ${-(sw + 3)} -24, -4 -24, 2 -20 L -18 ${bodyHeight} L ${-(hw - 1)} ${bodyHeight} Z`}
             fill={rimLightColor}
             opacity={rimLightOpacity * 0.52}
           />
@@ -1152,257 +1590,262 @@ export const CharacterRig: React.FC<CharacterProps> = ({
         {outfit === "shirt" && (
           <path d="M -16 -22 L 0 -6 L 16 -22" fill={outfitAccent} stroke={OUTLINE} strokeWidth={3.5} />
         )}
-        {outfit === "kurta" && (
+        {(outfit === "kurta" || outfit === "lungiKurta") && (
           <line x1={0} y1={-18} x2={0} y2={24} stroke={outfitAccent} strokeWidth={4} />
         )}
         {outfit === "saree" && (
           <path
-            d="M -36 -18 L 44 128 L 28 142 L -42 -2 Z"
+            d={`M ${-sw + 2} -18 L ${hw - 2} 128 L ${hw - 18} 142 L ${-sw - 4} -2 Z`}
             fill={outfitAccent}
             stroke={OUTLINE}
             strokeWidth={3.5}
           />
         )}
-        <TorsoDetails appearance={appearance} bodyHeight={bodyHeight} />
+        <TorsoDetails appearance={resolvedAppearance} bodyHeight={bodyHeight} metrics={metrics} />
 
         {/* Left Arm (lower layer when not covering face) */}
         {!usesLeftArticulated ? (
-          <g transform={`translate(-39, -10) rotate(${leftArmRot})`}>
-            <rect x={-8.5} y={0} width={17} height={73} rx={8.5} fill={armColor} stroke={OUTLINE} strokeWidth={4} />
+          <g transform={`translate(${-shoulderX}, -10) rotate(${leftArmRot})`}>
+            <rect
+              x={-metrics.armWidth / 2}
+              y={0}
+              width={metrics.armWidth}
+              height={73}
+              rx={metrics.armWidth / 2}
+              fill={armColor}
+              stroke={OUTLINE}
+              strokeWidth={4}
+            />
             <circle cx={0} cy={77} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
           </g>
         ) : gesture === "plead" ? (
           <ArticulatedArm
-            shoulderX={-39}
+            shoulderX={-shoulderX}
             shoulderY={-10}
-            elbowX={-56}
+            elbowX={-shoulderX - 17}
             elbowY={26}
             handX={-22}
             handY={18 + gestureBob * 0.5}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : gesture === "holdHandLeft" ? (
           <ArticulatedArm
-            shoulderX={-39}
+            shoulderX={-shoulderX}
             shoulderY={-10}
-            elbowX={-58}
+            elbowX={-shoulderX - 19}
             elbowY={22}
             handX={-76}
             handY={48}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : gesture === "armsOutPanic" ? (
           <ArticulatedArm
-            shoulderX={-39}
+            shoulderX={-shoulderX}
             shoulderY={-10}
-            elbowX={-58}
+            elbowX={-shoulderX - 19}
             elbowY={6}
-            handX={-68}
+            handX={-shoulderX - 29}
             handY={-24 + Math.sin(frame * 0.45) * 4}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : null}
 
         {/* Right Arm (lower layer when not covering face or coughing) */}
         {pointingRight ? (
-          <g transform={`translate(36, -6) rotate(${-78 + pointShake})`}>
-            <rect x={-8.5} y={0} width={17} height={75} rx={8.5} fill={armColor} stroke={OUTLINE} strokeWidth={4} />
+          <g transform={`translate(${shoulderX - 3}, -6) rotate(${-78 + pointShake})`}>
+            <rect
+              x={-metrics.armWidth / 2}
+              y={0}
+              width={metrics.armWidth}
+              height={75}
+              rx={metrics.armWidth / 2}
+              fill={armColor}
+              stroke={OUTLINE}
+              strokeWidth={4}
+            />
             <circle cx={0} cy={79} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
             <rect x={-3} y={83} width={6} height={18} rx={3} fill={skinShadow} stroke={OUTLINE} strokeWidth={3} />
           </g>
         ) : !usesRightArticulated ? (
-          <g transform={`translate(39, -10) rotate(${rightArmRot})`}>
-            <rect x={-8.5} y={0} width={17} height={73} rx={8.5} fill={armColor} stroke={OUTLINE} strokeWidth={4} />
-            {watch && <rect x={-9} y={58} width={18} height={6} rx={2} fill="#fbbf24" stroke={OUTLINE} strokeWidth={1.8} />}
+          <g transform={`translate(${shoulderX}, -10) rotate(${rightArmRot})`}>
+            <rect
+              x={-metrics.armWidth / 2}
+              y={0}
+              width={metrics.armWidth}
+              height={73}
+              rx={metrics.armWidth / 2}
+              fill={armColor}
+              stroke={OUTLINE}
+              strokeWidth={4}
+            />
+            {watch && <rect x={-metrics.armWidth / 2 - 0.5} y={58} width={metrics.armWidth + 1} height={6} rx={2} fill="#fbbf24" stroke={OUTLINE} strokeWidth={1.8} />}
             <circle cx={0} cy={77} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.5} />
             {holdingBag && <OldBag x={0} y={82} />}
           </g>
         ) : gesture === "plead" ? (
           <ArticulatedArm
-            shoulderX={39}
+            shoulderX={shoulderX}
             shoulderY={-10}
-            elbowX={56}
+            elbowX={shoulderX + 17}
             elbowY={26}
             handX={22}
             handY={18 + gestureBob * 0.5}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : gesture === "handOnHeart" ? (
           <ArticulatedArm
-            shoulderX={39}
+            shoulderX={shoulderX}
             shoulderY={-10}
-            elbowX={56}
+            elbowX={shoulderX + 17}
             elbowY={24}
             handX={14}
             handY={14}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : gesture === "holdHandRight" ? (
           <ArticulatedArm
-            shoulderX={39}
+            shoulderX={shoulderX}
             shoulderY={-10}
-            elbowX={58}
+            elbowX={shoulderX + 19}
             elbowY={22}
             handX={76}
             handY={48}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : gesture === "armsOutPanic" ? (
           <ArticulatedArm
-            shoulderX={39}
+            shoulderX={shoulderX}
             shoulderY={-10}
-            elbowX={58}
+            elbowX={shoulderX + 19}
             elbowY={6}
-            handX={68}
+            handX={shoulderX + 29}
             handY={-24 - Math.sin(frame * 0.45) * 4}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         ) : null}
 
         {/* Neck */}
-        <rect x={-12} y={-40} width={24} height={26} rx={6} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
+        <rect
+          x={-12 + metrics.headOffsetX * 0.4}
+          y={-40 + metrics.headOffsetY * 0.5}
+          width={24}
+          height={26}
+          rx={6}
+          fill={skinShadow}
+          stroke={OUTLINE}
+          strokeWidth={3.8}
+          transform={metrics.neckTilt ? `rotate(${metrics.neckTilt}, 0, -20)` : undefined}
+        />
 
         {/* Head */}
-        <g transform={`translate(0, ${-74 + talkBobY}) rotate(${effectiveHeadTilt})`}>
-          <g transform={`rotate(${hairLag})`}>
-            <HairBack style={hairStyle} color={hairColor} />
-          </g>
-          <circle cx={-47} cy={4} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
-          <circle cx={47} cy={4} r={9.8} fill={skinShadow} stroke={OUTLINE} strokeWidth={3.8} />
-          <circle cx={0} cy={0} r={47} fill={skinTone} stroke={OUTLINE} strokeWidth={4.5} />
-          {/* Soft cel-shading rim & cheek highlight */}
-          <path
-            d="M 14 -43 A 46 46 0 0 1 14 43 A 34 45 0 0 0 14 -43 Z"
-            fill="rgba(15, 23, 42, 0.11)"
-          />
-          {rimLightColor && (
-            <>
-              <path
-                d="M -6 -44 A 46 46 0 0 0 -6 44 A 26 45 0 0 1 -6 -44 Z"
-                fill={rimLightColor}
-                opacity={rimLightOpacity * 0.58}
-              />
-              <path
-                d="M -38 -24 A 46 46 0 0 0 -38 24"
-                fill="none"
-                stroke={rimLightColor}
-                strokeWidth={4.5}
-                strokeLinecap="round"
-                opacity={rimLightOpacity * 0.9}
-              />
-            </>
-          )}
-          <ellipse cx={-16} cy={-16} rx={12} ry={6} fill="rgba(255, 255, 255, 0.14)" />
-          <HairTop style={hairStyle} color={hairColor} />
-          <HeadExtras appearance={appearance} />
-
-          {mustache && (
-            <path
-              d="M -18 18 Q -8 10 0 16 Q 8 10 18 18 Q 10 23 0 20 Q -10 23 -18 18 Z"
-              fill="#f8fafc"
-              stroke={OUTLINE}
-              strokeWidth={2.8}
-            />
-          )}
-
-          <Eyes
+        <g
+          transform={`translate(${metrics.headOffsetX}, ${-74 + talkBobY + metrics.headOffsetY}) rotate(${effectiveHeadTilt}) scale(${headScale})`}
+        >
+          <CharacterHead
+            appearance={resolvedAppearance}
             expression={expression}
             isBlinking={isBlinking}
-            hasGlasses={glasses}
-            eyeGlowColor={eyeGlowColor}
             lookX={lookX}
             lookY={lookY}
+            mouthOpen={mouthOpen}
+            tears={tears}
+            sweatDrop={sweatDrop}
+            hairLag={hairLag}
+            rimLightColor={rimLightColor}
+            rimLightOpacity={rimLightOpacity}
           />
-          <Mouth expression={expression} mouthOpen={mouthOpen} fangs={fangs} />
-
-          {expression === "angry" && (
-            <path d="M 28 -34 L 34 -26 M 34 -34 L 28 -26" stroke="#ef4444" strokeWidth={3} strokeLinecap="round" />
-          )}
-          {sweatDrop && (
-            <g transform="translate(-38, -8)">
-              <path
-                d="M 0 -16 Q -9 0 0 10 Q 9 0 0 -16 Z"
-                fill="#38bdf8"
-                stroke={OUTLINE}
-                strokeWidth={2.5}
-              />
-              <circle cx={-2} cy={2} r={2} fill="#ffffff" />
-            </g>
-          )}
-          {tears && (
-            <g fill="#7dd3fc" opacity={0.88}>
-              <path d="M -24 12 Q -30 28 -24 38 Q -18 28 -24 12 Z" />
-              <path d="M 24 12 Q 18 28 24 38 Q 30 28 24 12 Z" />
-            </g>
-          )}
         </g>
 
         {/* Foreground Face/Mouth Arm Layer (drawn AFTER Head so raised hands never vanish behind head) */}
         {!pointingRight && gesture === "coverFace" && (
           <>
             <ArticulatedArm
-              shoulderX={-39}
+              shoulderX={-shoulderX}
               shoulderY={-10}
-              elbowX={-58}
+              elbowX={-shoulderX - 19}
               elbowY={-14}
               handX={-20}
               handY={-64 + gestureBob * 0.3}
               color={armColor}
               skinShadow={skinShadow}
+              armStroke={metrics.armStroke}
+              armOutline={metrics.armOutline}
             />
             <ArticulatedArm
-              shoulderX={39}
+              shoulderX={shoulderX}
               shoulderY={-10}
-              elbowX={58}
+              elbowX={shoulderX + 19}
               elbowY={-14}
               handX={20}
               handY={-64 + gestureBob * 0.3}
               color={armColor}
               skinShadow={skinShadow}
+              armStroke={metrics.armStroke}
+              armOutline={metrics.armOutline}
             />
           </>
         )}
         {!pointingRight && gesture === "handsOnHead" && (
           <>
             <ArticulatedArm
-              shoulderX={-39}
+              shoulderX={-shoulderX}
               shoulderY={-10}
-              elbowX={-68}
+              elbowX={-shoulderX - 29}
               elbowY={-68}
               handX={-32}
               handY={-112 + gestureBob * 0.3}
               color={armColor}
               skinShadow={skinShadow}
+              armStroke={metrics.armStroke}
+              armOutline={metrics.armOutline}
             />
             <ArticulatedArm
-              shoulderX={39}
+              shoulderX={shoulderX}
               shoulderY={-10}
-              elbowX={68}
+              elbowX={shoulderX + 29}
               elbowY={-68}
               handX={32}
               handY={-112 + gestureBob * 0.3}
               color={armColor}
               skinShadow={skinShadow}
+              armStroke={metrics.armStroke}
+              armOutline={metrics.armOutline}
             />
           </>
         )}
         {!pointingRight && gesture === "cough" && (
           <ArticulatedArm
-            shoulderX={39}
+            shoulderX={shoulderX}
             shoulderY={-10}
-            elbowX={56}
+            elbowX={shoulderX + 17}
             elbowY={-12}
             handX={16}
             handY={-46 + Math.sin(frame * 0.6) * 3}
             color={armColor}
             skinShadow={skinShadow}
+            armStroke={metrics.armStroke}
+            armOutline={metrics.armOutline}
           />
         )}
       </g>

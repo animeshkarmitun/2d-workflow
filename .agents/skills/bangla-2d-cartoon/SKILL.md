@@ -14,8 +14,15 @@ Use this style bible alongside `.agents/AGENTS.md` and the official `remotion-*`
   - Outer character silhouettes & major furniture: `#0f172a`, `4.0–4.5px`
   - Facial features, inner seams, collars & buttons: `#0f172a`, `2.2–3.5px`
   - Atmospheric mist, sunbeams, smoke & lighting glows: `0px` stroke
-- **Dimensionality (Never Flat Rectangles):**
-  - Always use `CharacterRig` cel-shading (subtle right-side shadow crescent on head & torso + soft cheek highlight) and layered costumes via `resolveCharacterAppearance("<archetype>")`.
+- **Dimensionality & Two Character Workflows (Both Share Upgraded Camera, Audio & QA):**
+  - **Choose Workflow at Project Start (Asked by Coordinator):**
+    - **Workflow 1 (`bespoke` — `Project16` style → Channel 2):** `world-artist` hand-crafts **100% bespoke SVG character components** in `src/projects/<project-id>/components/Cast.tsx` sharing **only** `useCharacterMotion()` (`src/lib/useCharacterMotion.ts`), `getEnvelopeMouthActivity()`, and `src/lib/cartoonMotion.ts` (zero `CharacterRig`).
+      - Define a unique head-to-body ratio, facial style, and palette per story; never draw identical lollipop heads or ping-pong ball circle hands (`<circle r={9.8}>`).
+      - Draw **unique skull/jaw/cheekbone contours**, **varied eyes**, **real noses**, **distinct hair/khopa/beni/ghomta/turban/beard silhouettes**, and **real 4-fingered cartoon hands with thumbs**.
+      - **Joint & Pivot Integrity (Hard Rule):** Always nest the head group inside the torso group and pivot body lean at `hipY` (`rotate(bodyRotation 0 hipY)`) and head tilt at `neckY` (`translate(0, neckY) ... rotate(headRotation) ... translate(0, -neckY)`) so heads/necks never detach or float away from shoulders during `bodyLean` or `headTilt`.
+      - **Natural 3/4 Default Stance & Seated Anatomy:** Default to a relaxed **3/4 view (`threeQuarter`)** turned toward the scene partner (never dead-on `0°` mugshot rows), and implement a true **`seated` pose** with bent thighs/knees and grounded feet.
+    - **Workflow 2 (`rig` — `Project13–14` style → Channel 1):** `world-artist` wraps the studio's proven **`CharacterRig` (`src/components/Characters.tsx`)** in `src/projects/<project-id>/components/Cast.tsx` with `CHARACTER_BASE_SCALES`, `groundYFor()`, and `useRigTransforms()` (reference: `src/projects/project-14/components/Cast.tsx` & `project-13/components/Cast.tsx`), adding story-specific layered dress-up (sari folds, ghomta, gamcha, glasses, hats, bags), handheld props locked to `leftWrist`/`rightWrist`, and custom animal rigs (`BhaluDog` / `MiniCat` style). Avoid flat mugshot lineups via facing turns, `bodyLean`, `headTilt`, `lookX`/`lookY`, and `kneel`/chair props.
+  - Use cel-shading (subtle shadow crescent along the far side of head/torso + soft cheek/brow highlight) in both workflows.
   - Keep `y = 690–700` as the ground/floor horizon line on `1920×1080`, and keep all focal props/characters above `y ≈ 780` to clear `BanglaSubtitle`.
 - **3-Layer Depth:**
   - *Background:* Gradient sky + multi-lobe trees with trunks + labeled signboards + architectural rails/lamps (`0.3–0.6` detail density). Never leave blank placeholder rectangles.
@@ -64,7 +71,7 @@ Use this style bible alongside `.agents/AGENTS.md` and the official `remotion-*`
 ---
 
 ## 4. Acting, Eyelines & Camera Rhythm
-- **Max 4–6s Shot Hold & True Face Close-Ups:** Use `CameraShotRig` + `computeFocusPan()` to cut between wide establishing shots (`zoom 1.0–1.15`), medium two-shots (`zoom 1.45–1.65`), **tight face close-ups (`zoom 1.85–2.08`)** on peak crying/shouting lines, and prop inserts.
+- **Max 4–6s Shot Hold, Rule-of-Thirds & Multiplane Camera:** Use `CameraShotRig` + `computeFocusPan()` to cut between wide establishing shots (`zoom 1.0–1.15`), medium two-shots (`zoom 1.45–1.65`), **tight face close-ups (`zoom 1.85–2.08`)** on peak crying/shouting lines, and prop inserts. Use `screenTargetX` (`~700` or `~1220`) for rule-of-thirds look-room, `easing` (`"smooth"` dolly push/pull, `"linear"` pan, `"snap"` crash-zoom), `fromRollDeg`/`toRollDeg` (`1.5°–3°`) on shocks, and `<ParallaxLayer depth={0.35|1.35} blurPx={...}>` for 2.5D multiplane depth & OTS foreground framing.
 - **No Twin Acting or Repeated Distress Poses (Hard Rule):** Paired characters in the same frame must NEVER share the exact same `gesture` + `expression` + `bodyLean` at the same time, and consecutive distress panels must rotate through `coverFace`, `handsOnHead`, `armsOutPanic`, `cough`, and `plead` (staggering reactions by 6–10 frames). Use `expression="scared"` + `tears`/`sweatDrop` for genuine fear/panic instead of generic surprised `"O"` mouths.
 - **180-Degree Eyeline Rule:** Keep Character A on screen-left (`lookX={3}`) and Character B on screen-right (`lookX={-3}`) consistently within a scene so cuts feel natural.
 - **Two-Arm & Physical Contact Rules:**
