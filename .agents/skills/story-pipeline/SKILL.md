@@ -22,7 +22,9 @@ The **Main Agent** acts as **Coordinator**:
          Workflow 1 (Bespoke SVG — Project 16 style → Channel 2)
          vs
          Workflow 2 (CharacterRig + Dress-Up — Project 13–14 style → Channel 1: Emotional Rural Family & Probashi Drama)
-         (Both share the upgraded Camera, Audio, Validator & QA backbone)
+         vs
+         Workflow 3 (Narration-Only Nostalgic Storybook — Project 21 style → Channel 3: `.agents/skills/channel-3-workflow/SKILL.md`)
+         (All share the upgraded Camera, Audio, Validator & QA backbone)
                                          │
                                          ▼
 [Step 1] Story & Audio Director  ──► [Step 1.5] Story & Packaging Reviewer (`story-reviewer`)
@@ -86,6 +88,7 @@ Define only the roles needed for the current story via `define_subagent`:
   1. **Implement `Cast.tsx` According to the Selected Workflow:**
      - **If Workflow 1 (`bespoke` — `Project16` style):** Hand-craft 100% bespoke SVG characters driven **only** by `useCharacterMotion()` (`src/lib/useCharacterMotion.ts`, NO `CharacterRig`), with unique faces, 4-fingered hands with thumbs, natural `threeQuarter` (default), `sideWalk`/`sideRun`, `seated` (bent knees), and `kneel` poses, `footAnchorY = 0`, **hip-pivot (`hipY`) torso rotation**, and **neck-pivot (`neckY`) head rotation nested inside the torso** so heads/necks never detach during leans or tilts.
      - **If Workflow 2 (`rig` — `Project13–14` style):** Wrap `CharacterRig` (`src/components/Characters.tsx`) in `Cast.tsx` using `CHARACTER_BASE_SCALES`, `groundYFor()`, and `useRigTransforms()` (reference: `src/projects/project-14/components/Cast.tsx`), adding story-specific layered dress-up, outfits, handheld props locked to `leftWrist`/`rightWrist`, and custom animal characters.
+     - **If Workflow 3 (`narration-storybook` — `Project21` style → Channel 3):** Follow `.agents/skills/channel-3-workflow/SKILL.md` — wrap `CharacterRig` cleanly with clean faces (no draped/chin overlays or face tear-dots), set `mouthOpen={0}` on all characters, keep standing acting calm/script-synced, build enriched living backdrops, and render `InfoBadge` in a fixed overlay outside `<CameraShotRig>`.
   2. Build multi-layer SVG backdrops in `Backdrops.tsx` using `<ParallaxLayer depth={0.35|1.0|1.35}>` (`#0f172a` `4–4.5px` furniture outlines, `y = 690–700` ground horizon, ground contact shadows, location color continuity, multi-part props with distinct fingers/details, and `charredBase` fire placements).
   3. Provide an exact `AmbientSceneLayer` map (`setting`, `mood`, `wallY`, `groundY`, `lampPos`, `fanPos`, `steamPos`) for each location so Scene Animators use consistent coordinates.
 
@@ -118,4 +121,4 @@ Define only the roles needed for the current story via `define_subagent`:
   - [ ] **AmbientLife Fit:** `AmbientSceneLayer` matches scene mood/setting and avoids distracting walkers on tight close-ups.
   - [ ] **12-Principle Motion Check:** Sudden jumps/drops/slams include `computeAnticipation` wind-up, `computeSquashStretch` on impact, `followThroughLag` settle, parabolic `computeArcPosition` on thrown/dropped props, `SpeedLines` on fast dashes, and brief still holds on emotional peak poses.
 - **Output:** Concise `PASS` or `FAIL` report listing exact `SceneXX.tsx` + frame/beat + required fix, plus **Top 3 Motion/Acting Upgrades** when any beat feels stiff. Coordinator dispatches fixes only to the owning `scene-animator` (or `world-artist`) and re-runs `batch-stills.ts` before proceeding.
-- **Mandatory Render Target Gate:** Once QA passes, **ALWAYS ask the user** whether to run the final 1080p render on **Remote Server 1**, **Remote Server 2**, or **Local PC** (`scripts/remote-render.ts --server 1|2` if configured locally, or `scripts/render-video.ts` locally — saving **Workflow 2 (`rig`) → Channel 1** under `output/Channel-1/<project-id>.mp4` and **Workflow 1 (`bespoke`) → Channel 2** under `output/Channel-2/<project-id>.mp4`).
+- **Mandatory Render Target Gate:** Once QA passes, **ALWAYS ask the user** whether to run the final 1080p render on **Remote Server 1**, **Remote Server 2**, or **Local PC** (`scripts/remote-render.ts --server 1|2` if configured locally, or `scripts/render-video.ts` locally — saving **Workflow 2 (`rig`) → Channel 1** under `output/Channel-1/<project-id>.mp4`, **Workflow 1 (`bespoke`) → Channel 2** under `output/Channel-2/<project-id>.mp4`, and **Workflow 3 (`narration-storybook`) → Channel 3** under `output/Channel-3/<project-id>.mp4`).
