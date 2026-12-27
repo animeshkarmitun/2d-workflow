@@ -1,0 +1,62 @@
+{
+  "rayhan": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "sabbir_narrator",
+    "pitchFactor": 1.03,
+    "eqProfile": "bright",
+    "stability": 0.26,
+    "style": 0.20,
+    "speed": 1.02
+  },
+  "kamal": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "deep",
+    "pitchFactor": 0.95,
+    "eqProfile": "warm",
+    "stability": 0.32,
+    "style": 0.14,
+    "speed": 0.95
+  },
+  "sajib": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "ratan",
+    "pitchFactor": 1.00,
+    "eqProfile": "warm",
+    "stability": 0.26,
+    "style": 0.18,
+    "speed": 0.99
+  },
+  "chairman": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "elder",
+    "pitchFactor": 0.90,
+    "eqProfile": "elder",
+    "stability": 0.34,
+    "style": 0.14,
+    "speed": 0.93
+  },
+  "nabil": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "tomiz",
+    "pitchFactor": 1.01,
+    "eqProfile": "bright",
+    "stability": 0.28,
+    "style": 0.16,
+    "speed": 0.98
+  },
+  "baba": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "malek",
+    "pitchFactor": 0.92,
+    "eqProfile": "elder",
+    "stability": 0.32,
+    "style": 0.16,
+    "speed": 0.92
+  }
+}

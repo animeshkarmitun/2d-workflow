@@ -1,0 +1,42 @@
+{
+  "rayhan": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "sabbir_narrator",
+    "pitchFactor": 1.02,
+    "eqProfile": "bright",
+    "stability": 0.26,
+    "style": 0.20,
+    "speed": 1.03
+  },
+  "kamal": {
+    "gender": "male",
+    "ageGroup": "middle",
+    "voicePreset": "deep",
+    "pitchFactor": 0.96,
+    "eqProfile": "warm",
+    "stability": 0.32,
+    "style": 0.14,
+    "speed": 0.95
+  },
+  "sajib": {
+    "gender": "male",
+    "ageGroup": "young",
+    "voicePreset": "malek",
+    "pitchFactor": 1.00,
+    "eqProfile": "warm",
+    "stability": 0.28,
+    "style": 0.18,
+    "speed": 0.99
+  },
+  "chairman": {
+    "gender": "male",
+    "ageGroup": "elder",
+    "voicePreset": "elder",
+    "pitchFactor": 0.94,
+    "eqProfile": "elder",
+    "stability": 0.34,
+    "style": 0.14,
+    "speed": 0.94
+  }
+}

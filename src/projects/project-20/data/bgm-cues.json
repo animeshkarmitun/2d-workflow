@@ -1,0 +1,11 @@
+[
+  {
+    "file": "audio/bgm-office-tension.mp3",
+    "name": "office-tension",
+    "prompt": "Subtle modern corporate drama piano and soft plucked tension underscore, moody reflective pulse, instrumental",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  }
+]

@@ -10,8 +10,11 @@ export function buildCaptionChunks(
   options: {
     transformWord?: (word: string, index: number) => string;
     detectSpeaker?: (words: string[], chunkStartSec: number) => string;
+    maxWords?: number;
   } = {}
 ): CaptionChunk[] {
+  const maxWords = Math.max(2, options.maxWords ?? 8);
+  const commaBreakMin = Math.min(4, Math.max(2, Math.floor(maxWords * 0.75)));
   const spoken = words.filter((w) => w.type === "word");
   const clauses: Array<Array<{ text: string; startSec: number; endSec: number }>> = [];
   let current: Array<{ text: string; startSec: number; endSec: number }> = [];
@@ -30,7 +33,7 @@ export function buildCaptionChunks(
 
     if (
       SENTENCE_BREAK_PUNCTUATION.test(cleanText) ||
-      ((cleanText.endsWith(",") || cleanText.endsWith("—")) && current.length >= 4)
+      ((cleanText.endsWith(",") || cleanText.endsWith("—")) && current.length >= commaBreakMin)
     ) {
       clauses.push(current);
       current = [];
@@ -38,25 +41,30 @@ export function buildCaptionChunks(
   });
   if (current.length > 0) clauses.push(current);
 
-  // Merge single-word pause fragments into adjacent clause
+  // Merge single-word pause fragments into adjacent clause (only if not separated by a long cutaway gap)
   const merged: Array<Array<{ text: string; startSec: number; endSec: number }>> = [];
   for (let i = 0; i < clauses.length; i++) {
     const clause = clauses[i];
     if (clause.length === 1 && i + 1 < clauses.length) {
-      clauses[i + 1] = [...clause, ...clauses[i + 1]];
-      continue;
+      const gapToNext = clauses[i + 1][0].startSec - clause[0].endSec;
+      if (gapToNext <= 0.7) {
+        clauses[i + 1] = [...clause, ...clauses[i + 1]];
+        continue;
+      }
     }
     merged.push(clause);
   }
 
   const balanced: Array<Array<{ text: string; startSec: number; endSec: number }>> = [];
   for (const clause of merged) {
-    if (clause.length <= 8) {
+    if (clause.length <= maxWords) {
       balanced.push(clause);
     } else {
-      const mid = Math.ceil(clause.length / 2);
-      balanced.push(clause.slice(0, mid));
-      balanced.push(clause.slice(mid));
+      const parts = Math.ceil(clause.length / maxWords);
+      const step = Math.ceil(clause.length / parts);
+      for (let start = 0; start < clause.length; start += step) {
+        balanced.push(clause.slice(start, start + step));
+      }
     }
   }
 

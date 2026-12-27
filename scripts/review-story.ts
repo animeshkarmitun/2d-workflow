@@ -88,11 +88,7 @@ function loadNarratorSpeakers(projectDir: string): Set<string> {
       { role?: string; voicePreset?: string }
     >;
     for (const [k, v] of Object.entries(raw)) {
-      if (
-        /narrator/i.test(k) ||
-        /narrator/i.test(v?.role ?? "") ||
-        /narrator/i.test(v?.voicePreset ?? "")
-      ) {
+      if (/narrator/i.test(k) || /narrator/i.test(v?.role ?? "")) {
         narrators.add(k.toLowerCase());
       }
     }
@@ -232,6 +228,7 @@ function extractTsxShortSpans(projectId: string): YoutubeShortMeta[] {
 function checkNarrationAndVisualLeaks(
   lines: readonly ParsedReviewLine[],
   narrators: ReadonlySet<string>,
+  workflow: number,
   findings: Finding[]
 ): { narratorWords: number; totalWords: number; narratorPct: number } {
   let totalWords = 0;
@@ -289,7 +286,21 @@ function checkNarrationAndVisualLeaks(
   }
 
   const narratorPct = totalWords > 0 ? Number(((narratorWords / totalWords) * 100).toFixed(1)) : 0;
-  if (narratorPct > 28) {
+  if (workflow === 3) {
+    if (narratorPct > 10) {
+      findings.push({
+        severity: "critical",
+        category: "Book-Reading Ratio (Workflow 3A)",
+        message: `[narrator] accounts for ${narratorPct}% of words (${narratorWords}/${totalWords}) — Workflow 3A targets pure dialogue (0–5% narrator max).`,
+      });
+    } else if (narratorPct > 5) {
+      findings.push({
+        severity: "warning",
+        category: "Book-Reading Ratio (Workflow 3A)",
+        message: `[narrator] accounts for ${narratorPct}% of words (${narratorWords}/${totalWords}) — trim narrator toward <= 5% (ideally 0%) for Workflow 3A.`,
+      });
+    }
+  } else if (narratorPct > 28) {
     findings.push({
       severity: "critical",
       category: "Book-Reading Ratio",
@@ -387,6 +398,7 @@ function checkHooksPacingAndTone(
   lines: readonly ParsedReviewLine[],
   narrators: ReadonlySet<string>,
   lane: ChannelLane,
+  workflow: number,
   findings: Finding[]
 ): void {
   const firstSceneNum = lines[0]?.sceneIndex ?? 0;
@@ -423,6 +435,14 @@ function checkHooksPacingAndTone(
   const rawLines = readRawScriptLines(projectDir);
   const sfxCues = extractScriptSfxCues(rawLines);
   const bgmCues = extractScriptBgmCues(rawLines);
+
+  if (workflow === 3 && bgmCues.length === 0) {
+    findings.push({
+      severity: "warning",
+      category: "Continuous Mood BGM (Workflow 3A)",
+      message: `No [bgm: ...] cues found — Workflow 3A requires continuous mood BGM starting at 00:00 (ducked under dialogue).`,
+    });
+  }
 
   if (lane === "drama") {
     for (const cue of [...sfxCues, ...bgmCues]) {
@@ -614,13 +634,15 @@ function main(): void {
   const project = parseArg("--project") ?? process.argv.slice(2).find((a) => !a.startsWith("-"));
   if (!project) {
     throw new Error(
-      "Usage: npx tsx scripts/review-story.ts --project <project-id> [--lane drama|comedy] [--lang bn|en] [--init-meta] [--strict] [--json]"
+      "Usage: npx tsx scripts/review-story.ts --project <project-id> [--lane drama|comedy] [--workflow 1|2|3a] [--lang bn|en] [--init-meta] [--strict] [--json]"
     );
   }
 
   const lang = parseArg("--lang") ?? "bn";
   const laneArg = (parseArg("--lane") ?? "drama").toLowerCase();
   const lane: ChannelLane = laneArg === "comedy" ? "comedy" : "drama";
+  const workflowRaw = (parseArg("--workflow") ?? "2").trim().toLowerCase();
+  const workflow = workflowRaw === "1" ? 1 : workflowRaw === "3" || workflowRaw === "3a" ? 3 : 2;
   const strict = hasFlag("--strict");
   const jsonMode = hasFlag("--json");
 
@@ -639,9 +661,9 @@ function main(): void {
   const totalSec = getRecordedDurationSec(project) ?? estSec;
 
   const findings: Finding[] = [];
-  const stats = checkNarrationAndVisualLeaks(lines, narrators, findings);
+  const stats = checkNarrationAndVisualLeaks(lines, narrators, workflow, findings);
   checkDialectsAndSpeakerClarity(lines, narrators, findings);
-  checkHooksPacingAndTone(projectDir, lines, narrators, lane, findings);
+  checkHooksPacingAndTone(projectDir, lines, narrators, lane, workflow, findings);
 
   const tsxShorts = extractTsxShortSpans(project);
   if (tsxShorts.length > 0) {
@@ -662,6 +684,7 @@ function main(): void {
         {
           project,
           lane,
+          workflow,
           verdict,
           totalWords: stats.totalWords,
           narratorWords: stats.narratorWords,
@@ -679,7 +702,7 @@ function main(): void {
       )
     );
   } else {
-    console.log(`\n=== Story Editorial & Packaging Review: ${project} (lane: ${lane}) ===`);
+    console.log(`\n=== Story Editorial & Packaging Review: ${project} (lane: ${lane}, workflow: ${workflow}) ===`);
     console.log(
       `Lines: ${lines.length} | Words: ${stats.totalWords} | Narrator: ${stats.narratorWords} (${stats.narratorPct}%) | Est/Actual Duration: ${Math.floor(totalSec / 60)}m ${totalSec % 60}s`
     );

@@ -1,0 +1,29 @@
+[
+  {
+    "file": "audio/bgm-office-tension.mp3",
+    "name": "office-tension",
+    "prompt": "Subtle modern corporate drama piano and soft plucked tension underscore, moody reflective pulse, instrumental",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/bgm-soft-night-piano.mp3",
+    "name": "soft-night-piano",
+    "prompt": "Gentle solitary late-night emotional piano underscore, quiet warm reflection, instrumental",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 55,
+    "afterText": "[warm] চমৎকার প্রেজেন্টেশন নাবিল, সজীব! পুরো টিমকে আন্তরিক অভিনন্দন!"
+  },
+  {
+    "file": "audio/bgm-hopeful-dawn.mp3",
+    "name": "hopeful-dawn",
+    "prompt": "Warm uplifting hopeful acoustic piano and soft strings underscore, gentle earned triumph, instrumental",
+    "durationSeconds": 30,
+    "loop": true,
+    "lineIndex": 63,
+    "afterText": "[whispers] বুঝতে পেরেছি বাবা... ভুলটা আমারই ছিল।"
+  }
+]

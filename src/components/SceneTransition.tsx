@@ -2,24 +2,46 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 
 /**
- * Smooth dip-to-black curtain placed inside a scene `<Sequence>` (or over its start/end)
- * for dramatic chapter breaks without cross-fade ghosting.
+ * Smooth dip-to-black curtain.
+ * - `mode="scene"` (default): sits across a full scene (`fadeInFrames` at start 1->0, `fadeOutFrames` at end 0->1).
+ * - `mode="bridge"`: sits centered across a scene cut (0->1 fadeOut, brief solid-black hold, 1->0 fadeIn)
+ *   so the cut happens invisibly inside solid black with smooth sine easing.
  */
 export const DipToBlack: React.FC<{
   totalFrames: number;
   fadeInFrames?: number;
   fadeOutFrames?: number;
   color?: string;
+  mode?: "scene" | "bridge";
 }> = ({
   totalFrames,
   fadeInFrames = 0,
   fadeOutFrames = 0,
   color = "#020617",
+  mode = "scene",
 }) => {
   const frame = useCurrentFrame();
   let opacity = 0;
 
-  if (fadeInFrames > 0 && frame < fadeInFrames) {
+  if (mode === "bridge") {
+    const outEnd = Math.max(0, Math.min(totalFrames, fadeOutFrames));
+    const inStart = Math.max(outEnd, totalFrames - Math.max(0, fadeInFrames));
+    if (outEnd > 0 && frame < outEnd) {
+      const p = interpolate(frame, [0, outEnd], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      opacity = 0.5 - 0.5 * Math.cos(Math.PI * p);
+    } else if (frame <= inStart) {
+      opacity = 1;
+    } else if (inStart < totalFrames) {
+      const p = interpolate(frame, [inStart, totalFrames], [1, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      opacity = 0.5 - 0.5 * Math.cos(Math.PI * p);
+    }
+  } else if (fadeInFrames > 0 && frame < fadeInFrames) {
     opacity = interpolate(frame, [0, fadeInFrames], [1, 0], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",

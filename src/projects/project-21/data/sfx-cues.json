@@ -1,0 +1,155 @@
+[
+  {
+    "file": "audio/sfx-office-ambience.mp3",
+    "name": "office-ambience",
+    "prompt": "Soft quiet modern corporate office room tone with distant subtle keyboard ambience",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-tension-sting.mp3",
+    "name": "tension-sting",
+    "prompt": "tension-sting",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 2,
+    "afterText": "[proud] স্যার, সত্যি বলতে পুরো পরিকল্পনাটা কিন্তু আমারই তৈরি! কামাল সাহেবের কিছু সিদ্ধান্ত না পাল্টালে প্রজেক্টটা এত ভালো হতো না।"
+  },
+  {
+    "file": "audio/sfx-office-ambience.mp3",
+    "name": "office-ambience",
+    "prompt": "office-ambience",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 4,
+    "afterText": "[serious] হুঁ... আচ্ছা।"
+  },
+  {
+    "file": "audio/sfx-paper-rustle.mp3",
+    "name": "paper-rustle",
+    "prompt": "paper-rustle",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 9,
+    "afterText": "[scoffs] ধুর, এসব ভদ্রতা দিয়ে কর্পোরেট দুনিয়ায় ওপরে ওঠা যায় না। দেখিস, এই পরের বড় প্রজেক্টটাই আমার ক্যারিয়ার বদলে দেবে।"
+  },
+  {
+    "file": "audio/sfx-chat-ping.mp3",
+    "name": "chat-ping",
+    "prompt": "Clean modern smartphone group chat notification chime",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 19,
+    "afterText": "[calm] না স্যার, কিছু না। পাঠিয়ে দেব।"
+  },
+  {
+    "file": "audio/sfx-door-close.mp3",
+    "name": "door-close",
+    "prompt": "door-close",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 21,
+    "afterText": "[scoffs] যা সত্য, তা তো সবার জানাই উচিত! আমি লুকোচুরি পছন্দ করি না।"
+  },
+  {
+    "file": "audio/sfx-door-close.mp3",
+    "name": "door-close",
+    "prompt": "door-close",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 27,
+    "afterText": "[hurt] বুঝতে পারছি... ঠিক আছে, তুমি আসতে পারো।"
+  },
+  {
+    "file": "audio/sfx-tension-sting.mp3",
+    "name": "tension-sting",
+    "prompt": "tension-sting",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 29,
+    "afterText": "[proud] আসলে স্যার, আমি একটু স্পষ্ট করে বলি—পুরো পরিকল্পনাটাই আমার একার তৈরি! শুরুতে যে বাজে কাঠামো ছিল, সেটা আমি না পাল্টালে আজ এই ফলাফল আসতই না।"
+  },
+  {
+    "file": "audio/sfx-office-ambience.mp3",
+    "name": "office-ambience",
+    "prompt": "office-ambience",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 33,
+    "afterText": "[quiet, firm] চলুন স্যার, আপনাকে নিচে এগিয়ে দিয়ে আসি।"
+  },
+  {
+    "file": "audio/sfx-email-ping.mp3",
+    "name": "email-ping",
+    "prompt": "email-ping",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 39,
+    "afterText": "[proud] আরে দেখিস, কাজটা সফল হয়েছে। সিনিয়র এক্সিকিউটিভ পদটা আমারই হবে!"
+  },
+  {
+    "file": "audio/sfx-office-ambience.mp3",
+    "name": "office-ambience",
+    "prompt": "office-ambience",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 48,
+    "afterText": "[warm] না। নিজের যোগ্যতা অবশ্যই দেখাবি। কিন্তু অন্যকে ছোট করে নয়।"
+  },
+  {
+    "file": "audio/sfx-crowd-applause.mp3",
+    "name": "crowd-applause",
+    "prompt": "crowd-applause",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 54,
+    "afterText": "[relieved] ওহ সজীব, তুমি না থাকলে আজ কী যে হতো! অনেক ধন্যবাদ ভাই!"
+  },
+  {
+    "file": "audio/sfx-night-city-hum.mp3",
+    "name": "night-city-hum",
+    "prompt": "Very quiet distant Dhaka night city hum outside apartment window",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 55,
+    "afterText": "[warm] চমৎকার প্রেজেন্টেশন নাবিল, সজীব! পুরো টিমকে আন্তরিক অভিনন্দন!"
+  },
+  {
+    "file": "audio/sfx-phone-ring-modern.mp3",
+    "name": "phone-ring-modern",
+    "prompt": "Clean gentle modern smartphone incoming call vibration and ringtone",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 55,
+    "afterText": "[warm] চমৎকার প্রেজেন্টেশন নাবিল, সজীব! পুরো টিমকে আন্তরিক অভিনন্দন!"
+  },
+  {
+    "file": "audio/sfx-morning-birds-hope.mp3",
+    "name": "morning-birds-hope",
+    "prompt": "Soft warm morning birds chirping outside window at golden sunrise",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 63,
+    "afterText": "[whispers] বুঝতে পেরেছি বাবা... ভুলটা আমারই ছিল।"
+  },
+  {
+    "file": "audio/sfx-door-close.mp3",
+    "name": "door-close",
+    "prompt": "door-close",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 66,
+    "afterText": "[warm] অবশ্যই! চলো, দুজন মিলে একসাথে শেষ করি।"
+  },
+  {
+    "file": "audio/sfx-crowd-applause.mp3",
+    "name": "crowd-applause",
+    "prompt": "crowd-applause",
+    "durationSeconds": 3.5,
+    "loop": false,
+    "lineIndex": 71,
+    "afterText": "[chuckles] এবার তোমাকে কেউ ছোট করতে পারবে না, রায়হান। কারণ তুমি নিজেই অন্যদের সম্মান দিতে শিখেছ।"
+  }
+]

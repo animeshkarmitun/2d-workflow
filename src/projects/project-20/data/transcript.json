@@ -1,0 +1,1864 @@
+{
+  "languageCode": "ben",
+  "languageProbability": 1,
+  "text": "খুব ভালো কাজ হয়েছে। এই অসাধারণ পরিকল্পনাটা কার তৈরি? আমাদের পুরো টিম একসাথে কাজ করেছে স্যার। রায়হান তথ্য বিশ্লেষণটা খুব ভালো করেছে। স্যার, সত্যি বলতে পুরো পরিকল্পনাটা আমারই তৈরি। কামাল সাহেবের কিছু সিদ্ধান্ত না পাল্টালে Project টা এত ভালো হতো না। রায়হান, কোনো সিদ্ধান্তে তোমার আপত্তি থাকতেই পারে। কিন্তু সবার সামনে নিজের বসকে ছোট করে নয়। স্যার, আমি তো প্রতিষ্ঠানের ভালোর জন্য সত্য কথাই বলেছি। যোগ্যতা থাকলে সেটা দেখাতে সমস্যা কোথায়? ভুল দেখলে বলা উচিত। কিন্তু কীভাবে বলতে হয় সেটা না শিখলে শুধু মেধা দিয়ে বেশি দূর যাওয়া যায় না। দেখিস রায়হান, তোর কাজ সবাই জানে। কিন্তু যেদিন বসকে সবার সামনে ছোট করলি, সেদিনই তোর পদোন্নতির রাস্তা বন্ধ করে দিলি। মানে, নাবিলকে পদোন্নতি দিল, আমাকে নয়? মানুষ শুধু ভালো কর্মচারী খোঁজে না রে। এমন মানুষ খোঁজে যার সঙ্গে সম্মান নিয়ে কাজ করা যায়।",
+  "words": [
+    {
+      "text": "খুব",
+      "start": 0.16,
+      "end": 0.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 0.46,
+      "end": 0.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ভালো",
+      "start": 0.58,
+      "end": 0.9,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 0.9,
+      "end": 0.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কাজ",
+      "start": 0.96,
+      "end": 1.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 1.14,
+      "end": 1.18,
+      "type": "spacing",
+      "logprob": -0.03
+    },
+    {
+      "text": "হয়েছে।",
+      "start": 1.18,
+      "end": 1.96,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 1.96,
+      "end": 2.04,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "এই",
+      "start": 2.04,
+      "end": 2.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 2.3,
+      "end": 2.38,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "অসাধারণ",
+      "start": 2.38,
+      "end": 2.9,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 2.9,
+      "end": 2.98,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পরিকল্পনাটা",
+      "start": 2.98,
+      "end": 3.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 3.84,
+      "end": 3.92,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কার",
+      "start": 3.92,
+      "end": 4.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4.1,
+      "end": 4.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তৈরি?",
+      "start": 4.18,
+      "end": 4.5,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 4.5,
+      "end": 4.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "আমাদের",
+      "start": 5.24,
+      "end": 5.6,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.6,
+      "end": 5.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পুরো",
+      "start": 5.68,
+      "end": 5.92,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 5.92,
+      "end": 6.1,
+      "type": "spacing",
+      "logprob": -0.14
+    },
+    {
+      "text": "টিম",
+      "start": 6.1,
+      "end": 6.44,
+      "type": "word",
+      "logprob": -0.14
+    },
+    {
+      "text": " ",
+      "start": 6.44,
+      "end": 6.52,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "একসাথে",
+      "start": 6.56,
+      "end": 6.96,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 6.96,
+      "end": 7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কাজ",
+      "start": 7,
+      "end": 7.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 7.18,
+      "end": 7.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "করেছে",
+      "start": 7.22,
+      "end": 7.52,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 7.52,
+      "end": 7.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "স্যার।",
+      "start": 7.58,
+      "end": 8.32,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 8.32,
+      "end": 8.38,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "রায়হান",
+      "start": 8.38,
+      "end": 8.8,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 8.8,
+      "end": 8.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তথ্য",
+      "start": 8.94,
+      "end": 9.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.2,
+      "end": 9.26,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বিশ্লেষণটা",
+      "start": 9.26,
+      "end": 9.82,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 9.82,
+      "end": 10.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "খুব",
+      "start": 10.02,
+      "end": 10.22,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 10.22,
+      "end": 10.28,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ভালো",
+      "start": 10.28,
+      "end": 10.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 10.46,
+      "end": 10.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "করেছে।",
+      "start": 10.5,
+      "end": 11.42,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 11.42,
+      "end": 11.42,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "স্যার,",
+      "start": 11.52,
+      "end": 11.84,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 11.84,
+      "end": 11.86,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সত্যি",
+      "start": 12.32,
+      "end": 12.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 12.66,
+      "end": 12.7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বলতে",
+      "start": 12.7,
+      "end": 13.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 13.18,
+      "end": 13.24,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পুরো",
+      "start": 13.24,
+      "end": 13.48,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 13.48,
+      "end": 13.58,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পরিকল্পনাটা",
+      "start": 13.58,
+      "end": 14.42,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.42,
+      "end": 14.54,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "আমারই",
+      "start": 14.54,
+      "end": 14.82,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 14.82,
+      "end": 14.86,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তৈরি।",
+      "start": 14.86,
+      "end": 15.68,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 15.68,
+      "end": 15.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কামাল",
+      "start": 15.72,
+      "end": 15.96,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 15.96,
+      "end": 16.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সাহেবের",
+      "start": 16.02,
+      "end": 16.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 16.34,
+      "end": 16.379,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কিছু",
+      "start": 16.379,
+      "end": 16.58,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 16.58,
+      "end": 16.64,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সিদ্ধান্ত",
+      "start": 16.64,
+      "end": 17.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.1,
+      "end": 17.24,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "না",
+      "start": 17.24,
+      "end": 17.42,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 17.42,
+      "end": 17.46,
+      "type": "spacing",
+      "logprob": -0.06
+    },
+    {
+      "text": "পাল্টালে",
+      "start": 17.46,
+      "end": 17.92,
+      "type": "word",
+      "logprob": -0.05
+    },
+    {
+      "text": " ",
+      "start": 17.92,
+      "end": 18.04,
+      "type": "spacing",
+      "logprob": -0.81
+    },
+    {
+      "text": "Project",
+      "start": 18.04,
+      "end": 18.36,
+      "type": "word",
+      "logprob": -0.81
+    },
+    {
+      "text": " ",
+      "start": 18.36,
+      "end": 18.42,
+      "type": "spacing",
+      "logprob": -0.15
+    },
+    {
+      "text": "টা",
+      "start": 18.42,
+      "end": 18.64,
+      "type": "word",
+      "logprob": -0.15
+    },
+    {
+      "text": " ",
+      "start": 18.64,
+      "end": 18.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "এত",
+      "start": 18.72,
+      "end": 19.02,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.02,
+      "end": 19.08,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ভালো",
+      "start": 19.08,
+      "end": 19.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.3,
+      "end": 19.36,
+      "type": "spacing",
+      "logprob": -0.25
+    },
+    {
+      "text": "হতো",
+      "start": 19.36,
+      "end": 19.56,
+      "type": "word",
+      "logprob": -0.25
+    },
+    {
+      "text": " ",
+      "start": 19.56,
+      "end": 19.6,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "না।",
+      "start": 19.6,
+      "end": 19.78,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 19.78,
+      "end": 19.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "রায়হান,",
+      "start": 20.98,
+      "end": 21.36,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 21.36,
+      "end": 21.74,
+      "type": "spacing",
+      "logprob": -0.64
+    },
+    {
+      "text": "কোনো",
+      "start": 21.74,
+      "end": 21.92,
+      "type": "word",
+      "logprob": -0.64
+    },
+    {
+      "text": " ",
+      "start": 21.92,
+      "end": 21.98,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সিদ্ধান্তে",
+      "start": 21.98,
+      "end": 22.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 22.46,
+      "end": 22.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তোমার",
+      "start": 22.5,
+      "end": 22.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 22.7,
+      "end": 22.76,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "আপত্তি",
+      "start": 22.76,
+      "end": 23.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.1,
+      "end": 23.16,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "থাকতেই",
+      "start": 23.16,
+      "end": 23.56,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 23.56,
+      "end": 23.6,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পারে।",
+      "start": 23.6,
+      "end": 24.38,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 24.38,
+      "end": 24.42,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কিন্তু",
+      "start": 24.42,
+      "end": 24.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 24.66,
+      "end": 24.76,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সবার",
+      "start": 24.78,
+      "end": 25.08,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.08,
+      "end": 25.16,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সামনে",
+      "start": 25.16,
+      "end": 25.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.54,
+      "end": 25.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "নিজের",
+      "start": 25.88,
+      "end": 26.22,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 26.22,
+      "end": 26.28,
+      "type": "spacing",
+      "logprob": -0.33
+    },
+    {
+      "text": "বসকে",
+      "start": 26.28,
+      "end": 26.66,
+      "type": "word",
+      "logprob": -0.16
+    },
+    {
+      "text": " ",
+      "start": 26.66,
+      "end": 26.74,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ছোট",
+      "start": 26.74,
+      "end": 26.96,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 26.96,
+      "end": 27.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "করে",
+      "start": 27.02,
+      "end": 27.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 27.2,
+      "end": 27.26,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "নয়।",
+      "start": 27.26,
+      "end": 27.54,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 27.54,
+      "end": 27.54,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "স্যার,",
+      "start": 29,
+      "end": 29.34,
+      "type": "word",
+      "logprob": -0.05
+    },
+    {
+      "text": " ",
+      "start": 29.34,
+      "end": 29.84,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "আমি",
+      "start": 29.84,
+      "end": 29.98,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 29.98,
+      "end": 30.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তো",
+      "start": 30.02,
+      "end": 30.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 30.12,
+      "end": 30.14,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "প্রতিষ্ঠানের",
+      "start": 30.14,
+      "end": 30.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 30.72,
+      "end": 30.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ভালোর",
+      "start": 30.78,
+      "end": 31.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.06,
+      "end": 31.14,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "জন্য",
+      "start": 31.14,
+      "end": 31.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 31.34,
+      "end": 31.44,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "সত্য",
+      "start": 31.44,
+      "end": 31.72,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 31.72,
+      "end": 31.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কথাই",
+      "start": 31.78,
+      "end": 32.04,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 32.04,
+      "end": 32.1,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বলেছি।",
+      "start": 32.1,
+      "end": 32.9,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 32.9,
+      "end": 32.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "যোগ্যতা",
+      "start": 32.94,
+      "end": 33.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.34,
+      "end": 33.38,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "থাকলে",
+      "start": 33.38,
+      "end": 33.78,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 33.78,
+      "end": 33.84,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সেটা",
+      "start": 33.84,
+      "end": 34.04,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.04,
+      "end": 34.1,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "দেখাতে",
+      "start": 34.1,
+      "end": 34.44,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.44,
+      "end": 34.52,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সমস্যা",
+      "start": 34.52,
+      "end": 34.92,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 34.92,
+      "end": 34.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কোথায়?",
+      "start": 34.96,
+      "end": 35.28,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 35.28,
+      "end": 35.28,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ভুল",
+      "start": 36.36,
+      "end": 36.56,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 36.56,
+      "end": 36.62,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "দেখলে",
+      "start": 36.62,
+      "end": 36.88,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 36.88,
+      "end": 36.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বলা",
+      "start": 36.94,
+      "end": 37.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 37.14,
+      "end": 37.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "উচিত।",
+      "start": 37.2,
+      "end": 38.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 38.14,
+      "end": 38.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কিন্তু",
+      "start": 38.18,
+      "end": 38.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 38.38,
+      "end": 38.56,
+      "type": "spacing",
+      "logprob": -0.16
+    },
+    {
+      "text": "কীভাবে",
+      "start": 38.56,
+      "end": 38.98,
+      "type": "word",
+      "logprob": -0.16
+    },
+    {
+      "text": " ",
+      "start": 38.98,
+      "end": 39.04,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বলতে",
+      "start": 39.04,
+      "end": 39.34,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 39.34,
+      "end": 39.4,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "হয়",
+      "start": 39.4,
+      "end": 39.62,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 39.62,
+      "end": 40.16,
+      "type": "spacing",
+      "logprob": -0.43
+    },
+    {
+      "text": "সেটা",
+      "start": 40.16,
+      "end": 40.4,
+      "type": "word",
+      "logprob": -0.43
+    },
+    {
+      "text": " ",
+      "start": 40.4,
+      "end": 40.46,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "না",
+      "start": 40.46,
+      "end": 40.64,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 40.64,
+      "end": 40.7,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "শিখলে",
+      "start": 40.7,
+      "end": 41.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 41.1,
+      "end": 41.46,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "শুধু",
+      "start": 41.46,
+      "end": 41.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 41.7,
+      "end": 41.8,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "মেধা",
+      "start": 41.8,
+      "end": 42.12,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 42.12,
+      "end": 42.18,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "দিয়ে",
+      "start": 42.18,
+      "end": 42.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 42.38,
+      "end": 42.42,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বেশি",
+      "start": 42.42,
+      "end": 42.64,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 42.64,
+      "end": 42.68,
+      "type": "spacing",
+      "logprob": -0.21
+    },
+    {
+      "text": "দূর",
+      "start": 42.68,
+      "end": 42.82,
+      "type": "word",
+      "logprob": -0.21
+    },
+    {
+      "text": " ",
+      "start": 42.82,
+      "end": 42.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "যাওয়া",
+      "start": 42.88,
+      "end": 43.08,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 43.08,
+      "end": 43.14,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "যায়",
+      "start": 43.14,
+      "end": 43.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 43.3,
+      "end": 43.34,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "না।",
+      "start": 43.34,
+      "end": 43.5,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 43.5,
+      "end": 43.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "দেখিস",
+      "start": 44.76,
+      "end": 45.1,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 45.1,
+      "end": 45.16,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "রায়হান,",
+      "start": 45.16,
+      "end": 45.54,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 45.54,
+      "end": 45.56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তোর",
+      "start": 46.18,
+      "end": 46.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 46.3,
+      "end": 46.4,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কাজ",
+      "start": 46.4,
+      "end": 46.64,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 46.64,
+      "end": 46.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সবাই",
+      "start": 46.72,
+      "end": 47.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 47.06,
+      "end": 47.12,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "জানে।",
+      "start": 47.12,
+      "end": 47.44,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 47.44,
+      "end": 47.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কিন্তু",
+      "start": 47.96,
+      "end": 48.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 48.18,
+      "end": 48.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "যেদিন",
+      "start": 48.22,
+      "end": 48.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 48.46,
+      "end": 48.6,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বসকে",
+      "start": 48.6,
+      "end": 49,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 49,
+      "end": 49.06,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সবার",
+      "start": 49.08,
+      "end": 49.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 49.3,
+      "end": 49.36,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সামনে",
+      "start": 49.36,
+      "end": 49.62,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 49.62,
+      "end": 49.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ছোট",
+      "start": 49.68,
+      "end": 49.88,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 49.88,
+      "end": 49.96,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "করলি,",
+      "start": 49.96,
+      "end": 50.24,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 50.24,
+      "end": 50.24,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সেদিনই",
+      "start": 50.84,
+      "end": 51.2,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 51.2,
+      "end": 51.24,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "তোর",
+      "start": 51.24,
+      "end": 51.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 51.38,
+      "end": 51.44,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পদোন্নতির",
+      "start": 51.44,
+      "end": 51.94,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 51.94,
+      "end": 51.98,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "রাস্তা",
+      "start": 51.98,
+      "end": 52.28,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 52.28,
+      "end": 52.34,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "বন্ধ",
+      "start": 52.34,
+      "end": 52.6,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 52.6,
+      "end": 52.68,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "করে",
+      "start": 52.68,
+      "end": 52.84,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 52.84,
+      "end": 52.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "দিলি।",
+      "start": 52.88,
+      "end": 53.14,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 53.14,
+      "end": 53.78,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "মানে,",
+      "start": 54.52,
+      "end": 54.78,
+      "type": "word",
+      "logprob": -0.09
+    },
+    {
+      "text": " ",
+      "start": 54.78,
+      "end": 54.78,
+      "type": "spacing",
+      "logprob": -0.05
+    },
+    {
+      "text": "নাবিলকে",
+      "start": 55.42,
+      "end": 55.94,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 55.94,
+      "end": 56,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "পদোন্নতি",
+      "start": 56,
+      "end": 56.5,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 56.5,
+      "end": 56.54,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "দিল,",
+      "start": 56.54,
+      "end": 56.76,
+      "type": "word",
+      "logprob": -0.18
+    },
+    {
+      "text": " ",
+      "start": 56.76,
+      "end": 56.76,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "আমাকে",
+      "start": 57.22,
+      "end": 57.56,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 57.56,
+      "end": 57.6,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "নয়?",
+      "start": 57.6,
+      "end": 57.86,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 57.86,
+      "end": 57.88,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "মানুষ",
+      "start": 59.42,
+      "end": 59.72,
+      "type": "word",
+      "logprob": -0.17
+    },
+    {
+      "text": " ",
+      "start": 59.72,
+      "end": 59.8,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "শুধু",
+      "start": 59.8,
+      "end": 60.02,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 60.02,
+      "end": 60.14,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "ভালো",
+      "start": 60.14,
+      "end": 60.42,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 60.42,
+      "end": 60.52,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কর্মচারী",
+      "start": 60.52,
+      "end": 61.02,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 61.02,
+      "end": 61.08,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "খোঁজে",
+      "start": 61.08,
+      "end": 61.3,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 61.3,
+      "end": 61.36,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "না",
+      "start": 61.36,
+      "end": 61.44,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 61.44,
+      "end": 61.5,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "রে।",
+      "start": 61.5,
+      "end": 61.72,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 61.72,
+      "end": 62.44,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "এমন",
+      "start": 62.46,
+      "end": 62.72,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 62.72,
+      "end": 62.76,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "মানুষ",
+      "start": 62.76,
+      "end": 63.06,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 63.06,
+      "end": 63.1,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "খোঁজে",
+      "start": 63.1,
+      "end": 63.46,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 63.46,
+      "end": 63.8,
+      "type": "spacing",
+      "logprob": -0.16
+    },
+    {
+      "text": "যার",
+      "start": 63.82,
+      "end": 63.96,
+      "type": "word",
+      "logprob": -0.16
+    },
+    {
+      "text": " ",
+      "start": 63.96,
+      "end": 64.06,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সঙ্গে",
+      "start": 64.06,
+      "end": 64.379,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 64.379,
+      "end": 64.48,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "সম্মান",
+      "start": 64.48,
+      "end": 64.92,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 64.92,
+      "end": 64.98,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "নিয়ে",
+      "start": 64.98,
+      "end": 65.18,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 65.18,
+      "end": 65.22,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "কাজ",
+      "start": 65.22,
+      "end": 65.4,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 65.4,
+      "end": 65.459,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "করা",
+      "start": 65.459,
+      "end": 65.66,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 65.66,
+      "end": 65.72,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "যায়।",
+      "start": 65.72,
+      "end": 65.96,
+      "type": "word",
+      "logprob": 0
+    }
+  ],
+  "transcriptionId": "zCWyEbJnJ56SQX8lKAGU",
+  "audioDurationSecs": 66.19
+}

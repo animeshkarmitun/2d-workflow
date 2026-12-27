@@ -1,0 +1,38 @@
+[
+  {
+    "file": "audio/sfx-office-ambience.mp3",
+    "name": "office-ambience",
+    "prompt": "Soft quiet modern corporate office room tone with distant subtle keyboard ambience",
+    "durationSeconds": 15,
+    "loop": true,
+    "lineIndex": 0,
+    "afterText": ""
+  },
+  {
+    "file": "audio/sfx-tension-sting.mp3",
+    "name": "tension-sting",
+    "prompt": "Subtle low cinematic drama bass sting for awkward silence moment",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 2,
+    "afterText": "[proud] স্যার, সত্যি বলতে পুরো পরিকল্পনাটা আমারই তৈরি! কামাল সাহেবের কিছু সিদ্ধান্ত না পাল্টালে প্রজেক্টটা এত ভালো হতো না।"
+  },
+  {
+    "file": "audio/sfx-door-close.mp3",
+    "name": "door-close",
+    "prompt": "Modern wooden office cabin door closing softly with latch click",
+    "durationSeconds": 2,
+    "loop": false,
+    "lineIndex": 3,
+    "afterText": "[proud] স্যার, সত্যি বলতে পুরো পরিকল্পনাটা আমারই তৈরি! কামাল সাহেবের কিছু সিদ্ধান্ত না পাল্টালে প্রজেক্টটা এত ভালো হতো না।"
+  },
+  {
+    "file": "audio/sfx-email-ping.mp3",
+    "name": "email-ping",
+    "prompt": "Clean modern corporate laptop notification chime ping",
+    "durationSeconds": 1.5,
+    "loop": false,
+    "lineIndex": 6,
+    "afterText": "[quiet, firm] ভুল দেখলে বলা উচিত। কিন্তু কীভাবে বলতে হয়, সেটা না শিখলে শুধু মেধা দিয়ে বেশিদূর যাওয়া যায় না।"
+  }
+]

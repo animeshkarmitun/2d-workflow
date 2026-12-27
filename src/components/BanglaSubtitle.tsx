@@ -6,7 +6,8 @@ export const BanglaSubtitle: React.FC<{
   chunks: CaptionChunk[];
   fps?: number;
   speakerStyles?: Record<string, SpeakerBadgeStyle>;
-}> = ({ chunks, fps = 30, speakerStyles = {} }) => {
+  variant?: "default" | "cinematic";
+}> = ({ chunks, fps = 30, speakerStyles = {}, variant = "default" }) => {
   const frame = useCurrentFrame();
   const timeSec = frame / fps;
 
@@ -16,28 +17,44 @@ export const BanglaSubtitle: React.FC<{
 
   if (!activeChunk) return null;
 
+  const isCinematic = variant === "cinematic";
+  const fadeWindowIn = isCinematic ? 0.04 : 0.1;
+  const fadeWindowOut = isCinematic ? 0.04 : 0.08;
   const fadeIn = interpolate(
     timeSec,
-    [activeChunk.startSec - 0.08, activeChunk.startSec + 0.1],
+    [activeChunk.startSec - 0.06, activeChunk.startSec + fadeWindowIn],
     [0, 1],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
   const fadeOut = interpolate(
     timeSec,
-    [Math.max(activeChunk.startSec + 0.1, activeChunk.endSec - 0.08), activeChunk.endSec],
+    [
+      Math.max(activeChunk.startSec + fadeWindowIn, activeChunk.endSec - fadeWindowOut),
+      activeChunk.endSec,
+    ],
     [1, 0],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
   const opacity = Math.min(fadeIn, fadeOut);
   const slideUpPx = interpolate(
     timeSec,
-    [activeChunk.startSec - 0.08, activeChunk.startSec + 0.1],
-    [10, 0],
+    [activeChunk.startSec - 0.06, activeChunk.startSec + fadeWindowIn],
+    [isCinematic ? 6 : 10, 0],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
 
   const isMoral = activeChunk.speaker === "moral";
   const badge = speakerStyles[activeChunk.speaker];
+
+  // For cinematic mode, pick strictly ONE active word so two words never glow yellow at once.
+  let activeWordIdx = -1;
+  if (isCinematic) {
+    for (let i = 0; i < activeChunk.words.length; i++) {
+      if (timeSec >= activeChunk.words[i].startSec - 0.03) {
+        activeWordIdx = i;
+      }
+    }
+  }
 
   return (
     <div
@@ -45,7 +62,7 @@ export const BanglaSubtitle: React.FC<{
         position: "absolute",
         left: 0,
         right: 0,
-        bottom: isMoral ? 70 : 44,
+        bottom: isCinematic ? (isMoral ? 78 : 58) : isMoral ? 70 : 44,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
@@ -57,7 +74,7 @@ export const BanglaSubtitle: React.FC<{
         zIndex: 50,
       }}
     >
-      {badge && (
+      {!isCinematic && badge && (
         <div
           style={{
             marginBottom: 10,
@@ -78,20 +95,23 @@ export const BanglaSubtitle: React.FC<{
 
       <div
         style={{
-          backgroundColor: "rgba(2, 6, 23, 0.84)",
-          border: "2px solid rgba(148, 163, 184, 0.25)",
-          boxShadow: "0 14px 40px rgba(0, 0, 0, 0.6)",
-          borderRadius: 20,
-          padding: "16px 36px",
-          maxWidth: 1480,
+          backgroundColor: isCinematic ? "rgba(15, 23, 42, 0.9)" : "rgba(2, 6, 23, 0.84)",
+          border: isCinematic ? "none" : "2px solid rgba(148, 163, 184, 0.25)",
+          boxShadow: isCinematic
+            ? "0 12px 32px rgba(0, 0, 0, 0.5)"
+            : "0 14px 40px rgba(0, 0, 0, 0.6)",
+          borderRadius: isCinematic ? 999 : 20,
+          padding: isCinematic ? "18px 46px" : "16px 36px",
+          maxWidth: isCinematic ? 1280 : 1480,
           textAlign: "center",
-          lineHeight: 1.42,
+          lineHeight: isCinematic ? 1.3 : 1.42,
         }}
       >
         {activeChunk.words.map((w, idx) => {
           const isSpoken = timeSec >= w.startSec - 0.04;
-          const isCurrent =
-            timeSec >= w.startSec - 0.04 && timeSec <= w.endSec + 0.1;
+          const isCurrent = isCinematic
+            ? idx === activeWordIdx
+            : timeSec >= w.startSec - 0.04 && timeSec <= w.endSec + 0.1;
           const wordScale = interpolate(
             timeSec,
             [w.startSec - 0.04, w.startSec + 0.04, Math.max(w.startSec + 0.05, w.endSec), w.endSec + 0.1],
@@ -104,14 +124,14 @@ export const BanglaSubtitle: React.FC<{
               key={`${activeChunk.id}-${idx}`}
               style={{
                 display: "inline-block",
-                marginRight: 12,
-                fontSize: isMoral ? 42 : 38,
-                fontWeight: 700,
+                marginRight: idx === activeChunk.words.length - 1 ? 0 : isCinematic ? 16 : 12,
+                fontSize: isCinematic ? (isMoral ? 56 : 54) : isMoral ? 42 : 38,
+                fontWeight: isCinematic ? 800 : 700,
                 fontFamily:
                   '"Hind Siliguri", "Noto Sans Bengali", "Nirmala UI", sans-serif',
                 color: isCurrent
                   ? "#facc15"
-                  : isSpoken
+                  : isCinematic || isSpoken
                     ? "#ffffff"
                     : "#cbd5e1",
                 textShadow: isCurrent

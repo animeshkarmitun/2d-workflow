@@ -114,6 +114,16 @@ import {
   FPS as P19_FPS,
   TOTAL_FRAMES as P19_TOTAL_FRAMES,
 } from "./projects/project-19/storyData";
+import { Project20Video } from "./projects/project-20/Project20Video";
+import {
+  FPS as P20_FPS,
+  TOTAL_FRAMES as P20_TOTAL_FRAMES,
+} from "./projects/project-20/storyData";
+import { Project21Video } from "./projects/project-21/Project21Video";
+import {
+  FPS as P21_FPS,
+  TOTAL_FRAMES as P21_TOTAL_FRAMES,
+} from "./projects/project-21/storyData";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -347,6 +357,22 @@ export const RemotionRoot: React.FC = () => {
         component={Project19Video}
         durationInFrames={P19_TOTAL_FRAMES}
         fps={P19_FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Project20"
+        component={Project20Video}
+        durationInFrames={P20_TOTAL_FRAMES}
+        fps={P20_FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Project21"
+        component={Project21Video}
+        durationInFrames={P21_TOTAL_FRAMES}
+        fps={P21_FPS}
         width={1920}
         height={1080}
       />
