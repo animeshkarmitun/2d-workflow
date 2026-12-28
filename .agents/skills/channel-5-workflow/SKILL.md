@@ -27,9 +27,10 @@ Use **Channel 5 (`Workflow 5`)** when:
 
 1. **NO Burned-In Subtitles:** Omit `<BanglaSubtitle>` completely. Every Channel 5 episode renders as a **100% clean cinema frame** (no bottom caption pill, no karaoke text, no top `<InfoBadge>` HUD).
 2. **Minimal Branding Only:** Only render a subtle corner watermark/logo or tiny outro subscribe cue if the user explicitly asks for one. Keep the active frame uncluttered during scenes.
-3. **Optional Horror Bookends:**
-   - Opening **`18+` Disclaimer / `সতর্কবার্তা` card** (dark moonlit silhouette BG + crisp red/white warning + **Fade-to-Black** exit), when requested or appropriate for mature horror beats.
-   - Atmospheric **Cold-Open Title Overlay** (drifting fog + minimal white Bengali title) OR a crisp horror closing card (**distressed `THE END`** / minimalist **`ধন্যবাদ`** / studio presents line on pure black).
+3. **Locked Channel 5 Bookends (User Default):**
+   - **Opening `18+` Disclaimer Only:** Place the user's saved **`বিশেষ বিজ্ঞপ্তি / DISCLAIMER`** image (`public/images/project-23/disclaimer.jpg`) at `0–4.5s` over `#000000` with smooth fade-in/fade-out (`objectFit: "contain"`). Reuse it directly or copy into `public/images/<project-id>/disclaimer.jpg`.
+   - **NO `THE END` Card:** Do **not** append a closing `THE END` / `ধন্যবাদ` title card — end cleanly on the atmospheric final shot fading out.
+   - **Asset Showcase First (`<ProjectId>Assets`):** Before building/rendering a full episode video, generate and present the character lineup, emotion matrix sheet, multi-angle vehicle sheet, cabin/inserts sheet, painted backdrops, and props/VFX boards for user approval.
 
 ---
 
@@ -45,7 +46,7 @@ Use **Channel 5 (`Workflow 5`)** when:
    - Pair moody looping ambience/BGM beds (`<DuckingAudioBed>`) — night crickets, distant river/wind, low horror drone, rain patter, engine hum, train clatter — with **deliberate silence drops** `0.5–1.5s` before shock reveals or empty-seat twists.
    - Layer crisp `<SfxHit>` accents: windshield wiper thump, boiling kettle/stove crackle, wooden door creak, gravel footsteps, metallic latch, whisper echo, owl/crow scatter, vehicle horn/brake screech, sudden heartbeat thud.
 3. **Discrete Viseme Lip-Sync & Script-Driven Emotion Matrix (Mandatory):**
-   - Drive speaking characters via `getEnvelopeMouthActivity()` mapped to **crisp discrete cartoon visemes** (closed neutral, slight smile/grimace, narrow open, wide open, rounded `"O"`), plus **periodic snapped eyelid blinks**.
+   - Drive speaking characters via `getEnvelopeMouthActivity()` mapped to **crisp discrete cartoon visemes** (closed neutral, slight smile/grimace, narrow open, wide open, rounded `"O"`), plus **periodic snapped eyelid blinks**. **All** viseme styles — including **`grin`** and **`snarl`** — must dynamically open/close the jaw and show lower teeth with `mouthOpen` (never freeze a static grin/snarl during speech!).
    - **Exact Script-Synced Emotion Changes (Zero Stuck Neutral Faces):** Change facial emotion, brow angle, pupil size, hand gesture, posture, and lighting **at the exact beat/frame** where `script.txt` / `VOICE_SEGMENTS[idx]` shifts mood — never hold one flat expression across a whole scene! Every active shot must map the line's emotion across **5 synchronized channels**:
 
 | Script Emotion | Brows & Eyes | Mouth Viseme & Jaw | Posture, Hands & Micro-Motion | Lighting & Camera Reaction |
@@ -93,10 +94,16 @@ Use **Channel 5 (`Workflow 5`)** when:
      - **Proper Cab Layer Order:** `BG → Back Seat/Passenger → Driver → Steering/Dashboard → Tinted Windshield Glass + Diagonal Sheen → Exterior Wipers → Frame Pillars`. Wipers must sweep **outside** the glass sheen!
      - **Exact Headlight & Taillight Alignment:** Emit feathered volumetric cones **from exact lamp bulb coordinates** onto the matching road slope ahead, plus soft red tail/brake glows behind.
    - **Road & Painted Night BG Accuracy:**
-     - **Single Vanishing Point:** Match road perspective lines, pole heights, and tree base lines to the camera horizon and vehicle angle.
+     - **Single Vanishing Point (No Crosswise Roads):** Front-on approaching vehicles, windshield-POV ghost/obstacle reveals, and receding tail-light outros MUST use a **straight-on perspective highway** (centered vanishing point, trapezoidal wet asphalt, perspective-scaled vertical center dashes) — never place front-on or receding vehicles across horizontal side-scrolling roads or sideways curves!
+     - **Outer Shoulder Grounding:** Place all roadside guard posts / mile markers strictly **outside** the asphalt edge on the grassy shoulder. Ground bamboo tufts and tree trunks into the verge with nodes and organic leaf clusters (never floating straight twin rails). Keep optional fast foreground tree bars **OFF** (`showFgBar = false`) so they never block cab windows or faces.
      - **Seamless Parallax Stack:** `Sky/Moon/Clouds (0.2–0.35×)` → `Distant Haze/Hills (0.5×)` → `Midground Huts/Trees/Glowing Windows (0.75–1.0×)` → `Road Surface with Puddles/Moon Reflections/Ruts (1.0×)` → `Fast Foreground Trunks/Bamboo/Leaves (1.35×, optional slight blur)`. Looping scrolling segments must wrap **seamlessly** with zero pop or gap!
      - **Environmental Life:** Slow drifting ground mist, gentle foliage sway, subtle water moon-ripples, and lamp moths/fireflies only where mood-appropriate.
+   - **Cab Framing, Wipers, Glass & Actor Continuity:**
+     - **Dialogue Inside Cab:** Keep driver/passenger shouting, fear, awakening, and reveal beats **inside the vehicle cab / rear seat** (never floating outside over a road). Never render a **duplicate actor** behind a solo close-up reaction shot (omit background cabin layers or mask the duplicate seat).
+     - **Wiper & Crack Clearance:** Pivot interior sweeping wipers cleanly below/beside faces so blades never cross a speaking character's eyes or mouth. Place windshield crash-crack epicenters in the glass space *between* characters rather than over a face/eye.
+     - **Realistic Human-to-Vehicle Scale & Interior Layering:** Keep standing adults realistically scaled relative to heavy vehicles (e.g., ~50–60% of a 10-wheeler truck's height, just above a sedan roof) with feet planted at the exact tire `groundY`. For **hospital/bedroom scenes**, layer `Backdrop (hideBlanket) → Propped Backrest Pillow → Patient (upperOnly) → Raised Blanket Overlay with turned-down white cuff wrapping over waist/hips` (zero floating torso cut beside the blanket!). Give seated actors full bent legs, grounded shoes, and a visible chair/stool underneath — plus readable prop details (e.g., clipped lined notepads, never blank white rectangles).
    - **Ghost & Supernatural FX Accuracy:**
+     - **Script-Timed Appearances Only:** Never leak ghost silhouettes prematurely in earlier establishing drive shots; appear **strictly** at scripted reveal timestamps.
      - **Readability on Dark BG:** Always separate the ghost from muddy black walls/trees using a subtle **cool-blue/pale-moonlight rim light** or faint misty halo behind the silhouette.
      - **3-Stage Tension Escalation:** (1) *Presence/Hint* (mirror/window reflection, distant silhouette, flicker) → (2) *Uncanny* (ash-grey pallor, zero blink, dead-still posture, faint mist along hem) → (3) *Reveal/Climax* (hollow or subtle glowing red eyes, tight vignette, silence drop + audio sting).
      - **Explicit Grounding Rule:** Either **plant feet firmly** with contact shadow (physical apparition) OR **intentionally hover** with soft trailing mist masking the lower hem/feet (spectral apparition) — never accidental floating!
@@ -148,10 +155,10 @@ Use **Channel 5 (`Workflow 5`)** when:
    npx tsx scripts/batch-stills.ts --comp <ProjectId>
    ```
    Inspect `output/<comp>-pre-qa-sheet.png` and `output/<comp>-action-beats-qa.png`:
-   - Confirm **ZERO `<BanglaSubtitle>` / caption pills / top `<InfoBadge>`** (clean cinema frame).
-   - Confirm **script-matched emotion accuracy** on key fear, anger, tension, and shock peak frames (brows, shrunken/wide pupils, mouth viseme, `sweatDrop`/`tremble`, posture, reactive lighting/vignette — zero stuck neutral faces and zero twin acting!).
-   - Confirm **bespoke semi-realistic vector characters** (no `CharacterRig`, crisp 5-fingered hands, anchored hip/neck pivots, two-arm separation).
-   - Confirm **vehicle, road, BG & ghost engineering**: tires grounded on road with contact shadow, seamless scrolling BG (no seam jump), proper cab glass/wiper layer order, headlights aligned cleanly to bulbs, feathered fog/vignette, and readable ghost rim-lighting + delayed silhouette reveal.
+   - Confirm **ZERO `<BanglaSubtitle>` / caption pills / top `<InfoBadge>`** (clean cinema frame), **custom opening `18+` disclaimer only**, and **NO `THE END` card**.
+   - Confirm **script-matched emotion accuracy & dynamic lip-sync** (including `grin`/`snarl` jaws) on key fear, anger, tension, and shock peak frames (zero stuck neutral faces, zero twin acting, zero duplicate characters).
+   - Confirm **bespoke semi-realistic vector characters** (no `CharacterRig`, crisp 5-fingered hands, anchored hip/neck pivots, two-arm separation, realistic human-to-vehicle scale, patients tucked under blankets with pillow, seated actors on visible chairs with grounded shoes).
+   - Confirm **vehicle, road, BG & ghost engineering**: straight-on perspective highway for front/POV/receding shots (no crosswise roads), guard posts strictly outside asphalt edge, grounded organic bamboo, tires grounded on road with contact shadow, cab dialogue framing, wipers & glass cracks clear of faces, headlights aligned to bulbs, feathered fog/vignette, and script-timed ghost rim-lighting (zero premature leaks).
    - Confirm **180° eyeline continuity** and **no crossfade ghosting**.
 3. **Optional 1-Minute Sample Clip Check:**
    ```bash
@@ -162,4 +169,11 @@ Use **Channel 5 (`Workflow 5`)** when:
    ```bash
    npx tsx scripts/render-video.ts --comp <ProjectId> --out output/Channel-5/<project-id>.mp4 --concurrency 6
    ```
-   Inspect `output/Channel-5/<project-id>-contact-sheet.png` and confirm clean video + `-16 LUFS` audio streams.
+   *(Local PC with 8 CPU cores requires `--concurrency 6`.)*
+   Inspect `output/Channel-5/<project-id>-contact-sheet.png`, spot-check key timestamps straight from the rendered `.mp4`, and confirm clean video + `-16 LUFS` audio streams.
+
+---
+
+## 9. Reference Episode & Trigger Phrase
+- **Trigger Phrase:** Whenever the user says **"channel 5 workflow"** (or **"Channel 5"** / **"Workflow 5"**), activate this exact specification immediately — no re-asking about subtitles, narrator voice, bookends, or QA rules.
+- **Reference Implementation Blueprint:** `src/projects/project-23/` (`Project23Assets`, `Project23` → `output/Channel-5/project-23.mp4`, **never** copy its truck/plot/characters — use strictly as the technical blueprint for perspective roads, layered cabs, hospital bed blankets, emotion visemes, and `ch5_horror_narrator` audio mastering).
