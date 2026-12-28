@@ -35,10 +35,12 @@ Use **Channel 5 (`Workflow 5`)** when:
 
 ## 3. Audio, Voice Acting & Discrete Lip-Sync Rules
 
-1. **Multi-Voice Dialogue + Eerie Minimal Narrator:**
-   - Cast distinct character voices in `app-data/<project-id>/cast-voices.json` using the Two-Stage pipeline (`prepare-audio.ts --stage cast` → `--stage assemble`), mastering at **broadcast loudness (`-16 LUFS`, punchy presence matching reference `-15` to `-11 dB` range)**.
-   - Rotate voice presets across episodes (strict gender & age match — eerie raspy/whisper presets or subtle pitch/formant drop for supernatural entities).
-   - Keep `[narrator]` sparse and tense (atmosphere/time jumps only); drive suspense through dialogue, breaths, whispers, and silence.
+1. **Cloned Channel 5 Narrator + Distinct ElevenLabs Character Cast:**
+   - **Default `[narrator]` (Mandatory):** Always cast `[narrator]` using the user's cloned ElevenLabs voice **`ch5_horror_narrator`** (`voiceId: "Q1HPJOuMBYVahcaEmNEd"`, registered in `app-data/voice-library/registry.json`, defaults: `stability: 0.24`, `similarityBoost: 0.80`, `style: 0.28`, `speed: 0.96`).
+   - **Dynamic High/Low Pitch & Cadence Per Line:** Tag every `[narrator]` line in `script.txt` with matching ElevenLabs v4 acting controls (`[whispers]`, `[softly]`, `[hesitates]`, `[fearful]`, `[panicking]`, `[shocked]`, `[angry]`, `[shouts]`, `[sad]`, `[speed: 0.88–1.08]`, `[tone: ...]`) so pitch, energy, and pacing rise and fall naturally from hushed dread to sharp climax shocks (avoid flat monotone reads!).
+   - **Other Characters (ElevenLabs Native/Library Voices):** Cast **every other speaking character** (drivers, elders, villagers, ghosts, police, women, youth) in `app-data/<project-id>/cast-voices.json` using **distinct ElevenLabs native Bangladeshi presets** (`deep`, `elder`, `male`, `young`, `villain`, `female`, `young_female`, `middle_female`, `elder_female`, `ghost`, `malek`, `ratan`, `gafur`, `jalil`, `nuru`, etc.) — **never** reuse `ch5_horror_narrator` for non-narrator roles. Rotate presets across episodes with strict gender & age matching (use eerie raspy/whisper presets or subtle pitch/formant drop for supernatural entities).
+   - Run the Two-Stage pipeline (`prepare-audio.ts --stage cast` → `--stage assemble`), mastering at **broadcast loudness (`-16 LUFS`, punchy presence matching reference `-15` to `-11 dB` range)**.
+   - Keep `[narrator]` tense and cinematic; weave character dialogue, breaths, whispers, and sudden silence drops together.
 2. **Soundscape & Sudden Silence Contrast:**
    - Pair moody looping ambience/BGM beds (`<DuckingAudioBed>`) — night crickets, distant river/wind, low horror drone, rain patter, engine hum, train clatter — with **deliberate silence drops** `0.5–1.5s` before shock reveals or empty-seat twists.
    - Layer crisp `<SfxHit>` accents: windshield wiper thump, boiling kettle/stove crackle, wooden door creak, gravel footsteps, metallic latch, whisper echo, owl/crow scatter, vehicle horn/brake screech, sudden heartbeat thud.
