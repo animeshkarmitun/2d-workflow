@@ -42,9 +42,20 @@ Use **Channel 5 (`Workflow 5`)** when:
 2. **Soundscape & Sudden Silence Contrast:**
    - Pair moody looping ambience/BGM beds (`<DuckingAudioBed>`) — night crickets, distant river/wind, low horror drone, rain patter, engine hum, train clatter — with **deliberate silence drops** `0.5–1.5s` before shock reveals or empty-seat twists.
    - Layer crisp `<SfxHit>` accents: windshield wiper thump, boiling kettle/stove crackle, wooden door creak, gravel footsteps, metallic latch, whisper echo, owl/crow scatter, vehicle horn/brake screech, sudden heartbeat thud.
-3. **Discrete Viseme Lip-Sync & Grounded Horror Acting:**
+3. **Discrete Viseme Lip-Sync & Script-Driven Emotion Matrix (Mandatory):**
    - Drive speaking characters via `getEnvelopeMouthActivity()` mapped to **crisp discrete cartoon visemes** (closed neutral, slight smile/grimace, narrow open, wide open, rounded `"O"`), plus **periodic snapped eyelid blinks**.
-   - Keep torso/shoulders mostly **grounded & still** during tense dialogue holds (minimal distracting bounce/swaying!). Spend acting energy on **mouth visemes, eye blinks/look direction, head tilt, and smooth forearm/hand pivot gestures** (`raisePalm`, `holdProp`, `point`, `coverEyes`, `shiver`, `walkCycle`).
+   - **Exact Script-Synced Emotion Changes (Zero Stuck Neutral Faces):** Change facial emotion, brow angle, pupil size, hand gesture, posture, and lighting **at the exact beat/frame** where `script.txt` / `VOICE_SEGMENTS[idx]` shifts mood — never hold one flat expression across a whole scene! Every active shot must map the line's emotion across **5 synchronized channels**:
+
+| Script Emotion | Brows & Eyes | Mouth Viseme & Jaw | Posture, Hands & Micro-Motion | Lighting & Camera Reaction |
+| :--- | :--- | :--- | :--- | :--- |
+| **Fear / Terror (`ভয় পাওয়া`)** | High arched inner brows, wide open sclera, **shrunken pupils**, rapid side/back glances, minimal blink | Trembling tight frown or jagged open gasp/`"O"` | Hunched shoulders, `tremble` (`shakeX` 1.5–3px), **cold `sweatDrop`**, hands defensive / gripping wheel tight / covering mouth | Tighter `CinematicVignette`, cold cyan/slate rim pulse, slight `handheldIntensity`, quick breath heave |
+| **Anger / Rage (`রাগ করা`)** | Deeply lowered V-slanted brows, **furrowed crease**, sharp narrowed glare, tense lower lid | Clenched teeth snarl, downturned shout, widened open roar | Forward `bodyLean`, squared chest, raised pointing finger / clenched fist, sharp jab gestures | Subtle warm-red/harsh contrast shift, fast **`snap` push-in** (`1.5–1.9×`), crisp impact shake on shout peak |
+| **Tension / Dread (`টেনশন / সন্দেহ`)** | Slightly knit uneven brows, watchful darting pupils (`lookX`/`lookY`), slow cautious blinks | Pressed tight flat line or parted hushed whisper | Stiff grounded shoulders (stillness builds dread!), hand near latch/switch/handlebar, slow cautious head tilt | Deepening cool night shadows, **slow `smooth` dolly-in**, ambient fog thickening, quiet audio bed |
+| **Shock / Realization (`চমকে ওঠা`)** | Instant popped-up brows, maximally wide eyes, **pinpoint pupils**, frozen blink | Instant dropped jaw / silent gasp | Sharp recoil back (`bodyLean` snap) + **brief still hold (`8–12` frames)** right after impact | Sudden **silence drop** + low boom, brief Dutch tilt (`±3°–5°`), quick crash-zoom (`snap`) |
+| **Sadness / Grief / Plead** | Drooped inner-upward brows, damp shiny eyes, downward gaze (`lookY > 0`) | Quivering downward lip, soft sighed open | Bowed `headTilt`, relaxed slumped spine, hand on chest / clasping hands | Softer vignette, warm dim lamp/moon falloff, gentle hold |
+| **Eerie Ghost Calm** | Almost motionless brows, **zero or unnaturally slow blinks**, locked stare at target | Subtle calm unnerving half-smile or still parted lips | Dead-still torso with **zero idle bounce** (uncanny contrast vs breathing humans!) | Cold blue/pale backlight rim, faint trailing mist, subtle vignette squeeze |
+
+   - **No Twin Acting:** When two characters share a frame, give them distinct emotions/poses (e.g., driver gripped in `fear` glancing back vs passenger locked in `eerie calm`, or one furious vs one recoiling).
 
 ---
 
@@ -72,7 +83,23 @@ Use **Channel 5 (`Workflow 5`)** when:
 3. **Multi-Layer Drifting Fog & Radial Halos:** Slow horizontal mist bands over dirt roads, rivers, cemeteries, and lampposts; soft radial halos around moon, streetlamps, headlights, clay-stove fire (`SteamWisps` + flickering orange glow), and glowing night flora.
 4. **Claustrophobic Dark Vignette (`CinematicVignette`):** Heavy soft-edge black radial spotlight squeezing around night bedrooms, lonely corridors, and solitary terror beats.
 5. **Delayed Ghost Reveal Staging:** Never expose full ghost detail too early. Stage **pitch-black human silhouette** inside doorways/windows/trees first, alternate shot-reverse-shot with protagonist reaction, then reveal (e.g., ash-grey pallor, eerie calm grin, or subtle glowing red eyes).
-6. **Multi-Angle Hero Vehicle / Setting Reuse (6–7 Camera Setups):** Build one hero transport with reusable camera setups:
+6. **Proper Asset & FX Engineering Checklist (Vehicle, Road, Ghost & BG):**
+   - **Vehicle (`Car / CNG / Auto / Bus / Boat`) Accuracy:**
+     - **Consistent Design Sheet:** Lock body color, roof/trim, grille, headlights, mirrors, number plate, interior seat color, and iron bars/frames identically across all 6–7 angles.
+     - **Grounded Contact:** Tires **must rest firmly on the road plane** (zero floating gap!) with a soft dark **ground contact shadow** directly underneath the chassis.
+     - **Road-Synced Motion:** Subtle vertical suspension bounce (`±1.5–3 px`), spinning wheel spokes/blurred rims matched to scroll speed (no skating!), and 5-fingered hands cleanly gripping steering wheel/handlebars/oars.
+     - **Proper Cab Layer Order:** `BG → Back Seat/Passenger → Driver → Steering/Dashboard → Tinted Windshield Glass + Diagonal Sheen → Exterior Wipers → Frame Pillars`. Wipers must sweep **outside** the glass sheen!
+     - **Exact Headlight & Taillight Alignment:** Emit feathered volumetric cones **from exact lamp bulb coordinates** onto the matching road slope ahead, plus soft red tail/brake glows behind.
+   - **Road & Painted Night BG Accuracy:**
+     - **Single Vanishing Point:** Match road perspective lines, pole heights, and tree base lines to the camera horizon and vehicle angle.
+     - **Seamless Parallax Stack:** `Sky/Moon/Clouds (0.2–0.35×)` → `Distant Haze/Hills (0.5×)` → `Midground Huts/Trees/Glowing Windows (0.75–1.0×)` → `Road Surface with Puddles/Moon Reflections/Ruts (1.0×)` → `Fast Foreground Trunks/Bamboo/Leaves (1.35×, optional slight blur)`. Looping scrolling segments must wrap **seamlessly** with zero pop or gap!
+     - **Environmental Life:** Slow drifting ground mist, gentle foliage sway, subtle water moon-ripples, and lamp moths/fireflies only where mood-appropriate.
+   - **Ghost & Supernatural FX Accuracy:**
+     - **Readability on Dark BG:** Always separate the ghost from muddy black walls/trees using a subtle **cool-blue/pale-moonlight rim light** or faint misty halo behind the silhouette.
+     - **3-Stage Tension Escalation:** (1) *Presence/Hint* (mirror/window reflection, distant silhouette, flicker) → (2) *Uncanny* (ash-grey pallor, zero blink, dead-still posture, faint mist along hem) → (3) *Reveal/Climax* (hollow or subtle glowing red eyes, tight vignette, silence drop + audio sting).
+     - **Explicit Grounding Rule:** Either **plant feet firmly** with contact shadow (physical apparition) OR **intentionally hover** with soft trailing mist masking the lower hem/feet (spectral apparition) — never accidental floating!
+
+7. **Multi-Angle Hero Vehicle / Setting Reuse (6–7 Camera Setups):** Build one hero transport with reusable camera setups:
    - Wide parallax side-scrolling drive/ride
    - Front-on road approach (perspective scale-up)
    - Front-3/4 cab close-up
@@ -80,7 +107,7 @@ Use **Channel 5 (`Workflow 5`)** when:
    - Interior front-facing two-shot (dark backrest gradient)
    - **Rear-view mirror / water / window reflection POV insert**
    - Extreme close-up hand-to-hand prop insert
-7. **Horror Framing & Structural Devices:**
+8. **Horror Framing & Structural Devices:**
    - **Framing Device (optional):** Recurring night tea-stall / watchman post / adda spot opening the story and cutting back between acts.
    - **Spatial Variety:** Mix standard dialogue angles with **overhead top-down bed/pillow shots**, **doorway/window silhouettes**, **bird's-eye top-down village/road views**, and **empty-seat / missing-person callback twists** mirroring an earlier two-shot.
 
@@ -120,9 +147,9 @@ Use **Channel 5 (`Workflow 5`)** when:
    ```
    Inspect `output/<comp>-pre-qa-sheet.png` and `output/<comp>-action-beats-qa.png`:
    - Confirm **ZERO `<BanglaSubtitle>` / caption pills / top `<InfoBadge>`** (clean cinema frame).
+   - Confirm **script-matched emotion accuracy** on key fear, anger, tension, and shock peak frames (brows, shrunken/wide pupils, mouth viseme, `sweatDrop`/`tremble`, posture, reactive lighting/vignette — zero stuck neutral faces and zero twin acting!).
    - Confirm **bespoke semi-realistic vector characters** (no `CharacterRig`, crisp 5-fingered hands, anchored hip/neck pivots, two-arm separation).
-   - Confirm **outline-free painted night backdrops** + strong cool-BG vs warm-foreground contrast.
-   - Confirm **feathered headlight beams, drifting fog, heavy dark vignette on indoor night beats, and proper delayed ghost silhouette reveal**.
+   - Confirm **vehicle, road, BG & ghost engineering**: tires grounded on road with contact shadow, seamless scrolling BG (no seam jump), proper cab glass/wiper layer order, headlights aligned cleanly to bulbs, feathered fog/vignette, and readable ghost rim-lighting + delayed silhouette reveal.
    - Confirm **180° eyeline continuity** and **no crossfade ghosting**.
 3. **Optional 1-Minute Sample Clip Check:**
    ```bash
